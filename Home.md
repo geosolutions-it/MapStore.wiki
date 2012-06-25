@@ -1,6 +1,6 @@
 **Map Store Overview**
 
-MapStore has been developed to create, save, browse and share in a simple and intuitive way mashups created using content from sources server like **Google Maps**, **OpenStreetMap**, **MapQuest** or specific servers provided by your organization or anyone else. MapStore consists of two main components as MapManager and GeoStore, respectively front-end and back-end.
+MapStore has been developed to create, save, browse and share in a simple and intuitive way mashups created using content from sources server like **Google Maps**, **OpenStreetMap**, **MapQuest** or specific servers provided by your organization or anyone else. MapStore consists of two main components as **MapManager** and **GeoStore**, respectively front-end and back-end.
 
 The following figure shows the components of the architecture on which the project is based.
 
