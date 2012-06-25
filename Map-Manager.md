@@ -78,3 +78,4 @@ This section describes the Javascript classes that implement the Map Store Manag
 
 This is the complete UML Diagram:
 
+[UmlMapStoreManager](wiki/UmlMapStoreManager)
