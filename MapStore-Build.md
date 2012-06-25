@@ -48,4 +48,25 @@ After the build you will have two new directories created:
 * mapcomposer/build/mapcomposer
 * mapmanager/build/mapmanager
 
-To deploy your MapStore move these directories to your production environment (e.g. a  servlet container).
+To deploy your MapStore move these directories to your servlet container.
+
+The MapComposer component provide two GUI tools that allows the user to **import/export** map context. To enable these tools you have to build and deploy the **xmlJsonTranslate** service in your servlet container. To do this enter the followig command in mapstore directory:
+
+    you@prompt:~$ cd mapstore
+    you@prompt:~/mapstore$ cd mapcomposer/backend/xmlJsonTranslate
+    you@prompt:~$ mvn install (Maven build)
+
+After the Maven build move the **xmlJsonTranslate.war** file to your servlet container. To enable the xmlJsonTranslate inside the MapComposer configuration you have to add the following property to the composer configuration placed in the mapstore/mapcomposer/app/templates/composer.html:
+     
+    ...
+ 
+    app = new GeoExplorer.Composer({
+          modified: false,
+          proxy: proxy,
+          xmlJsonTranslateService: "http://youthost:yourport/xmlJsonTranslate/",
+          defaultSourceType: "gxp_wmssource",
+          renderToTab : 'appTabs',
+ 
+    ...
+
+ 
