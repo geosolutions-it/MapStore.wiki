@@ -6,7 +6,7 @@ To get a copy of the application source code, use:
 
     you@prompt:~$ git clone https://github.com/geosolutions-it/mapstore.git
 
-**To initialize, build and to run the application you need [Ant](http://ant.apache.org/). In addition, to pull in external dependencies, you'll neeed [Git](http://git-scm.com/) installed. Before running in development mode or preparing the application for deployment, you need to pull in external dependencies.**
+**To initialize, build and to run the application you need [Ant](http://ant.apache.org/) and [Maven](http://maven.apache.org/). In addition, to pull in external dependencies, you'll neeed [Git](http://git-scm.com/) installed. Before running in development mode or preparing the application for deployment, you need to pull in external dependencies.**
 
 ## Getting dependencies
 
@@ -32,10 +32,31 @@ By default, the application runs on port 8081.  To change this, you can set the 
 
 ## Preparing MapStore for deployment
 
-* MapStore needs GeoStore in order to save and organize maps. Before deploy MapStore in your servlet container, read 
+### Preparing MapStore dependencies 
+
+MapStore needs **GeoStore** in order to save and organize maps. Before deploy MapStore in your servlet container, read 
 the GeoStore build and configuration instructions [here](https://github.com/geosolutions-it/geostore/wiki/Building-instructions). 
 
-* MapStore needs also Http-Proxy to manage cross origin calls. Before deploy you MapStore instance, read the Http-Proxy build and configuration instructions [here](https://github.com/geosolutions-it/http-proxy/wiki)
+MapStore needs also **Http-Proxy** to manage cross origin calls. Before deploy you MapStore instance, read the Http-Proxy build and configuration instructions [here](https://github.com/geosolutions-it/http-proxy/wiki).
+
+The MapComposer component provide two GUI tools that allows the user to **import/export** map context. To enable these tools you have to build and deploy the **xmlJsonTranslate** service in your servlet container. To do this enter the followig command in mapstore directory:
+
+    you@prompt:~$ cd mapstore
+    you@prompt:~/mapstore$ cd mapcomposer/backend/xmlJsonTranslate
+    you@prompt:~$ mvn install (Maven build)
+
+After the Maven build phase move the **xmlJsonTranslate.war** file to your servlet container. To enable the xmlJsonTranslate inside the MapComposer configuration you have to add the following property to the composer configuration placed in the mapstore/mapcomposer/app/templates/composer.html:
+     
+    ...
+ 
+    app = new GeoExplorer.Composer({
+          modified: false,
+          proxy: proxy,
+          xmlJsonTranslateService: "http://youthost:yourport/xmlJsonTranslate/",
+          defaultSourceType: "gxp_wmssource",
+          renderToTab : 'appTabs',
+ 
+    ...
 
 The MapStore application can be run in distribution mode. In distribution mode, scripts are concatenated and minified.
 Before moving your application to a production environment, run ant with the "dist" target.  The "dist" target will result in a directory that can be dropped in a servlet container like [Apache Tomcat](http://tomcat.apache.org/download-60.cgi).
@@ -49,24 +70,4 @@ After the build you will have two new directories created:
 * mapmanager/build/mapmanager
 
 To deploy your MapStore move these directories to your servlet container.
-
-The MapComposer component provide two GUI tools that allows the user to **import/export** map context. To enable these tools you have to build and deploy the **xmlJsonTranslate** service in your servlet container. To do this enter the followig command in mapstore directory:
-
-    you@prompt:~$ cd mapstore
-    you@prompt:~/mapstore$ cd mapcomposer/backend/xmlJsonTranslate
-    you@prompt:~$ mvn install (Maven build)
-
-After the Maven build move the **xmlJsonTranslate.war** file to your servlet container. To enable the xmlJsonTranslate inside the MapComposer configuration you have to add the following property to the composer configuration placed in the mapstore/mapcomposer/app/templates/composer.html:
-     
-    ...
- 
-    app = new GeoExplorer.Composer({
-          modified: false,
-          proxy: proxy,
-          xmlJsonTranslateService: "http://youthost:yourport/xmlJsonTranslate/",
-          defaultSourceType: "gxp_wmssource",
-          renderToTab : 'appTabs',
- 
-    ...
-
  
