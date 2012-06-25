@@ -1,0 +1,1 @@
+![Application](http://demo.geo-solutions.it/share/mapstorewiki/application.png)
