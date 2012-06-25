@@ -79,3 +79,15 @@ This section describes the Javascript classes that implement the Map Store Manag
 This is the complete UML Diagram:
 
 [UmlMapStoreManager](Uml Map Store Manager)
+
+This is the list of core classes:
+
+1. [MSMPanel](MSMPanel)
+2. [MSMGridPanel](MSMGridPanel)
+3. [MSMIframe](MSMIframe)
+4. [MSMPagingToolbar](MSMPagingToolbar)
+5. [EXT.form.TextField](EXTformTextField)
+6. [Ext.ux.grid.RowExpander](ExtuxgridRowExpander)
+7. [Ext.XTemplate](ExtXTemplate)
+8. [Ext.data.JsonStore](ExtdataJsonStore)
+9. [MSMLogin](MSMLogin)
