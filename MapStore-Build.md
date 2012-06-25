@@ -1,4 +1,4 @@
-These instructions describe how to deploy MapStore assuming you have a copy of the application source code from GitHub.
+These instructions describe how to build and deploy MapStore assuming you have a copy of the application source code from GitHub.
 
 ## Getting a copy of the application
 
