@@ -23,3 +23,58 @@ This widget allows the user to open an iframe containing MapComposer application
 
 
 ![Application](http://demo.geo-solutions.it/share/mapstorewiki/newmap_iframe.png)
+
+The resource can be found for display, for edit and for delete (in agreement with the user's permissions).
+
+![Application](http://demo.geo-solutions.it/share/mapstorewiki/newmap_resource_add.png)
+
+3. **Expande All - Collapse All** widget:
+
+This widget allow you to expand and collapse all the resources of the grid
+
+![Application](http://demo.geo-solutions.it/share/mapstorewiki/expande_collapse_widget.png)
+
+4. **View Map** widget:
+
+This widget allow you to view the associated resource (MapComposer iFrame).
+
+![Application](http://demo.geo-solutions.it/share/mapstorewiki/viewmap_widget.png)
+
+You do not have the ability to introduce changes to the map.
+
+![Application](http://demo.geo-solutions.it/share/mapstorewiki/viewmap_widget_iframe.gif)
+
+5. **Edit Map** widget:
+
+This widget allow you to edit the associated resource (MapComposer iFrame).
+
+![Application](http://demo.geo-solutions.it/share/mapstorewiki/editmap_widget.png)
+
+You have the ability to introduce changes to the map.
+
+![Application](http://demo.geo-solutions.it/share/mapstorewiki/editmap_widget_iframe.gif)
+
+If the map is changed and the user closes the resource without saving it an alert appears
+
+![Application](http://demo.geo-solutions.it/share/mapstorewiki/editmap_widget_iframe_save_alert.png)
+
+6.**Delete Map** widget:
+
+This widget allow you to delete the associated resource (MapComposer iFrame).
+
+![Application](http://demo.geo-solutions.it/share/mapstorewiki/deletemap_widget.png)
+
+Alert appears to confirm the deletion of the resource
+
+![Application](http://demo.geo-solutions.it/share/mapstorewiki/deletemap_widget_iframe_alert.png)
+
+A message confirming the cancellation showing the id of the resource
+
+![Application](http://demo.geo-solutions.it/share/mapstorewiki/deletemap_widget_iframe_success.png)
+
+## UML Class Diagram
+
+This section describes the Javascript classes that implement the Map Store Manager application.
+
+This is the complete UML Diagram:
+
