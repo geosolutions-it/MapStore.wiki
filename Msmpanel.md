@@ -2,4 +2,4 @@ Class: MSMPanel
 
 Panel that contains MapStoreManager grid.
 
-MSMPanel.png
+![MapStore Architecture](http://demo.geo-solutions.it/share/mapstorewiki/MSMPanel.png)
