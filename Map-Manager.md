@@ -77,5 +77,3 @@ A message confirming the cancellation showing the id of the resource
 This section describes the Javascript classes that implement the Map Store Manager application.
 
 This is the complete UML Diagram:
-
-[UmlMapStoreManager](wiki/Uml Map Store Manager)
