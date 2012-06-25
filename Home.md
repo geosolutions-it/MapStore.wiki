@@ -7,7 +7,7 @@ The following figure shows the components of the architecture on which the proje
 ![MapStore Architecture](http://demo.geo-solutions.it/share/mapstorewiki/MapStore.jpg)
 
 * [MapManager](wiki/Map Manager) allow the user to create, delete and search maps.
-* [GeoStore](https://github.com/geosolutions-it/geostore/wiki) is an open source Java enterprise application for storing, searching and retrieving data on the fly.
+* [GeoStore](https://github.com/geosolutions-it/geostore/wiki) is an open source Java enterprise application for storing, searching and retrieving data on the fly. GeoStore implements a flexible and modular infrastructure developed on top of Java Enterprise technology in order to create, manage, navigate and search map definitions. GeoStore integrates the authentication and authorization management as per Role Based Access Control (RBAC) paradigm. This protects maps from unauthorized access. The standard storage mechanism of GeoStore consists of a DBMS: Oracle and PostgreSQL are supported. 
 * [Http-Proxy](https://github.com/geosolutions-it/http-proxy/wiki) is a forward proxy http to allow the viewer and the composer to make calls cross origin to external servers.
 
 
