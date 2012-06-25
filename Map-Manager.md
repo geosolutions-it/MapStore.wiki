@@ -82,12 +82,12 @@ This is the complete UML Diagram:
 
 This is the list of core classes:
 
-1. [MSMPanel](MSMPanel)
-2. [MSMGridPanel](MSMGridPanel)
-3. [MSMIframe](MSMIframe)
-4. [MSMPagingToolbar](MSMPagingToolbar)
-5. [EXT.form.TextField](EXTformTextField)
-6. [Ext.ux.grid.RowExpander](ExtuxgridRowExpander)
-7. [Ext.XTemplate](ExtXTemplate)
-8. [Ext.data.JsonStore](ExtdataJsonStore)
-9. [MSMLogin](MSMLogin)
+1. [MSMPanel](MSM Panel)
+2. [MSMGridPanel](MSM Grid Panel)
+3. [MSMIframe](MSM Iframe)
+4. [MSMPagingToolbar](MSM Paging Toolbar)
+5. [EXT.form.TextField](EXT form Text Field)
+6. [Ext.ux.grid.RowExpander](Ext ux grid Row Expander)
+7. [Ext.XTemplate](Ext XTemplate)
+8. [Ext.data.JsonStore](Ext data JsonStore)
+9. [MSMLogin](MSM Login)
