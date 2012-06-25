@@ -18,7 +18,7 @@ you have to initialize and pull this component. Do this by running the following
     you@prompt:~/mapstore$ git submodule update (atr this step enter the required user name and password if needed)
     you@prompt:~/mapstore$ ant init (to assemble the ringoJS server side JavaScript)
 
-## Running in development mode
+## Running MapStore in development mode
 
 The **MapComposer** application can be run in development mode. In development mode, individual scripts are available to a debugger. To run the application in development mode, run `ant debug`:
 
@@ -30,4 +30,22 @@ By default, the application runs on port 8081.  To change this, you can set the 
 
     you@prompt:~/mapstore$ ant -Dapp.port=9080 debug
 
-## Preparing the application for deployment
+## Preparing MapStore for deployment
+
+* MapStore needs GeoStore in order to save and organize maps. Before deploy MapStore in your servlet container, read 
+the GeoStore build and configuration instructions [here](https://github.com/geosolutions-it/geostore/wiki/Building-instructions). 
+
+* MapStore needs also Http-Proxy to manage cross origin calls. Before deploy you MapStore instance, read the Http-Proxy build and configuration instructions [here](https://github.com/geosolutions-it/http-proxy/wiki)
+
+The MapStore application can be run in distribution mode. In distribution mode, scripts are concatenated and minified.
+Before moving your application to a production environment, run ant with the "dist" target.  The "dist" target will result in a directory that can be dropped in a servlet container like [Apache Tomcat](http://tomcat.apache.org/download-60.cgi).
+
+    you@prompt:~$ cd mapstore
+    you@prompt:~/mapstore$ ant dist
+
+After the build you will have two new directories created:
+
+* mapcomposer/build/mapcomposer
+* mapmanager/build/mapmanager
+
+To deploy your MapStore move these directories to your production environment (e.g. a  servlet container).
