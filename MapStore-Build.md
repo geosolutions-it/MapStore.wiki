@@ -58,6 +58,8 @@ After the Maven build phase move the **xmlJsonTranslate.war** file to your servl
  
     ...
 
+### MapStore build and deployment
+ 
 The MapStore application can be run in distribution mode. In distribution mode, scripts are concatenated and minified.
 Before moving your application to a production environment, run ant with the "dist" target.  The "dist" target will result in a directory that can be dropped in a servlet container like [Apache Tomcat](http://tomcat.apache.org/download-60.cgi).
 
@@ -67,7 +69,38 @@ Before moving your application to a production environment, run ant with the "di
 After the build you will have two new directories created:
 
 * mapcomposer/build/mapcomposer
-* mapmanager/build/mapmanager
+* mapmanager/build/mapstore
 
-To deploy your MapStore move these directories to your servlet container.
+To deploy your MapStore move the built 'mapstore' and 'mapcomposer' directories to your servlet container.
+ 
+### Configuring MapStore
+
+**MapManager configurations** : go to the deployed 'mapstore/src' directory and edit the 'config.js' file to set the own URLs (**basically you have only modify the 'localhost:8080' if needed).
+
+**MapComposer** : go to the deployed 'mapcomposer/WEB-INF/app/static' directory and edit the 'urlConfig.js' file to set:
+
+*  The GeoStore URL
+*  The Http-Proxy URL 
+*  A list of additionals URLs of WMS sources to load at startup:
+
+This is an example of the 'urlConfig.js' configuration:
+
+    {
+       "geoStoreBase":"http://localhost:8080/geostore/rest/",
+       "proxy":"/http_proxy/proxy/?url=",
+       "gsSources":[
+          {
+             "url":"http://demo1.geo-solutions.it/geoserver/ows",
+             "title":"FDH GeoServer",
+             "layerBaseParams":{
+                "TILED":true,
+                "TILESORIGIN":"-20037508.34,-20037508.34"
+             }
+          },
+          {
+             "url":"http://demo.geo-solutions.it/geoserverdemo/ows",
+             "title":"DEMO GeoServer"
+          }
+       ]
+    }
  
