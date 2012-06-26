@@ -70,6 +70,8 @@ Alert appears to confirm the deletion of the resource
 
 * **Edit Metadata** widget:
 
+![Application](http://demo.geo-solutions.it/share/mapstorewiki/editmetadata_widget.png)
+
 This widget allow you to edit the metadata associated to the map
 ## UML Class Diagram
 
