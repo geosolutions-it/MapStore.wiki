@@ -24,7 +24,7 @@ This widget allows the user to open an iframe containing MapComposer application
 
 ![Application](http://demo.geo-solutions.it/share/mapstorewiki/newmap_iframe.png)
 
-The resource can be found for display, for edit and for delete (in agreement with the user's permissions).
+The resource can be found for viewing, editing, and deleting resources. You can also edit the metadata associated with the map (in accordance with the user's permissions).
 
 ![Application](http://demo.geo-solutions.it/share/mapstorewiki/newmap_resource_add.png)
 
