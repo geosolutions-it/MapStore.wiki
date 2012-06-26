@@ -10,12 +10,12 @@ MapManager, using a single interface, allow the user to create, delete and searc
 ![Application](http://demo.geo-solutions.it/share/mapstorewiki/application.png)
 
 ## The application contains several types of widgets.
-1. **Search-Tool** widgets:
+* **Search-Tool** widgets:
 The widget allow you to filter the resources contained in GeoStore and displayed in the grid via a text search. With the Reset button displays all resources.
 
 ![Application](http://demo.geo-solutions.it/share/mapstorewiki/searchtool_widgets.png)
 
-2. **New Map** widgets:
+* **New Map** widgets:
 
 ![Application](http://demo.geo-solutions.it/share/mapstorewiki/newmap_widgets.png)
 
@@ -28,13 +28,13 @@ The resource can be found for display, for edit and for delete (in agreement wit
 
 ![Application](http://demo.geo-solutions.it/share/mapstorewiki/newmap_resource_add.png)
 
-3. **Expande All - Collapse All** widget:
+* **Expande All - Collapse All** widget:
 
 This widget allow you to expand and collapse all the resources of the grid
 
 ![Application](http://demo.geo-solutions.it/share/mapstorewiki/expande_collapse_widget.png)
 
-4. **View Map** widget:
+* **View Map** widget:
 
 This widget allow you to view the associated resource (MapComposer iFrame).
 
@@ -44,7 +44,7 @@ You do not have the ability to introduce changes to the map.
 
 ![Application](http://demo.geo-solutions.it/share/mapstorewiki/viewmap_widget_iframe.gif)
 
-5. **Edit Map** widget:
+* **Edit Map** widget:
 
 This widget allow you to edit the associated resource (MapComposer iFrame).
 
@@ -58,7 +58,7 @@ If the map is changed and the user closes the resource without saving it an aler
 
 ![Application](http://demo.geo-solutions.it/share/mapstorewiki/editmap_widget_iframe_save_alert.png)
 
-6.**Delete Map** widget:
+* **Delete Map** widget:
 
 This widget allow you to delete the associated resource (MapComposer iFrame).
 
