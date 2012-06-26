@@ -48,7 +48,7 @@ You do not have the ability to introduce changes to the map.
 
 This widget allow you to edit the associated resource (MapComposer iFrame).
 
-![Application](http://demo.geo-solutions.it/share/mapstorewiki/editmap_widget.gif)
+![Application](http://demo.geo-solutions.it/share/mapstorewiki/editmap_widget.png)
 
 You have the ability to introduce changes to the map.
 
