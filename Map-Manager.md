@@ -24,7 +24,7 @@ This widget allows the user to open an iframe containing MapComposer application
 
 ![Application](http://demo.geo-solutions.it/share/mapstorewiki/newmap_iframe.png)
 
-The resource can be found for viewing, editing, and deleting resources. You can also edit the metadata associated with the map (in accordance with the user's permissions).
+The resource can be found for viewing, editing, and deleting resources. You can also edit the metadata associated to the map (in accordance with the user's permissions).
 
 ![Application](http://demo.geo-solutions.it/share/mapstorewiki/newmap_resource_add.png)
 
@@ -74,6 +74,7 @@ A message confirming the cancellation showing the id of the resource
 
 * **Edit Metadata** widget:
 
+This widget allow you to edit the metadata associated to the map
 ## UML Class Diagram
 
 This section describes the Javascript classes that implement the Map Store Manager application.
