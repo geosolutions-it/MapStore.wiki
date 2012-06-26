@@ -10,12 +10,12 @@ MapManager, using a single interface, allow the user to create, delete and searc
 ![Application](http://demo.geo-solutions.it/share/mapstorewiki/application.png)
 
 ## The application contains several types of widgets.
-1. **Search-Tool** widgets (Figure 2):
+1. **Search-Tool** widgets:
 The widget allow you to filter the resources contained in GeoStore and displayed in the grid via a text search. With the Reset button displays all resources.
 
 ![Application](http://demo.geo-solutions.it/share/mapstorewiki/searchtool_widgets.png)
 
-2. **New Map** widgets (Figure 3):
+2. **New Map** widgets:
 
 ![Application](http://demo.geo-solutions.it/share/mapstorewiki/newmap_widgets.png)
 
