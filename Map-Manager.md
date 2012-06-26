@@ -70,9 +70,10 @@ Alert appears to confirm the deletion of the resource
 
 * **Edit Metadata** widget:
 
+This widget allow you to edit the metadata associated to the map
+
 ![Application](http://demo.geo-solutions.it/share/mapstorewiki/editmetadata_widget.png)
 
-This widget allow you to edit the metadata associated to the map
 ## UML Class Diagram
 
 This section describes the Javascript classes that implement the Map Store Manager application.
