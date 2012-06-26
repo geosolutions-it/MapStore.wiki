@@ -72,6 +72,8 @@ A message confirming the cancellation showing the id of the resource
 
 ![Application](http://demo.geo-solutions.it/share/mapstorewiki/deletemap_widget_iframe_success.png)
 
+* **Edit Metadata** widget:
+
 ## UML Class Diagram
 
 This section describes the Javascript classes that implement the Map Store Manager application.
