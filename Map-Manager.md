@@ -68,10 +68,6 @@ Alert appears to confirm the deletion of the resource
 
 ![Application](http://demo.geo-solutions.it/share/mapstorewiki/deletemap_widget_iframe_alert.png)
 
-A message confirming the cancellation showing the id of the resource
-
-![Application](http://demo.geo-solutions.it/share/mapstorewiki/deletemap_widget_iframe_success.png)
-
 * **Edit Metadata** widget:
 
 This widget allow you to edit the metadata associated to the map
