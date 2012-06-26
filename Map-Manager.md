@@ -74,6 +74,10 @@ This widget allow you to edit the metadata associated to the map
 
 ![Application](http://demo.geo-solutions.it/share/mapstorewiki/editmetadata_widget.png)
 
+If you press the button opens a form for editing Metadata
+
+
+
 ## UML Class Diagram
 
 This section describes the Javascript classes that implement the Map Store Manager application.
