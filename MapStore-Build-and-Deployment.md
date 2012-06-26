@@ -52,7 +52,14 @@ The MapComposer component provide two GUI tools that allows the user to **import
     you@prompt:~/mapstore$ cd mapcomposer/backend/xmlJsonTranslate
     you@prompt:~$ mvn install (Maven build)
 
-After the Maven build phase move the **xmlJsonTranslate.war** file to your servlet container. To enable the xmlJsonTranslate inside the MapComposer configuration you have to add the following property to the composer configuration placed in the mapstore/mapcomposer/app/templates/composer.html:
+After the Maven build phase move the **xmlJsonTranslate.war** file to your servlet container. 
+About the xmlJsonTranslate configuration make sure you have set a correct **temp** path inside the **app.properties** file (if the application is already running you have to reload it). Following an example:
+
+    ### Temp directory
+    temp=yourtomcatdir/webapps/xmlJsonTranslate/temp
+
+
+To enable the xmlJsonTranslate inside the MapComposer configuration you have to add the following property to the composer configuration placed in the mapstore/mapcomposer/app/templates/composer.html:
      
     ...
  
