@@ -1,8 +1,8 @@
 MapManager, using a single interface, allow the user to create, delete and search maps, generate an embed link to put a map in a web site, share your own maps with other users. This is performed interacting with GeoStore. MapManager supports both authentication and definition of access policies to protect maps managed by GeoStore.
 
 **Resources** (maps created by users) are displayed in a grid that describes content by using the following attributes:
-* **Resource Id:** unique identifier of the resource
 * **Name:** name assigned by the user to the resource
+* **Owner:** owner of the resource
 * **Description:** description assigned by the user to the resource
 * **Date Creation:** creation date of the resource
 * **Last Update:** last update of the resource
