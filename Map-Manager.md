@@ -76,7 +76,7 @@ This widget allow you to edit the metadata associated to the map
 
 If you press the button opens a form for editing Metadata
 
-
+![Application](http://demo.geo-solutions.it/share/mapstorewiki/editmetadata_widget_form.png)
 
 ## UML Class Diagram
 
