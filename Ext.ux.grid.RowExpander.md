@@ -7,7 +7,7 @@ expand all row
 collapse all row
 
 3. metadataEdit(mapId,name,desc)
-function to open Map Composer in Iframe to create, view and edit maps
+function to edit the metadata (name and description) associated to the map
 
 4. openMapComposer(mapUrl,userProfile,idMap,desc)
 function to open Map Composer in Iframe to create, view and edit maps
