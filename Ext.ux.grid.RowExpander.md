@@ -6,7 +6,7 @@ expand all row
 2. collapseAll()
 collapse all row
 
-3. openMapComposer(mapUrl,userProfile,idMap,desc)
+3. metadataEdit(mapId,name,desc)
 function to open Map Composer in Iframe to create, view and edit maps
 
 4. openMapComposer(mapUrl,userProfile,idMap,desc)
