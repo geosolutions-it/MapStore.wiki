@@ -1,1 +1,1 @@
-![Application](http://demo.geo-solutions.it/share/mapstorewiki/Main.gif)
+![Application](http://demo.geo-solutions.it/share/mapstorewiki/Main.jpeg)
