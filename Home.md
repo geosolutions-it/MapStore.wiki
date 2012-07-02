@@ -1,5 +1,3 @@
-
-# Introduction
 [MapStore ](http://mapstore.geo-solutions.it) has been developed to create, save, browse and share in a simple and intuitive way mashups created using content from sources server like **Google Maps**, **OpenStreetMap**, **MapQuest** or specific servers provided by your organization or anyone else. MapStore consists of two main components as **MapManager** and **GeoStore**, respectively front-end and back-end.
 
 # Components
@@ -13,9 +11,9 @@ The following figure shows the components of the architecture on which the proje
 * [GeoStore](https://github.com/geosolutions-it/geostore/wiki) is an open source Java enterprise application for storing, searching and retrieving data on the fly. GeoStore implements a flexible and modular infrastructure developed on top of Java Enterprise technology in order to create, manage, navigate and search map definitions. GeoStore integrates the authentication and authorization management as per Role Based Access Control (RBAC) paradigm. This protects maps from unauthorized access. The standard storage mechanism of GeoStore consists of a DBMS: Oracle and PostgreSQL are supported. 
 * [Http-Proxy](https://github.com/geosolutions-it/http-proxy/wiki) is a forward HTTP proxy to allow the viewer and the composer to make cross origin calls to external servers.
 
+# Build Instructions
 ### You can read the **MapStore** build instructions [here](wiki/MapStore Build and Deployment).
 ***
-
 
 
 
