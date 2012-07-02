@@ -42,11 +42,11 @@ the GeoStore build and configuration instructions [here](https://github.com/geos
 
 **To run this command you need [cURL](http://curl.haxx.se/download.html).**
 
-You can directly download the **GeoStore 1.0 release** [here](http://maven.geo-solutions.it/it/geosolutions/geostore/geostore-webapp/1.0/geostore-webapp-1.0.war)
+You can directly download the **GeoStore 1.0 release** [here](http://demo.geo-solutions.it/share/github/geostore/downloads/geostore.war)
 
 MapStore needs also **Http-Proxy** to manage cross origin calls. Before deploy you MapStore instance, read the Http-Proxy build and configuration instructions [here](https://github.com/geosolutions-it/http-proxy/wiki).
 
-You can directly download the **http_proxy 1.0 release** [here](http://demo.geo-solutions.it/share/github/http-proxy/http_proxy.war)
+You can directly download the **http_proxy 1.0 release** [here](http://demo.geo-solutions.it/share/github/http-proxy/downloads/http_proxy.war)
 
 The MapComposer component provide two GUI tools that allows the user to **import/export** map context. To enable these tools you have to build and deploy the **xmlJsonTranslate** service in your servlet container. To do this enter the followig command in mapstore directory:
 
