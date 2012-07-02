@@ -15,5 +15,7 @@ The following figure shows the components of the architecture on which the proje
 You can read the **MapStore** build instructions [here](wiki/MapStore Build and Deployment).
 ***
 
+# Deploy Instructions
+**todo**
 
 
