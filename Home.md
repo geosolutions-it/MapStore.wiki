@@ -12,6 +12,6 @@ The following figure shows the components of the architecture on which the proje
 * [Http-Proxy](https://github.com/geosolutions-it/http-proxy/wiki) is a forward HTTP proxy to allow the viewer and the composer to make cross origin calls to external servers.
 
 # Build and Deploy Instructions
-You can read the **MapStore** build instructions [here](wiki/MapStore Build and Deployment).
+You can read the **MapStore** build and deploy instructions [here](wiki/MapStore Build and Deployment).
 
 
