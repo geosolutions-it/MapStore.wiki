@@ -42,6 +42,8 @@ the GeoStore build and configuration instructions [here](https://github.com/geos
 
 **To run this command you need [cURL](http://curl.haxx.se/download.html).**
 
+You can directly download the **GeoStore 1.0 release** [here](http://maven.geo-solutions.it/it/geosolutions/geostore/geostore-webapp/1.0/geostore-webapp-1.0.war)
+
 MapStore needs also **Http-Proxy** to manage cross origin calls. Before deploy you MapStore instance, read the Http-Proxy build and configuration instructions [here](https://github.com/geosolutions-it/http-proxy/wiki).
 
 You can directly download the **http_proxy 1.0 release** [here](http://demo.geo-solutions.it/share/github/http-proxy/http_proxy.war)
