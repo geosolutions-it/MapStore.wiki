@@ -1,7 +1,8 @@
+# Introduction
 [MapStore ](http://mapstore.geo-solutions.it) has been developed to create, save, browse and share in a simple and intuitive way mashups created using content from sources server like **Google Maps**, **OpenStreetMap**, **MapQuest** or specific servers provided by your organization or anyone else. MapStore consists of two main components as **MapManager** and **GeoStore**, respectively front-end and back-end.
 
+# Components
 The following figure shows the components of the architecture on which the project is based.
-
 ![MapStore Architecture](http://demo.geo-solutions.it/share/mapstorewiki/MapStore.jpg)
 
 * [MapManager](wiki/Map Manager) allow the user to create, delete and search maps.
