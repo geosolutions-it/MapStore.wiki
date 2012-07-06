@@ -15,7 +15,7 @@ you have to initialize and pull this component. Do this by running the following
  
     you@prompt:~$ cd mapstore/
     you@prompt:~/mapstore$ git submodule init
-    you@prompt:~/mapstore$ git submodule update (atr this step enter the required user name and password if needed)
+    you@prompt:~/mapstore$ git submodule update (at this step enter the required user name and password if needed)
     you@prompt:~/mapstore$ ant init (to assemble the ringoJS server side JavaScript)
 
 ## Running MapStore in development mode
