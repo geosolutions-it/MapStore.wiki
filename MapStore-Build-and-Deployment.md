@@ -2,7 +2,7 @@ These instructions describe how to build and deploy MapStore assuming you have a
 
 ## Getting a copy of the application
 
-To get a copy of the application source code, use:
+To get a copy of the application source code, use this command **from the GIT shell**:
 
     you@prompt:~$ git clone https://github.com/geosolutions-it/mapstore.git
 
