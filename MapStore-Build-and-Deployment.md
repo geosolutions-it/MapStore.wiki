@@ -73,7 +73,7 @@ To enable the xmlJsonTranslate inside the MapComposer configuration you have to 
     app = new GeoExplorer.Composer({
           modified: false,
           proxy: proxy,
-          xmlJsonTranslateService: "http://youthost:yourport/xmlJsonTranslate/",
+          xmlJsonTranslateService: "http://yourhost:yourport/xmlJsonTranslate/",
           defaultSourceType: "gxp_wmssource",
           renderToTab : 'appTabs',
  
