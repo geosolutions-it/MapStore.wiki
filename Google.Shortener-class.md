@@ -1,5 +1,8 @@
-class: Google.Shortener 
+Class: Google.Shortener 
+
 location: MSMUtil.js
+
+requires: Ext Js
 
 Access Google service to shorten urls.
 See also [Google Documentation](https://developers.google.com/url-shortener/v1/getting_started).
