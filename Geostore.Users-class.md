@@ -34,5 +34,6 @@ users.create(
     password:'verysecret', 
     role:'USER' }, 
    function(response){  // callback
-	/* DO SOMETHING */															 });
+	/* DO SOMETHING */	
+});
 ```
