@@ -97,3 +97,5 @@ This is the list of core classes:
 7. [Ext.XTemplate](Ext.XTemplate)
 8. [Ext.data.JsonStore](Ext.data.JsonStore)
 9. [MSMLogin](MSMLogin class)
+10. [MSMUserManager](MSMUserManager class)
+11. [MSMUtil](MSMUtil package)
