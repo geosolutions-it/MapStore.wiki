@@ -82,13 +82,19 @@ If you press the button opens a form for editing Metadata
 
 This widget allows users to make a copy of a map. The copy is a new map whose owner is the current user. Only authenticated users can clone maps.
 
+![Clone Map button](http://dl.dropbox.com/u/645186/GeoSolutions/cm_button.png)
+
 * **User Manager** widget:
 
 This button opens the User Manager Window, where admins can manage users (i.e. create a new user, search a user, delete an existing user). For readability we describe the User Manager in a different [page](User Manager).
 
+![User Manager Button](http://dl.dropbox.com/u/645186/GeoSolutions/um_button.png)
+
 * **Social links** widget:
 
 Users can share maps on Facebook or Twitter clicking on the corresponding buttons.
+
+![Social Links](http://dl.dropbox.com/u/645186/GeoSolutions/social_links.png)
 
 ## UML Class Diagram
 
