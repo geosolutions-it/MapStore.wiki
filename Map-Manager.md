@@ -84,7 +84,7 @@ This widget allows users to make a copy of a map. The copy is a new map whose ow
 
 * **User Manager** widget:
 
-This button opens the User Manager Window, where admins can manage users (i.e. create a new user, search a user, delete an existing user).
+This button opens the User Manager Window, where admins can manage users (i.e. create a new user, search a user, delete an existing user). For readability we describe the User Manager in a different [page](User Manager).
 
 * **Social links** widget:
 
