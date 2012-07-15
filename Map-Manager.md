@@ -92,7 +92,7 @@ This button opens the User Manager Window, where admins can manage users (i.e. c
 
 * **Social links** widget:
 
-Users can share maps on Facebook or Twitter clicking on the corresponding buttons. The shared shortened url (e.g. http://goo.gl/OfvKK) opens the selected map in Map Viewer.
+Users can share maps on Facebook or Twitter clicking on the corresponding buttons. The shortened shared url (e.g. http://goo.gl/OfvKK, link broken) opens the selected map in Map Composer.
 
 ![Social Links](http://dl.dropbox.com/u/645186/GeoSolutions/social_links.png)
 
