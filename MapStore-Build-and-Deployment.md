@@ -94,7 +94,7 @@ After the build you will have two new directories created:
 
 To deploy your MapStore move the built 'mapstore' and 'mapcomposer' directories to your servlet container.
  
-### Configuring MapStore
+## Configuring MapStore
 
 **MapManager configurations** : go to the deployed 'mapstore/src' directory and edit the 'config.js' file to set the own URLs (basically you have only modify the 'localhost:8080' if needed).
 
