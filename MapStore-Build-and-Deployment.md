@@ -111,7 +111,8 @@ MapStore uses Google Shortener service to make shorter (and prettier) urls to sh
 * Redeploy _http_proxy_, if necessary,
 * Check if the proxy works correctly,
 ```
-curl -XPOST -H 'Content-type: application/json' -d '{longUrl:"http://repubblica.it"}' http://localhost:8080/http_proxy/proxy/?url=https%3A//www.googleapis.com/urlshortener/v1/url%3Fkey%3DYOUR_API_KEY
+curl -XPOST -H 'Content-type: application/json' -d '{longUrl:"http://repubblica.it"}' 
+http://localhost:8080/http_proxy/proxy/?url=https%3A//www.googleapis.com/urlshortener/v1/url%3Fkey%3DYOUR_API_KEY
 ```
 
 
