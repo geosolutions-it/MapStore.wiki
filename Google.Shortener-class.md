@@ -7,7 +7,15 @@ requires: Ext Js
 Access Google service to shorten urls.
 See also [Google Documentation](https://developers.google.com/url-shortener/v1/getting_started).
 
-Usage example
+### Cross browser calls
+
+This component makes cross browser calls because it relies on an external rest service. The current implementation uses the http_proxy developed by GeoSolutions. Hence, you need to add Google url to proxy config file _proxy.properties_.
+
+* Add _www.googleapis.com_ to _hostnameWhitelist_,
+* Add _(.*google.*)_ (or another regexp) to _reqtypeWhitelist.fdh_,
+* Redeploy _http_proxy_, if necessary.
+
+### Usage examples
 
 ```javascript
 var shortener = new Google.Shortener({ 
