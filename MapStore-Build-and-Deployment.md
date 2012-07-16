@@ -98,7 +98,7 @@ To deploy your MapStore move the built 'mapstore' and 'mapcomposer' directories 
 
 **MapManager configurations** : go to the deployed 'mapstore/src' directory and edit the 'config.js' file to set the own URLs (basically you have only modify the 'localhost:8080' if needed).
 
-### Google Apis
+<!---### Google Apis
 
 Since MapStore uses some Google service, you need a Google api key in your _config.js_ file. [Here](https://developers.google.com/url-shortener/v1/getting_started) some instruction to get started.
 
@@ -113,7 +113,7 @@ MapStore uses Google Shortener service to make shorter (and prettier) urls to sh
 ```
 curl -XPOST -H 'Content-type: application/json' -d '{longUrl:"http://repubblica.it"}' 
 http://localhost:8080/http_proxy/proxy/?url=https%3A//www.googleapis.com/urlshortener/v1/url%3Fkey%3DYOUR_API_KEY
-```
+```-->
 
 
 **MapComposer configurations** : go to the deployed 'mapcomposer/WEB-INF/app/static' directory and edit the 'urlConfig.js' file to set:
