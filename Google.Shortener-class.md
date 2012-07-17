@@ -1,3 +1,5 @@
+<font color="red">**WARN: don't use this class because of a related pending [issue](https://github.com/geosolutions-it/mapstore/issues/4).**</font>
+
 Class: Google.Shortener 
 
 location: MSMUtil.js
