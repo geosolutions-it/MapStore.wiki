@@ -9,7 +9,7 @@ See also [Google Documentation](https://developers.google.com/url-shortener/v1/g
 
 ### Cross browser calls
 
-This component makes cross browser calls because it relies on an external rest service. The current implementation uses the http_proxy developed by GeoSolutions. Hence, you need to add Google url to proxy config file _proxy.properties_.
+This component makes cross browser calls because it relies on an external rest service. The current implementation uses the HttpProxy developed by GeoSolutions. Hence, you need to add Google url to proxy config file _proxy.properties_.
 
 * Add _www.googleapis.com_ to _hostnameWhitelist_,
 * Add _(.*google.*)_ (or another regexp) to _reqtypeWhitelist.fdh_,
