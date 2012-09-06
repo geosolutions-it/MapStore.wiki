@@ -96,7 +96,7 @@ To deploy your MapStore move the built 'mapstore' and 'mapcomposer' directories 
  
 ## Configuring MapStore
 
-**MapManager configurations** : go to the deployed 'mapstore/src' directory and edit the 'config.js' file to set the own URLs (basically you have only modify the 'localhost:8080' if needed).
+**MapManager configurations** : go to the deployed 'mapmanager/src' directory and edit the 'config.js' file to set the own URLs (basically you have only modify the 'localhost:8080' if needed).
 
 <!---### Google Apis
 
