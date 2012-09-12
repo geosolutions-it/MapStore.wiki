@@ -123,29 +123,6 @@ exemple:
 				}
 			]
 			
-		},
-		"cswconfig":{
-			"catalogs": [
-					{"name": "Demo1GeoSolutions" , "url": "http://demo1.geo-solutions.it/geonetwork/srv/en/csw", "description": "Iternal GeoNetwork demo"},
-					{"name": "Treviso", "url": "http://ows.provinciatreviso.it/geonetwork/srv/it/csw", "description": "Treviso Geonetwork"},
-					{"name": "kscNet", "url": "http://geoportal.kscnet.ru/geonetwork/srv/ru/csw", "description": "kscNet"},
-					{"name": "CSI-CGIAR", "url": "http://geonetwork.csi.cgiar.org/geonetwork/srv/en/csw", "description" : "CSI-CGIAR"},
-					{"name": "EauFrance", "url": "http://sandre.eaufrance.fr/geonetwork/srv/fr/csw", "description" : "EauFrance"},
-					{"name": "SOPAC", "url": "http://geonetwork.sopac.org/geonetwork/srv/en/csw", "description" : "SOPAC"},
-					{"name": "SADC", "url": "http://www.sadc.int/geonetwork/srv/en/csw", "description" : "SADC"},
-					{"name": "MAPAS", "url": "http://mapas.mma.gov.br/geonetwork/srv/en/csw", "description" : "MAPAS"}
-				],
-			"dcProperty": "title",
-			"initialBBox": {
-			   "minx":-13,
-			   "miny":10,
-				"maxx":-10,
-				"maxy":13
-			}, 
-			"cswVersion": "2.0.2",
-			"filterVersion": "1.1.0",
-			"start": 1,
-			"limit": 10,
-			"timeout": 60000
 		}
+
 	}
