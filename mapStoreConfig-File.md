@@ -58,12 +58,7 @@ exemple:
 	   "proxy":"/http_proxy/proxy/?url=",
 	   "defaultLanguage": "en",
 	   "gsSources":{ 
-			"demo1": {
-						"ptype": "gxp_wmssource",
-						"title": "GeoSolutions server",
-						"projection":"EPSG:900913",
-						"url": "http://demo1.geo-solutions.it/geoserver/ows"
-					},
+
 			"mapquest": {
 				"ptype": "gxp_mapquestsource"
 			}, 
