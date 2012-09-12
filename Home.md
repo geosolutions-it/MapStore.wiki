@@ -14,4 +14,6 @@ The following figure shows the components of the architecture on which the proje
 # Build and Deploy Instructions
 You can read the **MapStore** build and deploy instructions [here](wiki/MapStore Build and Deployment).
 
-
+# Documentation
+ * [Developers](https://github.com/geosolutions-it/mapstore/wiki/Developers-Page)
+ * Users
