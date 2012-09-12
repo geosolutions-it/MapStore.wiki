@@ -1,7 +1,9 @@
-#General
+## General Informations
+
  TODO
-#Plugins
+
+## Plugins
 * [Nominatim Geocoder](https://github.com/geosolutions-it/mapstore/wiki/Nominatim-GeoCoder---Developer)
 
-#Tips and Tricks
+## Tips and Tricks
  TODO
