@@ -17,4 +17,7 @@ For more informations about configuration see the [configuration page](https://g
 * Context Switcher
 
 ## Tips and Tricks
- TODO
+### Remove View Tab
+TODO
+### Add and customize welcome screen
+TODO
