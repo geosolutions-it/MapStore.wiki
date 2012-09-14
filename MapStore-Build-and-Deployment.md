@@ -42,7 +42,7 @@ the GeoStore build and configuration instructions [here](https://github.com/geos
 
 If you want add new users please refer to this [page](https://github.com/geosolutions-it/geostore/wiki/REST-API-examples) of the GeoStore documentation. After the GeoStore deploy you have to run the following command from command line in order to create the 'MAP' Category for mapstore maps.
 
-    curl -u admin:admin -XPOST -H 'Content-type: text/xml' -d '<Category><name>MAP</name></Category>'
+    curl -u admin:admin -XPOST -H "Content-type: text/xml" -d "<Category><name>MAP</name></Category>"
     http://yourhost:yourport/geostore/rest/categories
 
 **To run this command you need [cURL](http://curl.haxx.se/download.html).**
