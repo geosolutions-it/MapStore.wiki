@@ -1,8 +1,7 @@
 ## Introduction
-This plugin allow a textual search using a WFS service.
- 
+This plugin allow a textual case insensitive search using a WFS service. Perform a WFS getFeature with cql filters to allow adding markers on the map on the feature position.
 
-### Configuration
+## Configuration
 
 The plugin can be configured using the outputConfig field to inject the configuration of the WFSSearchComboBox widget used by this plugin.
 
@@ -19,41 +18,37 @@ The plugin can be configured using the outputConfig field to inject the configur
   * **tpl:** Extjs XTemplate to have show results (use fields specified in recordModel configuration)
   * **width:** dimension of the widget. 
 
-A sample configuration below: 
-
+This is a sample configuration uses the geoserver sample data 
 
 	   {
 		  "ptype":"gxp_wfssearchbox",
 		  "outputConfig":{
-			 "url":"http://office.geo-solutions.it/acque/geoserver/SW/ows?",
-			 "typeName":"SW:SF",
+			 "url":"http://localhost:8080/geoserver/sf/ows?",
+			 "typeName":"sf:archsites",
 			 "recordModel":[
 				{
-				   "name":"id",
-				   "mapping":"id"
+				   "name":"cat",
+				   "mapping":"properties.cat"
 				},
 				{
 				   "name":"geometry",
 				   "mapping":"geometry"
 				},
+				
 				{
-				   "name":"codice_ato",
-				   "mapping":"properties.codice_ato"
-				},
-				{
-				   "name":"denominazi",
-				   "mapping":"properties.denominazi"
+				   "name":"str1",
+				   "mapping":"properties.str1"
 				}
 			 ],
-			 "sortBy":"codice_ato",
+			 "sortBy":"cat",
 			 "queriableAttributes":[
-				"codice_ato",
-				"denominazi"
+				"str1",
+				"cat"
 			 ],
-			 "displayField":"codice_ato",
+			 "displayField":"cat",
 			 "pageSize":10,
 			 "width":250,
-			 "tpl":"<tpl for=\".\"><div class=\"search-item\"><h3>{codice_ato}</span></h3>{denominazi}</div></tpl>"
+			 "tpl":"<tpl for=\".\"><div class=\"search-item\"><h3>{cat}</span></h3>{str1}</div></tpl>"
 		  },
 		  "updateField":"geometry",
 		  "zoom":18,
@@ -61,15 +56,51 @@ A sample configuration below:
 		  "index":30
 	   },
 
-the configuration above will perform a WFS GetFeature request with the parameters below : 
+
+
+
+The configuration above will perform a WFS GetFeature request with the parameters below : 
 
     startindex:0
     maxfeatures:10
     service:WFS
     version:1.1.0
     request:GetFeature
-    typeName:SW:SF
+    typeName:sf:archsites
     outputFormat:json
-    sortBy:codice_ato
-    cql_filter:(codice_ato LIKE '%b%') OR (denominazi LIKE '%b%')
+    sortBy:cat
+    cql_filter:(str1 LIKE '%Bob%') OR (cat LIKE '%Bob%')
     srsName:EPSG:900913
+
+### WFS Response 
+So this is a typical response searching "bob":
+
+		{
+		   "type":"FeatureCollection",
+		   "features":[
+			  {
+				 "type":"Feature",
+				 "id":"archsites.22",
+				 "geometry":{
+					"type":"Point",
+					"coordinates":[
+					   -1.1551632581004398E7,
+					   5530530.970137097
+					]
+				 },
+				 "geometry_name":"the_geom",
+				 "properties":{
+					"cat":22,
+					"str1":"Bob Miller"
+				 }
+			  }
+		   ],
+		   "crs":{
+			  "type":"EPSG",
+			  "properties":{
+				 "code":"900913"
+			  }
+		   }
+		}
+
+note the `properties.cat` and `properties.str1` and relative `recordModel` configuration object.
