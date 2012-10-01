@@ -12,7 +12,8 @@ For more informations about configuration see the [configuration page](https://g
 
 ## Plugins
 * [Nominatim Geocoder](https://github.com/geosolutions-it/mapstore/wiki/Nominatim-GeoCoder---Developer)
-
+* [Context Switcher](https://github.com/geosolutions-it/mapstore/wiki/Context-Switcher)
+* [Print Plugin](https://github.com/geosolutions-it/mapstore/wiki/Print-Plugin)
 ## Widgets
 * Context Switcher
 
