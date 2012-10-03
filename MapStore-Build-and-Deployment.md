@@ -116,30 +116,12 @@ http://localhost:8080/http_proxy/proxy/?url=https%3A//www.googleapis.com/urlshor
 ```-->
 
 
-**MapComposer configurations** : go to the deployed 'mapcomposer/WEB-INF/app/static' directory and edit the 'urlConfig.js' file to set:
+**MapComposer configurations** : go to the deployed 'mapcomposer/WEB-INF/app/static/config' directory and edit the 'mapStoreConfig.js' file to set:
 
 *  The GeoStore URL
 *  The Http-Proxy URL 
-*  A list of additionals URLs of WMS sources to load at startup:
+*  A list of additionals URLs of WMS sources to load at startup
+*  Several other configuration about layers and map configurations.
+*  External plugin configuration.
 
-This is an example of the 'urlConfig.js' configuration:
-
-    {
-       "geoStoreBase":"http://localhost:8080/geostore/rest/",
-       "proxy":"/http_proxy/proxy/?url=",
-       "gsSources":[
-          {
-             "url":"http://demo1.geo-solutions.it/geoserver/ows",
-             "title":"FDH GeoServer",
-             "layerBaseParams":{
-                "TILED":true,
-                "TILESORIGIN":"-20037508.34,-20037508.34"
-             }
-          },
-          {
-             "url":"http://demo.geo-solutions.it/geoserverdemo/ows",
-             "title":"DEMO GeoServer"
-          }
-       ]
-    }
- 
+For more information see the [configuration page.](https://github.com/geosolutions-it/mapstore/wiki/mapStoreConfig-File).
