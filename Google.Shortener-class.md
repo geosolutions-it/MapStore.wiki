@@ -38,8 +38,8 @@ var shortener = new Google.Shortener({
 
 Aparently the problem is on SSLException, http_proxy, in JDK 1.6 and since is not possible to update do JDK 1.7 the proposed correction should be:
 
-1. Check if there is any workaround over the SSL validation and use it mantaining the SSL validation
+* Check if there is any workaround over the SSL validation and use it mantaining the SSL validation
 
 or
 
-2. Try to override the SSL validation in order to bypass the SSL validation
+* Try to override the SSL validation in order to bypass the SSL validation
