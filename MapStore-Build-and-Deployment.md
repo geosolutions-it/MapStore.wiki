@@ -14,8 +14,6 @@ The MapStore contains a submodule to manage **CSW** (Catalog Service for the Web
 you have to initialize and pull this component. Do this by running the following command in the mapstore directory:
  
     you@prompt:~$ cd mapstore/
-    you@prompt:~/mapstore$ git submodule init
-    you@prompt:~/mapstore$ git submodule update (at this step enter the required user name and password if needed)
     you@prompt:~/mapstore$ ant init (to assemble the ringoJS server side JavaScript)
 
 ## Running MapStore in development mode
