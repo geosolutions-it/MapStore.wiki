@@ -6,14 +6,14 @@ The **Metadata Explorer**  is an indipendent JavaScript component that can comun
 
 The component provides:
 
-* [Catalog Selection](wiki/Catalog Selection) combobox with remote compatibility check.
-* [Simple Search](wiki/Simple-Search) functionality that allow to perform an "Any Text Search" inside the catalog.
-* [Advanced Search](wiki/Advanced-Search) panel, hidden at first, that allow to perform more complex searches.
+* [Catalog Selection](http://github.com/geosolutions-it/mapstore/wiki/Catalog-Selection) combobox with remote compatibility check.
+* [Simple Search](http://github.com/geosolutions-it/mapstore/wiki/Simple-Search) functionality that allow to perform an "Any Text Search" inside the catalog.
+* [Advanced Search](http://github.com/geosolutions-it/mapstore/wiki/Advanced-Search) panel, hidden at first, that allow to perform more complex searches.
 
 The results of a performed search are shown in a grid below the search panel, and each row inside the grid can be expanded to see a more exhaustive presentation of data about the related record. Inside this view there are also some buttons, for interaction with a map that could be in the same page.
 
 ![CSW Viewer](http://demo.geo-solutions.it/share/cswwiki/screenshot.png)
 
-* [Requirements](wiki/Requirements)
+* [Requirements](http://github.com/geosolutions-it/mapstore/wiki/Requirements)
 
-* [Search Results Analysis](wiki/Search Results Analysis)
+* [Search Results Analysis](http://github.com/geosolutions-it/mapstore/wiki/Search-results-analysis)
