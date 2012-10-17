@@ -52,7 +52,7 @@
   defined in `data/georeferences.js`.
 * `cswconfig`: configuration for cswViewer (if present).
 
-exemple: 
+example: 
 
 	{
 	   "geoStoreBase":"http://localhost:8080/geostore/rest/",
@@ -119,6 +119,11 @@ exemple:
 				}
 			]
 			
-		}
-
+		},
+		"customTools": [
+				{
+				ptype: "gxp_googleearth",
+				actionTarget: {target: "paneltbar", index: 24}
+				}
+			]
 	}
