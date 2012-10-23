@@ -1,3 +1,22 @@
+## How to enable the plugin
+In order to enable the print plugin follow this simple steps:
+
+1. Download GeoServer with the print plugin following the installation instruction in the [official web documentation](http://docs.geoserver.org/latest/en/user/community/printing/index.html)
+2. Go to the:
+
+           you@prompt:~$ mapstore/mapcomposer/app/static/externals/PrintPreview/examples
+3. Copy the 'Arrow_North_CFCF.svg' and the 'print_header.png' files inside the following directory:
+
+           you@prompt:~$ GEOSERVER_DATA_DIR/www/print
+4. Copy the 'config.yaml' file inside the following directory:
+
+           you@prompt:~$ GEOSERVER_DATA_DIR/printing
+5. Enable the print plugin script import inside the composer.html/viewer.html files by decommenting this code fragment:
+
+        <!-- PrintPreview resources 
+        <link rel="stylesheet" type="text/css" href="externals/PrintPreview/resources/css/printpreview.css">
+        <script type="text/javascript" src="script/PrintPreview.js"></script> -->
+ 
 ## Needed files in build Config
 
 *  `GeoExt/plugins/PrintPageField.js`
