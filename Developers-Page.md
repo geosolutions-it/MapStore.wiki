@@ -12,12 +12,11 @@ For more informations about configuration see the [configuration page](https://g
 
 ## Plugins
 * [Nominatim Geocoder](https://github.com/geosolutions-it/mapstore/wiki/Nominatim-GeoCoder---Developer)
-* [Context Switcher](https://github.com/geosolutions-it/mapstore/wiki/Context-Switcher)
 * [Print Plugin](https://github.com/geosolutions-it/mapstore/wiki/Print-Plugin)
 * [WFS Search](https://github.com/geosolutions-it/mapstore/wiki/WFS-Search)
 
 ## Widgets
-* Context Switcher
+* [Context Switcher](https://github.com/geosolutions-it/mapstore/wiki/Context-Switcher)
 
 ## Tips and Tricks
 ### Remove View Tab
