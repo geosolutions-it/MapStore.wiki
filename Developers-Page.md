@@ -32,4 +32,10 @@ In some cases dont need to use an ExtJs TabPanel as viewer/composer container. F
             });
 
 ### Add and customize welcome screen
-TODO
+
+If you want you can add a welcome sceen during the viewer loading. To do this is very simple by following these steps:
+
+1. Go to the composer.html/viewer.html and uncomment the relative code to import the relavant script
+2. MapStore provide for you a default welcome sceen. If you want to customize this please edit the relevant CSS inside the mapstore.css file. The welcome sceen CSS names are: 
+
+         #loading-mask, #loading, #loading .loading-indicator
