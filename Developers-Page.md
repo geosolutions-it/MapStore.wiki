@@ -20,6 +20,16 @@ For more informations about configuration see the [configuration page](https://g
 
 ## Tips and Tricks
 ### Remove View Tab
-TODO
+
+In some cases dont need to use an ExtJs TabPanel as viewer/composer container. For example if we dont use the MetadataExplorer tool. In these cases if you want you can use a simple ExtJs Panel and change the container type. As you can see from the following code this is very simple by modifying the relevant code inside the Composer.html and Viewer.html files. 
+
+            var appTabs = new Ext.Panel({    // Use Ext.Panel as a new container
+                region: "center",
+		        layout: "fit",               // Set a proper layout for the new container type
+                border : false,
+                id : "appTabs",
+                enableTabScroll: true
+            });
+
 ### Add and customize welcome screen
 TODO
