@@ -39,3 +39,20 @@ If you want you can add a welcome sceen during the viewer loading. To do this is
 2. MapStore provide for you a default welcome sceen. If you want to customize this please edit the relevant CSS inside the mapstore.css file. The welcome sceen CSS names are: 
 
          #loading-mask, #loading, #loading .loading-indicator
+
+### Enable the Graticule Plugin
+
+In order to enable the graticule plugin please add the followig property to the 'app' definitions inside the composer.html and/or viewer.html:
+
+`showGraticule: true,` 
+
+Follow aconfiguration example:
+
+         app = new GeoExplorer.Composer({
+                ...
+                sources: sources,
+		        showGraticule: true,
+                ...
+         }, mapIdentifier, authorization, fullScreen); 
+
+Make attention that this Plugin only work if the map projection is EPSG:4326. 
