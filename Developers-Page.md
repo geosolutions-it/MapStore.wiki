@@ -58,4 +58,54 @@ Follow aconfiguration example:
 Make attention that this Plugin only work if the map projection is EPSG:4326. 
 
 ### Add a new submodule
-TODO
+In MapStore you can add a new submodule in order to integrate external functionalities. To do this is very simple and you can follow the 'csw' module intergration located at:
+
+        you@prompt:~$ cd mapstore/
+        you@prompt:~$ cd mapcomposer/app/static/externals/csw
+
+In order to add a new external submodule (you have also the possibility to use a Git submodule) you have to follow these steps:
+
+1. Copy you submodule at the following path:
+
+        you@prompt:~$ cd mapcomposer/app/static/externals
+
+2. Then link the module dependencies to the 'mapcomposer' editing the 'buildjs.cfg' dependencies file  located at:
+
+        you@prompt:~$ cd mapstore/mapcomposer
+
+   Following the 'metadataexplorer' example in this file:
+
+           [metadataexplorer.js]
+           root = app/static/externals/csw
+
+           include =
+               src/CSWCatalogChooser.js
+               src/CSWGrid.js
+               src/CSWHttpProxy.js
+               src/CSWPagingToolbar.js
+               src/CSWPanel.js
+               src/CSWRecord.js
+               src/CSWRecordsReader.js
+               src/CSWSearchTool.js
+               src/eventHandlers.js
+               lib/ResourceBundle/Bundle.js
+               lib/ResourceBundle/PropertyReader.js
+
+3. Add the new module dependencies to the Ant build script (images, css etc.) located at:
+
+         you@prompt:~$ cd mapstore/
+
+   Following the 'metadataexplorer' example in this file: 
+
+        <!-- copy metadataexplorer css  -->
+        <copy todir="${composerbuild}/${ant.project.name}/WEB-INF/app/static/externals/csw/css">
+            <fileset dir="mapcomposer/app/static/externals/csw/css"/>
+        </copy>
+        <!-- copy metadataexplorer img -->
+        <copy todir="${composerbuild}/${ant.project.name}/WEB-INF/app/static/externals/csw/img">
+            <fileset dir="mapcomposer/app/static/externals/csw/img"/>
+        </copy>
+        <!-- copy metadataexplorer i18n -->
+        <copy todir="${composerbuild}/${ant.project.name}/WEB-INF/app/static/externals/csw/i18n">
+            <fileset dir="mapcomposer/app/static/externals/csw/i18n"/>
+        </copy>
