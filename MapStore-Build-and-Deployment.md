@@ -45,7 +45,7 @@ If you want add new users please refer to this [page](https://github.com/geosolu
 
 **To run this command you need [cURL](http://curl.haxx.se/download.html).**
 
-You can directly download the **GeoStore 1.0 release** [here](http://demo.geo-solutions.it/share/github/geostore/downloads/geostore.war)
+You can directly download the **GeoStore 1.0.1 release** [here](http://demo.geo-solutions.it/share/github/geostore/downloads/geostore.war)
 
 MapStore needs also **Http-Proxy** to manage cross origin calls. Before deploy you MapStore instance, read the Http-Proxy build and configuration instructions [here](https://github.com/geosolutions-it/http-proxy/wiki).
 
