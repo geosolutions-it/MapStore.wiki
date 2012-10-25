@@ -6,6 +6,7 @@ This plugin allow a textual case insensitive search using a WFS service. Perform
 The plugin can be configured using the outputConfig field to inject the configuration of the WFSSearchComboBox widget used by this plugin.
 
 * **updateField:** the field used as geometry
+* **markerFadeoutEnable:** Set to false in order to enable marker fadeOut (default to true),
 * **zoom:** the zoom level to use if the geometry has not a computable bbox (e.g. points) when you select a feature.
 * **outputConfig:** the widget configuration
   * **url:** the URL of the WFS service
