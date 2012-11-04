@@ -17,3 +17,6 @@ You can read the **MapStore** build and deploy instructions [here](wiki/MapStore
 # Documentation
  * [Developers](https://github.com/geosolutions-it/mapstore/wiki/Developers-Page)
  * Users
+
+# License
+MapStore is based on the GeoExplorer Open Source framework and it is licensed under a GPL license.
