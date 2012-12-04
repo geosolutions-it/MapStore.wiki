@@ -16,6 +16,13 @@ For the Execute response parsing is used the OpenLayersExt.Format.WPSExecute obj
 
 ##Configuration Exemple
 
+Besides the plugin configuration the following script import must be uncommented from the composer.html file:
+
+    <!-- Externatls OpenLayers libraries to manage WPS processes  --> 
+    <script type="text/javascript" src="script/OpenLayersExt.js"></script>
+
+Then you have to specify the below plugin configuration:
+
     {
        "ptype": "gxp_wpsmanager",
        "id": "wpsSPM",
