@@ -1,8 +1,7 @@
 ## Needed Files
 Include in buildjs these files:
 
-* `gxp/src/script/widgets/NominatimGeocoderComboBox.js`
-* `gxp/src/script/plugins/NominatimGeocoder.js`
+* `gxp/src/script/plugins/client/lib/GeoStoreClient.js `
 
 ##Plugin Description
 The WPS Manager Plugin provides a high level API for interaction with Web Processing Services (WPS) and manager the Process instances.  
