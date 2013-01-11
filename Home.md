@@ -19,4 +19,4 @@ You can read the **MapStore** build and deploy instructions [here](wiki/MapStore
  * Users
 
 # License
-MapStore is based on the GeoExplorer Open Source framework and it is licensed under a GPL license.
+MapStore is based on the [GeoExplorer](http://suite.opengeo.org/opengeo-docs/geoexplorer/) Open Source framework and it is licensed under a GPL license.
