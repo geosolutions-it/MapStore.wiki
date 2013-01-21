@@ -45,11 +45,13 @@ If you want add new users please refer to this [page](https://github.com/geosolu
 
 **To run this command you need [cURL](http://curl.haxx.se/download.html).**
 
-You can directly download the **GeoStore 1.1.x** [here](http://demo.geo-solutions.it/share/github/geostore/downloads/geostore.war)
+You can directly download the **GeoStore 1.1.0** [here](http://maven.geo-solutions.it/it/geosolutions/geostore/geostore-webapp/1.1.0/geostore-webapp-1.1.0.war)
 
-MapStore needs also **Http-Proxy** to manage cross origin calls. Before deploy you MapStore instance, read the Http-Proxy build and configuration instructions [here](https://github.com/geosolutions-it/http-proxy/wiki).
+MapStore needs also **Http-Proxy** to manage cross origin calls. Before deploying your MapStore instance, read the Http-Proxy build and configuration instructions [here](https://github.com/geosolutions-it/http-proxy/wiki).
 
-You can directly download the **http_proxy 1.0 release** [here](http://demo.geo-solutions.it/share/github/http-proxy/downloads/http_proxy.war)
+You can directly download the **http_proxy 1.0.2 release** [here](http://maven.geo-solutions.it/proxy/http_proxy/1.0.2/http_proxy-1.0.2.war)
+
+You can directly download the **http_proxy 1.0.2 release** [here](http://maven.geo-solutions.it/proxy/http_proxy/1.0.2/http_proxy-1.0.2.war)
 
 The MapComposer component provide two GUI tools that allows the user to **import/export** map context. To enable these tools you have to build and deploy the **xmlJsonTranslate** service in your servlet container. To do this enter the followig command in mapstore directory:
 
@@ -64,18 +66,15 @@ About the xmlJsonTranslate configuration make sure you have set a correct **temp
     temp=yourtomcatdir/webapps/xmlJsonTranslate/temp
 
 
-To enable the xmlJsonTranslate inside the MapComposer configuration you have to add the following property to the composer configuration placed in the mapstore/mapcomposer/app/templates/composer.html:
+To enable the xmlJsonTranslate inside the MapComposer configuration you have to add the following property to the composer configuration placed in the mapstore/mapcomposer/app/static/config/mapStoreConfig.js:
      
     ...
  
-    app = new GeoExplorer.Composer({
-          modified: false,
-          proxy: proxy,
-          xmlJsonTranslateService: "http://yourhost:yourport/xmlJsonTranslate/",
-          defaultSourceType: "gxp_wmssource",
-          renderToTab : 'appTabs',
+   "xmlJsonTranslate": "http://localhost:8080/xmlJsonTranslate/",
  
     ...
+
+You can directly download the **xmlJsonTranslate 1.0.0 release** [here](http://maven.geo-solutions.it/it/geosolutions/xmlJsonTranslate/1.0.0/xmlJsonTranslate-1.0.0.war)
 
 ### MapStore build and deployment
  
