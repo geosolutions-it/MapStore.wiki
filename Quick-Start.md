@@ -10,3 +10,10 @@ You can start using MapStore following the steps below:
 * you@prompt:~/mapstore-binary/resources/proxy.properties     --> Http Proxy configuration file (more information about it [here](https://github.com/geosolutions-it/http-proxy/wiki))
 * you@prompt:~/mapstore-binary/resources/xmlJsonTranslate.properties     --> xmlJsonTranslate configuration file
 * you@prompt:~/mapstore-binary/config/geostore-datasource-ovr.properties     --> GeoStore configuration file (more information about it [here](https://github.com/geosolutions-it/geostore/wiki/Documentation-index))
+
+You have also the possibility to modify the GeoStore configuration for the initial data inside the database about user and categories:
+
+* you@prompt:~/mapstore-binary/config/users.xml
+* you@prompt:~/mapstore-binary/config/categores.xml
+
+For more information about these configuration please visit the GeoStore WIKI [here](https://github.com/geosolutions-it/geostore/wiki/Documentation-index).
