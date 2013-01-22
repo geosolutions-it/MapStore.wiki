@@ -1,7 +1,7 @@
 This page provide a quickly guide in order to run the MapStore with all his components described in the [WIKI home page](https://github.com/geosolutions-it/mapstore/wiki).
 You can start using MapStore following the steps below:
 
-1. Download the MapStore binary [here](http://demo.geo-solutions.it/share/github/geostore/downloads/binaries/mapstore-binary-v1.1-SNAPSHOT.zip) and then unzip the file.
+1. Download the MapStore binary [here](http://demo.geo-solutions.it/share/github/mapstore/downloads/binaries/mapstore-binary-v1.0.0.zip) and then unzip the file.
 
 2. The README.txt file provided inside the zip contains all the necessary information to use the binary
 
