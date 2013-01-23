@@ -7,15 +7,16 @@ You can start using MapStore following the steps below:
 
 2. Unpack the binary into a convenient location so that the  distribution resides in its own directory (conventionally named  "mapstore").  For the purposes of the remainder of this document, the symbolic name MAPSTORE_HOME is used to refer to the directory where MapStore resides.
 
-3. Start Up MapStore, executing the following shell commands:
+3. Start Up MapStore:
+Execute the following shell commands:
 
- >      Windows:
- >      cd %MAPSTORE_HOME%
- >      startup
+        Windows:
+        cd %MAPSTORE_HOME%
+        startup
 
- >      UNIX:
- >      cd $MAPSTORE_HOME
- >      ./startup.sh
+        UNIX:
+        cd $MAPSTORE_HOME
+        ./startup.sh
 
 4. Wait until the startup process has completed (you should see the message "Started SelectChannelConnector@0.0.0.0:8080" at the bottom of the startup windows) and access the MapStore HomePage [here](http://localhost:8080/)
    
@@ -25,4 +26,16 @@ You can start using MapStore following the steps below:
 
 6. Create a map clicking on the "New Map" button
 
+If you have any problem starting MapStore, look [here](https://github.com/geosolutions-it/mapstore/wiki/Troubleshoot)
+
 For advanced configuration information, look [here](https://github.com/geosolutions-it/mapstore/wiki/Configuration)
+
+To shutdown MapStore execute the following shell commands:
+
+     Windows:
+     cd %MAPSTORE_HOME%
+     shutdown
+
+     UNIX:
+     cd $MAPSTORE_HOME
+     ./shutdown.sh
