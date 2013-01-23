@@ -18,6 +18,7 @@ You can read the **MapStore** build and deploy instructions [here](wiki/MapStore
 
 # Documentation
  * [Developers](https://github.com/geosolutions-it/mapstore/wiki/Developers-Page)
+ * [Configuration](https://github.com/geosolutions-it/mapstore/wiki/Configuration)
  * Users
 
 # Quick Start
