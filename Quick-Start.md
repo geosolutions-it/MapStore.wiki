@@ -35,9 +35,7 @@ To create new maps or to modify existing maps. login to MapStore, clicking on th
 You can now create new maps, modify the existing ones or manage the users.
 To create a new map clicking on the "New Map" button, a new window should open up where you can 
 
-If you have any problem starting MapStore, look [here](https://github.com/geosolutions-it/mapstore/wiki/Troubleshoot)
-
-For advanced configuration information, look [here](https://github.com/geosolutions-it/mapstore/wiki/Configuration)
+## Shutdown the demo
 
 To shutdown MapStore execute the following shell commands:
 
@@ -48,3 +46,11 @@ To shutdown MapStore execute the following shell commands:
      UNIX:
      cd $MAPSTORE_HOME
      ./shutdown.sh
+
+# Let us know what you think about MapStore
+
+If you have any problem starting MapStore, look [here](https://github.com/geosolutions-it/mapstore/wiki/Troubleshoot)
+
+For advanced configuration information, look [here](https://github.com/geosolutions-it/mapstore/wiki/Configuration)
+
+Feel free to get in touch with us using the [users' google group](http://groups.google.com/group/mapstore-users).
