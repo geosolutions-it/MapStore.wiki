@@ -1,6 +1,7 @@
 This page provide a quickly guide in order to run the MapStore with all his components described in the [WIKI home page](https://github.com/geosolutions-it/mapstore/wiki).
 You can start using MapStore following the steps below:
 
+## Install and Start-Up Demo
 0. If you don't have Java installed , download and install a Java Development Kit (1.6 or later) from [here](http://www.oracle.com/technetwork/java/javase/downloads/index.html), and set an environment variable JAVA_HOME to the pathname of the directory into which you installed the JDK.
 
 1. Download the MapStore binary [here](http://demo.geo-solutions.it/share/github/mapstore/downloads/binaries/mapstore-binary-v1.0.0.zip).
@@ -20,11 +21,19 @@ Execute the following shell commands:
 
 4. Wait until the startup process has completed (you should see the message "Started SelectChannelConnector@0.0.0.0:8080" at the bottom of the startup windows) and access the MapStore HomePage [here](http://localhost:8080/)
    
-5. Login to MapStore, clicking on the Login button and entering the following credentials:
+## Play with the demo
+It is now time to play with the demo by other looking at the preconfigured maps or by creating new maps.
+
+### Open Existing Maps
+By clicking on the existing rows you can get access to the existing maps. You can open them up and yuo can also get a unique link for the to embed into existing sites.
+
+### Created new maps of modify existing ones
+To create new maps or to modify existing maps. login to MapStore, clicking on the Login button and entering the following credentials:
  * username: admin
  * password: admin
 
-6. Create a map clicking on the "New Map" button
+You can now create new maps, modify the existing ones or manage the users.
+To create a new map clicking on the "New Map" button, a new window should open up where you can 
 
 If you have any problem starting MapStore, look [here](https://github.com/geosolutions-it/mapstore/wiki/Troubleshoot)
 
