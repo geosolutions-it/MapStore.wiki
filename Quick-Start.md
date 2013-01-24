@@ -28,7 +28,7 @@ It is now time to play with the demo by other looking at the preconfigured maps 
 ### Open Existing Maps
 MapStore comes with a few maps preconfigured. By clicking on the existing rows of the [MapManager](https://github.com/geosolutions-it/mapstore/wiki/Map%20Manager) you can get access to the existing maps. You can open them up and you can also get a unique link for the to embed into existing sites. Check the 
 
-### Created new maps of modify existing ones
+### Created new maps or modify existing ones
 To create new maps or to modify existing maps. login to MapStore, clicking on the Login button and entering the following credentials:
  * username: admin
  * password: admin
