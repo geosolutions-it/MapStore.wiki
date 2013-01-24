@@ -8,7 +8,8 @@ You can start using MapStore following the steps below:
 
 2. Unpack the binary into a convenient location so that the  distribution resides in its own directory (conventionally named  "mapstore").  For the purposes of the remainder of this document, the symbolic name MAPSTORE_HOME is used to refer to the directory where MapStore resides.
 
-3. Start Up MapStore:
+3. Start Up MapStore
+
 Execute the following shell commands:
 
         Windows:
