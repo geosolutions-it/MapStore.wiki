@@ -52,7 +52,7 @@ To shutdown MapStore execute the following shell commands:
 
 ## Advanced Configuration
 
-For advanced configuration options like http-proxy or [GeoStore](https://github.com/geosolutions-it/geostore), check [this](https://github.com/geosolutions-it/mapstore/wiki/Advanced-Mapstore-Configuration) page.
+For advanced configuration options like [Http-Proxy](https://github.com/geosolutions-it/http-proxy) or [GeoStore](https://github.com/geosolutions-it/geostore), check [this](https://github.com/geosolutions-it/mapstore/wiki/Advanced-Mapstore-Configuration) page.
 
 # Let us know what you think about MapStore
 
