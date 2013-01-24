@@ -4,7 +4,7 @@ You can start using MapStore following the steps below:
 ## Install and Start-Up Demo
 0. If you don't have Java installed , download and install a Java Development Kit (1.6 or later) from [here](http://www.oracle.com/technetwork/java/javase/downloads/index.html), and set an environment variable JAVA_HOME to the pathname of the directory into which you installed the JDK.
 
-1. Download the MapStore binary [here](http://demo.geo-solutions.it/share/github/mapstore/downloads/binaries/mapstore-binary-v1.0.0.zip).
+1. **Download the MapStore binary [here](http://demo.geo-solutions.it/share/github/mapstore/downloads/binaries/mapstore-binary-v1.0.0.zip).**
 
 2. Unpack the binary into a convenient location so that the  distribution resides in its own directory (conventionally named  "mapstore").  For the purposes of the remainder of this document, the symbolic name MAPSTORE_HOME is used to refer to the directory where MapStore resides.
 
