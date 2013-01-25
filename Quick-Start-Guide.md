@@ -26,15 +26,15 @@ Execute the following shell commands:
 It is now time to play with the demo by other looking at the preconfigured maps or by creating new maps.
 
 ### Open Existing Maps
-MapStore comes with a few maps preconfigured. By clicking on the existing rows of the [MapManager](https://github.com/geosolutions-it/mapstore/wiki/Map%20Manager) you can get access to the existing maps. You can open them up and you can also get a unique link for the to embed into existing sites. Check the 
+MapStore comes with a few preconfigured maps. Clicking on the rows of [MapManager](https://github.com/geosolutions-it/mapstore/wiki/Map%20Manager) you can get access to the existing maps. You can open them up and also get a unique link to embed them into existing sites. Check the [Documentation](https://github.com/geosolutions-it/mapstore/wiki) for additional info on the Map Viewer.
 
-### Created new maps or modify existing ones
-To create new maps or to modify existing maps. login to MapStore, clicking on the Login button and entering the following credentials:
+### Create new maps or modify existing ones
+First of all, login to MapStore, clicking on the Login button and entering the following credentials:
  * username: admin
  * password: admin
 
 You can now create new maps, modify the existing ones or manage the users.
-To create a new map clicking on the "New Map" button, a new window should open up where you can 
+To create a new map click on the "New Map" button, a new window should open up where you can compose your map, choosing a background layer and adding more layers from the preconfigured services, your personal map server, or one of the free map servers available on the net.
 
 Please, refer to the [homepage of MapStore](https://github.com/geosolutions-it/mapstore/wiki) for additional information on how to use the various tools. Please, consider also the option to contribute to its documentation.
 
