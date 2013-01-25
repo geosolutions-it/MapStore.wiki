@@ -35,6 +35,7 @@ First of all, login to MapStore, clicking on the Login button and entering the f
 
 You can now create new maps, modify the existing ones or manage the users.
 To create a new map click on the "New Map" button, a new window should open up where you can compose your map, choosing a background layer and adding more layers from the preconfigured services, your personal map server, or one of the free map servers available on the net.
+You can then click the "Save" button to give a name to your map and share it with the world.
 
 Please, refer to the [homepage of MapStore](https://github.com/geosolutions-it/mapstore/wiki) for additional information on how to use the various tools. Please, consider also the option to contribute to its documentation.
 
