@@ -1,6 +1,11 @@
-[![MapStore](http://demo.geo-solutions.it/share/images/box_slide_mapstore_download.png)](https://github.com/geosolutions-it/mapstore/wiki/Quick-Start-Guide)
+![MapStore](http://demo.geo-solutions.it/share/images/box_slide_mapstore_download.png)
 
-**[MapStore](http://mapstore.geo-solutions.it)** has been developed to create, save, browse and share in a simple and intuitive way mashups created using content from sources server like **Google Maps**, **OpenStreetMap**, **MapQuest** or specific servers provided by your organization or anyone else. MapStore consists of two main components as **MapManager** and **[GeoStore] (https://github.com/geosolutions-it/geostore)**, respectively front-end and back-end.
+**[MapStore](http://mapstore.geo-solutions.it)** has been developed to create, save, browse and share in a simple and intuitive way mashups created using content from sources server like **Google Maps**, **OpenStreetMap**, **MapQuest** or specific servers provided by your organization or anyone else. MapStore consists of two main components as **MapManager** and **[GeoStore] (http://github.com/geosolutions-it/geostore)**, respectively front-end and back-end.
+
+# Quick Start Demo
+In order to test-drive MapStore download the binary [here](http://goo.gl/EuzCO), and follow the instructions [here](http://github.com/geosolutions-it/mapstore/wiki/Quick-Start-Guide).
+
+[![MapStore](http://demo.geo-solutions.it/share/images/download.png)](http://goo.gl/EuzCO)
 
 # Components
 The following figure shows the components of the architecture on which the project is based.
@@ -12,9 +17,6 @@ The following figure shows the components of the architecture on which the proje
 * [Metadata Explorer](http://github.com/geosolutions-it/mapstore/wiki/Metadata-Explorer) is an indipendent JavaScript component that can comunicate with one or more Catalog Service for the Web(CSW). 
 * [GeoStore](https://github.com/geosolutions-it/geostore/wiki) is an open source Java enterprise application for storing, searching and retrieving data on the fly. GeoStore implements a flexible and modular infrastructure developed on top of Java Enterprise technology in order to create, manage, navigate and search map definitions. GeoStore integrates the authentication and authorization management as per Role Based Access Control (RBAC) paradigm. This protects maps from unauthorized access. The standard storage mechanism of GeoStore consists of a DBMS: Oracle and PostgreSQL are supported. 
 * [Http-Proxy](https://github.com/geosolutions-it/http-proxy/wiki) is a forward HTTP proxy to allow the viewer and the composer to make cross origin calls to external servers.
-
-# Quick Start
-In order to start test  MapStore click [here](https://github.com/geosolutions-it/mapstore/wiki/Quick-Start-Guide), download the binary and follow the instructions.
 
 # Build and Deploy Instructions
 You can read the **MapStore** build and deploy instructions [here](wiki/MapStore Build and Deployment).
