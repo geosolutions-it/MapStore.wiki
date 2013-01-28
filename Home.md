@@ -5,7 +5,7 @@
 # Quick Start Demo
 In order to test-drive MapStore download the binary [here](http://goo.gl/EuzCO), and follow the instructions [here](http://github.com/geosolutions-it/mapstore/wiki/Quick-Start-Guide).
 
-[![MapStore](http://demo.geo-solutions.it/share/images/download.png)](http://goo.gl/EuzCO)
+[![MapStore](http://demo.geo-solutions.it/share/images/DownloadMapstore.png)](http://goo.gl/EuzCO)
 
 # Components
 The following figure shows the components of the architecture on which the project is based.
