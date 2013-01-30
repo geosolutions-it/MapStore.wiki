@@ -127,3 +127,19 @@ example:
 				}
 			]
 	}
+## Examples
+In this section we show some useful configuration tricks.
+
+### Configure an empty background layer
+To add an empty background to the backgrounds list, add the following configuration to the map layers array:
+      
+       {
+            "source": "ol",
+            "group": "background",
+            "fixed": true,
+            "type": "OpenLayers.Layer",
+            "visibility": false,
+            "args": [
+                "None", {"visibility": false}
+            ]
+       }
