@@ -48,11 +48,13 @@
 		}
 
 * `tools`:Optional Array of tools configurations. If present, overrides the configuration in Composer.js.
-* `customTools`: Optional Array of tools configurations. If present and `tools` is not defined, add tools in Composer.js configuration.
+* `customTools`: Optional Array of tools configurations. If present adds the panels in the same container of the main mapPanel
+* `portalConfig`: Optional configuration to override gxp Viewer configuration.
+* `customPanels`: Optional Array of `Ext.Panel` configurations. If present and `tools` is not defined, add tools in Composer.js configuration.
 * `georeferences_data`: Array of regions. If present, overrides the default `georeferences_data` variable 
   defined in `data/georeferences.js`.
 * `cswconfig`: configuration for cswViewer (if present).
-
+* `tab` : forced tab visualization of the viewport
 example: 
 
 	{
