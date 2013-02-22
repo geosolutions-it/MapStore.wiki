@@ -15,6 +15,7 @@ For more informations about configuration see the [configuration page](https://g
 * [Print Plugin](https://github.com/geosolutions-it/mapstore/wiki/Print-Plugin)
 * [WFS Search](https://github.com/geosolutions-it/mapstore/wiki/WFS-Search)
 * [WPS Manager](https://github.com/geosolutions-it/mapstore/wiki/WPS-Manager)
+* [Marker Editor](https://github.com/geosolutions-it/mapstore/wiki/MarkerEditor)
 
 ## Widgets
 * [Context Switcher](https://github.com/geosolutions-it/mapstore/wiki/Context-Switcher)
