@@ -54,7 +54,9 @@
 * `georeferences_data`: Array of regions. If present, overrides the default `georeferences_data` variable 
   defined in `data/georeferences.js`.
 * `cswconfig`: configuration for cswViewer (if present).
-* `tab` : forced tab visualization of the viewport. **example:**
+* `tab` : forced tab visualization of the viewport. 
+
+**Complete Example:**
 
 
 			{
