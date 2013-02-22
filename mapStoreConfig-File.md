@@ -54,82 +54,82 @@
 * `georeferences_data`: Array of regions. If present, overrides the default `georeferences_data` variable 
   defined in `data/georeferences.js`.
 * `cswconfig`: configuration for cswViewer (if present).
-* `tab` : forced tab visualization of the viewport
-example: 
+* `tab` : forced tab visualization of the viewport. **example:**
 
-	{
-	   "geoStoreBase":"http://localhost:8080/geostore/rest/",
-	   "proxy":"/http_proxy/proxy/?url=",
-	   "defaultLanguage": "en",
-	   "gsSources":{ 
 
-			"mapquest": {
-				"ptype": "gxp_mapquestsource"
-			}, 
-			"osm": { 
-				"ptype": "gxp_osmsource"
-			},
-			"google": {
-				"ptype": "gxp_googlesource" 
-			},
-			"bing": {
-				"ptype": "gxp_bingsource" 
-			}, 
-			"ol": { 
-				"ptype": "gxp_olsource" 
-			}
-		},
-		"map": {
-			"projection": "EPSG:900913",
-			"units": "m",
-			"center": [1250000.000000, 5370000.000000],
-			"zoom":5,
-			"maxExtent": [
-				-20037508.34, -20037508.34,
-				20037508.34, 20037508.34
-			],
-			"layers": [
-				{
-					"source": "bing",
-					"title": "Bing Aerial",
-					"name": "Aerial",
-					"group": "background"
-				}, {
-					"source": "osm",
-					"title": "Open Street Map",
-					"name": "mapnik",
-					"group": "background"
-				},{
-					"source": "mapquest",
-					"title": "MapQuest OpenStreetMap",
-					"name": "osm",
-					"group": "background"
-				},{
-					"source": "google",
-					"title": "Google Roadmap",
-					"name": "ROADMAP",
-					"group": "background"
-				},{
-					"source": "google",
-					"title": "Google Terrain",
-					"name": "TERRAIN",
-					"group": "background"
-				},{
-					"source": "google",
-					"title": "Google Hybrid",
-					"name": "HYBRID",
-					"group": "background"
+			{
+			"geoStoreBase":"http://localhost:8080/geostore/rest/",
+			"proxy":"/http_proxy/proxy/?url=",
+			"defaultLanguage": "en",
+			"gsSources":{ 
+
+				"mapquest": {
+					"ptype": "gxp_mapquestsource"
+				}, 
+				"osm": { 
+					"ptype": "gxp_osmsource"
+				},
+				"google": {
+					"ptype": "gxp_googlesource" 
+				},
+				"bing": {
+					"ptype": "gxp_bingsource" 
+				}, 
+				"ol": { 
+					"ptype": "gxp_olsource" 
 				}
-			]
+			},
+			"map": {
+				"projection": "EPSG:900913",
+				"units": "m",
+				"center": [1250000.000000, 5370000.000000],
+				"zoom":5,
+				"maxExtent": [
+					-20037508.34, -20037508.34,
+					20037508.34, 20037508.34
+				],
+				"layers": [
+					{
+						"source": "bing",
+						"title": "Bing Aerial",
+						"name": "Aerial",
+						"group": "background"
+					}, {
+						"source": "osm",
+						"title": "Open Street Map",
+						"name": "mapnik",
+						"group": "background"
+					},{
+						"source": "mapquest",
+						"title": "MapQuest OpenStreetMap",
+						"name": "osm",
+						"group": "background"
+					},{
+						"source": "google",
+						"title": "Google Roadmap",
+						"name": "ROADMAP",
+						"group": "background"
+					},{
+						"source": "google",
+						"title": "Google Terrain",
+						"name": "TERRAIN",
+						"group": "background"
+					},{
+						"source": "google",
+						"title": "Google Hybrid",
+						"name": "HYBRID",
+						"group": "background"
+					}
+				]
 			
-		},
-		"customTools": [
-				{
-				ptype: "gxp_googleearth",
-				actionTarget: {target: "paneltbar", index: 24}
-				}
+			},
+			"customTools": [
+					{
+					ptype: "gxp_googleearth",
+					actionTarget: {target: "paneltbar", index: 24}
+					}
 			]
-	}
+		}
 ## Examples
 In this section we show some useful configuration tricks.
 
