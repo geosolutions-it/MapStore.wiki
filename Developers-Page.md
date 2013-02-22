@@ -20,17 +20,19 @@ For more informations about configuration see the [configuration page](https://g
 * [Context Switcher](https://github.com/geosolutions-it/mapstore/wiki/Context-Switcher)
 
 ## Tips and Tricks
-### Remove View Tab
+### Map View in a Tab
 
-In some cases dont need to use an ExtJs TabPanel as viewer/composer container. For example if we dont use the MetadataExplorer tool. In these cases if you want you can use a simple ExtJs Panel and change the container type. As you can see from the following code this is very simple by modifying the relevant code inside the Composer.html and Viewer.html files. 
+MapStore automatically recognize if some parameters are present in the configuration to determine to render the viewer in a tab or not. For example if you use the MetadataExplorer tool you need this kind of visualization. If the `cswconfig` paramenter is present, the viewer will be automatically rendered in a tab.
+To force the tab rendering add  `"tab":true` to the MapStore configuration. 
 
-            var appTabs = new Ext.Panel({    // Use Ext.Panel as a new container
-                region: "center",
-		        layout: "fit",               // Set a proper layout for the new container type
-                border : false,
-                id : "appTabs",
-                enableTabScroll: true
-            });
+
+### Remove View Header
+Many times the "View" header is not needed. To change the configuration of that panel, you can write that configuration inside the `portalConfig` parameter in configuration.
+
+        "portalConfig":{
+            "header":false,
+        }
+
 
 ### Add and customize welcome screen
 
