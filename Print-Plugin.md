@@ -26,15 +26,13 @@ NOTE: this are the info used by the MapStore print plugin.
 
 ### Using print plugin in MapStore
 To use the print plugin in MapStore you need a custom configuration.
-You can find one [here](http://demo.geo-solutions.it/share/mapstore/print/plugin/printing/config.yaml).
+You can find one on the MapStore source repo [here](https://github.com/geosolutions-it/mapstore/blob/master/mapcomposer/app/static/externals/PrintPreview/resources/config.yaml).
 
 This file can be customized with your own logo and/or formats.
 
 The configuration file uses a banner, that should be reachable from the web, for example copying it in the www Geoserver folder.
 
-The default configuration file and banner are available at the following url (directory structure respects final file locations on the Geoserver data directory folder):
-
-http://demo.geo-solutions.it/share/mapstore/print/plugin/
+The default configuration file and banner are available on the MapStore source repo [here](https://github.com/geosolutions-it/mapstore/tree/master/mapcomposer/app/static/externals/PrintPreview/resources/www) (directory structure respects final file locations on the Geoserver data directory folder).
 
 ### MapStore
 All the javascript code and css stylesheets needed to use the plugin are already available in the default MapStore build, but they are non included in the page, so you need to include the following lines of code
