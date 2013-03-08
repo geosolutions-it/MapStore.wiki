@@ -1,57 +1,101 @@
-## How to enable the plugin
-In order to enable the print plugin follow this simple steps:
+## Installation and configuration of the print plugin
+In order to enable the print plugin you need:
+ * GeoServer with print plugin installed
+ * config.yaml configuration file
 
-1. Download GeoServer with the print plugin following the installation instruction in the [official web documentation](http://docs.geoserver.org/latest/en/user/community/printing/index.html)
-2. Go to the:
+### Geoserver
+The last version of the print plugin can be downloaded [here](http://gridlock.opengeo.org/geoserver/2.2.x/community-latest/geoserver-2.2-SNAPSHOT-printing-plugin.zip)
 
-           you@prompt:~$ mapstore/mapcomposer/app/static/externals/PrintPreview/examples
-3. Copy the 'Arrow_North_CFCF.svg' and the 'print_header.png' files inside the following directory:
+To install it on Geoserver you have to:
+ * stop Geoserver
+ * copy the plugin jars into the Geoserver WEB-INF/lib folder
+ * restart Geoserver
+When restarted Geoserver will create a default configuration file in GEOSERVER_DATA_DIR/printing/config.yaml
 
-           you@prompt:~$ GEOSERVER_DATA_DIR/www/print
-4. Copy the 'config.yaml' file inside the following directory:
+Further info on how to customize the print plugin configuration files can be found on the [MapFish print plugin page](http://www.mapfish.org/doc/print/index.html).
 
-           you@prompt:~$ GEOSERVER_DATA_DIR/printing
-5. Enable the print plugin script import inside the composer.html/viewer.html files by decommenting this code fragment:
+Geoserver Print services will be available at the following url: 
 
-        <!-- PrintPreview resources 
-        <link rel="stylesheet" type="text/css" href="externals/PrintPreview/resources/css/printpreview.css">
-        <script type="text/javascript" src="script/PrintPreview.js"></script> -->
- 
-## Needed files in build Config
+http://&lt;name:port&gt;/geoserver/pdf
 
-*  `GeoExt/plugins/PrintPageField.js`
-*  `GeoExt/plugins/PrintProviderField.js`
-*  `GeoExt/widgets/PrintMapPanel.js`
-*  `plugins/Print.js`
-*  `app/static/externals/PrintPreview/lib/GeoExt.ux/PrintPreview.js`
+If the plugin is correctly configured, information on printing parameters are available at:
 
-## Notes about protectred data
+http://&lt;name:port&gt;/geoserver/pdf/info.json
+
+NOTE: this are the info used by the MapStore print plugin.
+
+### Using print plugin in MapStore
+To use the print plugin in MapStore you need a custom configuration.
+You can find one [here](http://demo.geo-solutions.it/share/mapstore/print/plugin/printing/config.yaml).
+
+This file can be customized with your own logo and/or formats.
+
+The configuration file uses a banner, that should be reachable from the web, for example copying it in the www Geoserver folder.
+
+The default configuration file and banner are available at the following url (directory structure respects final file locations on the Geoserver data directory folder):
+
+http://demo.geo-solutions.it/share/mapstore/print/plugin/
+
+### MapStore
+All the javascript code and css stylesheets needed to use the plugin are already available in the default MapStore build, but they are non included in the page, so you need to include the following lines of code
+in the application templates:
+```html
+<link rel="stylesheet" type="text/css" href="externals/PrintPreview/resources/css/printpreview.css">
+<script type="text/javascript" src="script/PrintPreview.js"></script> 
+```
+You can find the templates in the following files:
+ * mapcomposer/WEB-INF/app/templates/composer.html (MapComposer template)
+ * mapcomposer/WEB-INF/app/templates/viewer.html (MapViewer template)
+
+To enable the plugin you also need to change the MapStore configuration files:
+ * mapcomposer/WEB-INF/app/static/config/mapStoreConfig.js (for MapComposer)
+ * mapcomposer/WEB-INF/app/static/config/viewerConfig.js (for MapViewer)
+
+editing the customTools property as follows:
+
+```javascript
+   "customTools":[
+	...
+	{
+		"ptype":"gxp_print",
+		"customParams":{
+			"outputFilename":"mapstore-print"
+		},
+		"printService":"http://localhost:8080/geoserver/pdf/",
+		"legendPanelId":"legendPanel",
+		"actionTarget":{
+			"target":"paneltbar",
+			"index":4
+		}
+	}
+]
+```
+
+A short description of the plugin properties:
+ * ptype: plugin name
+ * customParams: custom parameters for the print service request
+ * outputFileName: name of the file to download
+ * printService: url of the print service
+ * legendPanelId: identifier of the legend panel (if defined)
+ * actionTarget: (plugin parameters)
+  * target: id of the toolbar or panel where the print button should appear
+  * index: index of the button inside the panel / toolbar (order of the plugin relative to the other toolbar plugins).
+
+### Limitations
+There are some limitations to the use of the print plugin:
+ * to enable printing, WMS services and images used have to be accessible on the web without the need of authentication; in case you need to enable printing also with password protected wms services, look at the next section for a possibile solution
+ * printing can work only loading layers directly from Geoserver, for example you can't use it with GeoWebCache published layers
+
+### Notes about protected data
 Print plugin uses Wms GetMap requests to compose the map. So the servers under basic authentication protection must have an exception to allow the geoserver instance using the print plugin functionality to send requests.
-Exemple configuration for Apache2:
+Example configuration for Apache2:
 
         <Location /protected>
             AuthType Basic
-            AuthName acque-access
+            AuthName print-access
             AuthUserFile /etc/apache2/passwd/protected
             Require valid-user
             Order allow,deny
             Allow from 217.133.17.186    #proxy address 
             Satisfy any
         </Location>
-
-##Configuration 
-
-configuration exemple:
-
-	   {
-		  "ptype":"gxp_print",
-		  "customParams":{
-			 "outputFilename":"mapstore-print"
-		  },
-		  "printService":"http://192.168.1.43:8080/acque/geoserver/pdf/",
-		  "legendPanelId":"legendPanel",
-		  "actionTarget":{
-			 "target":"paneltbar",
-			 "index":4
-		  }
-	   }
