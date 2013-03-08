@@ -10,17 +10,18 @@ To install it on Geoserver you have to:
  * stop Geoserver
  * copy the plugin jars into the Geoserver WEB-INF/lib folder
  * restart Geoserver
-When restarted Geoserver will create a default configuration file in GEOSERVER_DATA_DIR/printing/config.yaml
+
+When you have restarted, Geoserver will create a default configuration file in GEOSERVER_DATA_DIR/printing/config.yaml
 
 Further info on how to customize the print plugin configuration files can be found on the [MapFish print plugin page](http://www.mapfish.org/doc/print/index.html).
 
 Geoserver Print services will be available at the following url: 
 
-http://&lt;name:port&gt;/geoserver/pdf
+    http://name:port/geoserver/pdf
 
 If the plugin is correctly configured, information on printing parameters are available at:
 
-http://&lt;name:port&gt;/geoserver/pdf/info.json
+    http://name:port/geoserver/pdf/info.json
 
 NOTE: this are the info used by the MapStore print plugin.
 
@@ -35,8 +36,8 @@ The configuration file uses a banner, that should be reachable from the web, for
 The default configuration file and banner are available on the MapStore source repo [here](https://github.com/geosolutions-it/mapstore/tree/master/mapcomposer/app/static/externals/PrintPreview/resources/www) (directory structure respects final file locations on the Geoserver data directory folder).
 
 ### MapStore
-All the javascript code and css stylesheets needed to use the plugin are already available in the default MapStore build, but they are non included in the page, so you need to include the following lines of code
-in the application templates:
+All the javascript code and css stylesheets needed to use the plugin are already available in the default MapStore build, but they are non included in the page, so you need to uncomment the following existing lines in the application templates (see composer.html):
+
 ```html
 <link rel="stylesheet" type="text/css" href="externals/PrintPreview/resources/css/printpreview.css">
 <script type="text/javascript" src="script/PrintPreview.js"></script> 
@@ -70,19 +71,19 @@ editing the customTools property as follows:
 ```
 
 A short description of the plugin properties:
- * ptype: plugin name
- * customParams: custom parameters for the print service request
- * outputFileName: name of the file to download
- * printService: url of the print service
- * legendPanelId: identifier of the legend panel (if defined)
- * actionTarget: (plugin parameters)
-  * target: id of the toolbar or panel where the print button should appear
-  * index: index of the button inside the panel / toolbar (order of the plugin relative to the other toolbar plugins).
+ * **ptype**: plugin name
+ * **customParams**: custom parameters for the print service request
+ * **outputFileName**: name of the file to download
+ * **printService**: url of the print service
+ * **legendPanelId**: identifier of the legend panel (if defined)
+ * **actionTarget**: (plugin parameters)
+ * **target**: id of the toolbar or panel where the print button should appear
+ * **index**: index of the button inside the panel / toolbar (order of the plugin relative to the other toolbar plugins).
 
 ### Limitations
 There are some limitations to the use of the print plugin:
- * to enable printing, WMS services and images used have to be accessible on the web without the need of authentication; in case you need to enable printing also with password protected wms services, look at the next section for a possibile solution
- * printing can work only loading layers directly from Geoserver, for example you can't use it with GeoWebCache published layers
+ * To enable printing, WMS services and images used have to be accessible on the web without the need of authentication; in case you need to enable printing also with password protected wms services, look at the next section for a possibile solution
+ * Printing can work only loading layers directly from Geoserver, for example you can't use it with GeoWebCache published layers
 
 ### Notes about protected data
 Print plugin uses Wms GetMap requests to compose the map. So the servers under basic authentication protection must have an exception to allow the geoserver instance using the print plugin functionality to send requests.
