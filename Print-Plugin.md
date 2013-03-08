@@ -7,9 +7,9 @@ In order to enable the print plugin you need:
 The last version of the print plugin can be downloaded [here](http://gridlock.opengeo.org/geoserver/2.2.x/community-latest/geoserver-2.2-SNAPSHOT-printing-plugin.zip)
 
 To install it on Geoserver you have to:
- * stop Geoserver
- * copy the plugin jars into the Geoserver WEB-INF/lib folder
- * restart Geoserver
+ * Stop Geoserver
+ * Copy the plugin jars into the Geoserver WEB-INF/lib folder
+ * Restart Geoserver
 
 When you have restarted, Geoserver will create a default configuration file in GEOSERVER_DATA_DIR/printing/config.yaml
 
