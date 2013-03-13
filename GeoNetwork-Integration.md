@@ -2,7 +2,7 @@
 
 MapStore can be used as an alternative GeoNetwork Viewer. In this case you can have all the advanced MapComposer features on GeoNetwork !
 
-Obviously, in order to use MapStore in this way, you have to use also a dedicated GeoNetwork version contaning all the necessary customizations 
+Obviously, in order to use MapStore in this way, you have to use also a dedicated GeoNetwork version containing all the necessary customizations 
 that allow the integration.
 
 Currently the required GeoNetwork customizations are provided by GeoSolutions for own GeoNetwork fork on Github, inside the mostly recent RNDT branch. 
