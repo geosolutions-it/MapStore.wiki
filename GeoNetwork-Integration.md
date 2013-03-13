@@ -6,7 +6,7 @@ Obviously, in order to use MapStore in this way, you have to use also a dedicate
 that allow the integration.
 
 Currently the required GeoNetwork customizations are provided by GeoSolutions for our own GeoNetwork fork on Github, inside the most recent RNDT branch. 
-So by first you have to download the mapstore-rndt GeoNetwork from the URL below:
+So, first you have to download the mapstore-rndt GeoNetwork from the URL below:
 
 [https://github.com/geosolutions-it/core-geonetwork ](https://github.com/geosolutions-it/core-geonetwork ) ( **switch into the mapstore-rndt branch** ).
 
