@@ -8,39 +8,38 @@ that allow the integration.
 Currently the required GeoNetwork customizations are provided by GeoSolutions for own GeoNetwork fork on Github, inside the mostly recent RNDT branch. 
 So by first you have to download the mapstore-rndt GeoNetwork from the URL below:
 
-https://github.com/geosolutions-it/core-geonetwork  (switch into the mapstore-rndt branch).
+[https://github.com/geosolutions-it/core-geonetwork ](https://github.com/geosolutions-it/core-geonetwork ) (switch into the mapstore-rndt branch).
 
 or downlaod the WAR file from the link below:
 
-http://demo.geo-solutions.it/share/mapstore/geonetwork.war
+[http://demo.geo-solutions.it/share/mapstore/geonetwork.war](http://demo.geo-solutions.it/share/mapstore/geonetwork.war)
 
 Then, when you have the proper GoNetwork version, you have to prepare MapStore to run with it:
 
 1) Go to the 
 
-you@prompt:~$ cd mapstore/mapcomposer/app
+     you@prompt:~$ cd mapstore/mapcomposer/app
 
 and edit the 'config.js' file decommenting the following line at the top of the file:
 
-[(/^\/(geonetwork)/), require("./root/geonetwork").app],  // Enable this only for the GeoNetwork integration
+`[(/^\/(geonetwork)/), require("./root/geonetwork").app],  // Enable this only for the GeoNetwork integration`
 
 2) Go to the 
  
-you@prompt:~$ cd mapstore/mapcomposer/app/static/config
+     you@prompt:~$ cd mapstore/mapcomposer/app/static/config
 
 and edit 'gnBaseUrl' property of the geonetwork.js configuration file specifying your GeoNetwork URL at this line:
 
-   "gnBaseUrl": "http://localhost:8080/geonetwork/"
+`"gnBaseUrl": "http://localhost:8080/geonetwork/"`
+   
+**NOTE: GeoNetwork and MapStore must be deployed in the same container.**
 
-NOTE: GeoNetwork and MapStore must be deployed in the same container.
-
-Banner customizations
----------------------
+## Banner customizations
 
 By default the 'geonetwork' mapstore template defines own banner. You can modify the banner 
 using your configuration simply editing the script below:
 
-			// ///////////////////////////////////
+`			// ///////////////////////////////////
 			// Header definition
 			// ///////////////////////////////////
 			var headerContent = [
@@ -53,14 +52,15 @@ using your configuration simply editing the script below:
 				'					</div>',
 				'				</div>',
 				'			</div>'
-			];
+			];`
+
 			
 This script refers the custom.css file to manage all the style aspect related to the banner in question. this file is located at:
 
-you@prompt:~$ cd mapstore/mapcomposer/app/static/theme/app
+     you@prompt:~$ cd mapstore/mapcomposer/app/static/theme/app
 
 and the related images are located at the path below:
 
-you@prompt:~$ cd mapstore/mapcomposer/app/static/theme/app/img/banner
+     you@prompt:~$ cd mapstore/mapcomposer/app/static/theme/app/img/banner
 
 So you can define owns images a styles for your banner overwriting the default settings.
