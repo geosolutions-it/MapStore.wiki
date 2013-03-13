@@ -8,7 +8,7 @@ that allow the integration.
 Currently the required GeoNetwork customizations are provided by GeoSolutions for own GeoNetwork fork on Github, inside the mostly recent RNDT branch. 
 So by first you have to download the mapstore-rndt GeoNetwork from the URL below:
 
-[https://github.com/geosolutions-it/core-geonetwork ](https://github.com/geosolutions-it/core-geonetwork ) (switch into the mapstore-rndt branch).
+[https://github.com/geosolutions-it/core-geonetwork ](https://github.com/geosolutions-it/core-geonetwork ) ( **switch into the mapstore-rndt branch** ).
 
 or downlaod the WAR file from the link below:
 
@@ -39,20 +39,20 @@ and edit 'gnBaseUrl' property of the geonetwork.js configuration file specifying
 By default the 'geonetwork' mapstore template defines own banner. You can modify the banner 
 using your configuration simply editing the script below:
 
-`			// ///////////////////////////////////
-			// Header definition
-			// ///////////////////////////////////
-			var headerContent = [
-				'			<div class="topbanner">',
-				'				<div class="main">',
-				'					<div class="header">',
-				'						<div class="logo-gs-white"><a href="http://www.geo-solutions.it/"><img src="theme/app/img/banner/geosolutions-logo-whitebg.png" alt="GeoSolutions"></a></div>',
-				'						<div class="logo-ms-white"><a href="http://mapstore.geo-solutions.it/"><img src="theme/app/img/banner/mapstore-banner.png" alt="MapStore"></a></div>',
-				
-				'					</div>',
-				'				</div>',
-				'			</div>'
-			];`
+     // ///////////////////////////////////
+     // Header definition
+     // ///////////////////////////////////
+     var headerContent = [
+	'			<div class="topbanner">',
+	'				<div class="main">',
+	'					<div class="header">',
+	'						<div class="logo-gs-white"><a href="http://www.geo-solutions.it/"><img src="theme/app/img/banner/geosolutions-logo-whitebg.png" alt="GeoSolutions"></a></div>',
+	'						<div class="logo-ms-white"><a href="http://mapstore.geo-solutions.it/"><img src="theme/app/img/banner/mapstore-banner.png" alt="MapStore"></a></div>',
+	
+	'					</div>',
+	'				</div>',
+	'			</div>'
+     ];
 
 			
 This script refers the custom.css file to manage all the style aspect related to the banner in question. this file is located at:
