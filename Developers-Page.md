@@ -8,6 +8,7 @@ This section provides several useful informations for a developer in order to: m
 By default MapStore loads configuration from config/mapStoreConfig.js. Passing the parameter `config=myconfig` in GET request the page will load: `config/myconfig.js` instead.
 For more informations about configuration see the [configuration page](https://github.com/geosolutions-it/mapstore/wiki/mapStoreConfig-File)
 
+**You can use MapStore as alternative viewer for GeoNetwork**. See the [integration page](https://github.com/geosolutions-it/mapstore/wiki/GeoNetwork-Integration) for more details. 
 
 
 ## Plugins
