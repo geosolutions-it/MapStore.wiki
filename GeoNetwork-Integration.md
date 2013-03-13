@@ -36,8 +36,11 @@ and edit 'gnBaseUrl' property of the geonetwork.js configuration file specifying
 
 ## Banner customizations
 
-By default the 'geonetwork' mapstore template defines its own banner. You can modify the banner 
-using your configuration simply editing the script below:
+By default the 'geonetwork' mapstore template, located at:
+
+     you@prompt:~$ cd mapstore/mapcomposer/app/template
+
+defines its own banner. You can modify the banner using your configuration simply editing the script below:
 
      // ///////////////////////////////////
      // Header definition
