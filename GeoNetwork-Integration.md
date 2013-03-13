@@ -63,4 +63,4 @@ and the related images are located at the path below:
 
      you@prompt:~$ cd mapstore/mapcomposer/app/static/theme/app/img/banner
 
-So you can define owns images a styles for your banner overwriting the default settings.
+So you can define your owns images and styles for your banner overwriting the default settings.
