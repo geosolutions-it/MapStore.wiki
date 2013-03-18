@@ -17,6 +17,7 @@ For more informations about configuration see the [configuration page](https://g
 * [WFS Search](https://github.com/geosolutions-it/mapstore/wiki/WFS-Search)
 * [WPS Manager](https://github.com/geosolutions-it/mapstore/wiki/WPS-Manager)
 * [Marker Editor](https://github.com/geosolutions-it/mapstore/wiki/MarkerEditor)
+* [GetFeature Info Menu] (https://github.com/geosolutions-it/mapstore/wiki/WMS-Get-Feature-Info-Menu)
 
 ## Widgets
 * [Context Switcher](https://github.com/geosolutions-it/mapstore/wiki/Context-Switcher)
