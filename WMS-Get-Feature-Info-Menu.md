@@ -8,13 +8,13 @@ You can easly replace the old tool with this new one changing the ptype `gxp_wms
 The configuration is the same of WMSGetFeatureInfo:
 
  * **ptype**:`"gxp_wmsgetfeatureinfo_menu"`
- * **toggleGroup**: _String_ the name of the button group mutually exclusive  
- * **closePrevious**: _boolean_. if `true` just one popup at time will be shown (only for click). default: `true`
- * **useTabPanel**: _boolean_  get the feature info of the layer in tabs insead of accordion panels (only for click),default: `false`
- * **loadingMask**: _boolean_ show the loading mask while loading get feature info.only for click) (default:`true`)
- * **actionTarget**: _Object_ info about where to place the tool
-  * **target** the id of the component (default: `paneltbar`
-  * **index** the position inside the target component.
+ * **toggleGroup**: _String_ -  the name of the button group mutually exclusive  
+ * **closePrevious**: _boolean_ - if `true` just one popup at time will be shown (only for click). default: `true`
+ * **useTabPanel**: _boolean_ - get the feature info of the layer in tabs insead of accordion panels (only for click),default: `false`
+ * **loadingMask**: _boolean_ - show the loading mask while loading get feature info.only for click) (default:`true`)
+ * **actionTarget**: _Object_ - info about where to place the tool
+  * **target** _String_ - the id of the component (default: `paneltbar`)
+  * **index** _int_  - the position inside the target component.
 
 Exemple:
 
@@ -22,7 +22,7 @@ Exemple:
     {
         "ptype":"gxp_wmsgetfeatureinfo_menu",
         "toggleGroup":"toolGroup",
-        "closePrevious": tzrue,
+        "closePrevious": true,
         "useTabPanel": false,
         "loadingMask": true,
         "actionTarget":{
