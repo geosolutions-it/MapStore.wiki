@@ -33,6 +33,7 @@ WMS Source layers can be configured with these additional parameters:
 * `visibility`: defalut `true`
 * `opacity`: defalut `1`
 * `buffer`: default `1`
+
 GeoNetwork additional options
 * `uuid`
 * `gnURL`
