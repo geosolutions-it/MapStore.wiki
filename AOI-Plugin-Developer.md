@@ -29,7 +29,7 @@ Include in buildjs these files:
    * `spatialFilterOptions`: object with spatial limits for the AOI selection (lonMax, lonMin, latMax, latMin)
    * `displayAOIInLayerSwitcher`: displays the box selection layer in display switcher (default false)
    * `selectStyle`: OpenLayers style object for the box selection layer
-  * `container`:  either 'fieldset' or 'panel', permits to wrap the AOI widget into a fieldset or a panel
-  * `outputTarget`:  plugin target (plugin general configuration)
-  * `index`: index in target (plugin general configuration)
+ * `container`:  either 'fieldset' or 'panel', permits to wrap the AOI widget into a fieldset or a panel
+ * `outputTarget`:  plugin target (plugin general configuration)
+ * `index`: index in target (plugin general configuration)
 
