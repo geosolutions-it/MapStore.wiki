@@ -5,6 +5,7 @@
 *   `xmlJsonTranslate`: xmlJsonTranslate service URL (if empty http://&lt;server&gt;:&lt;port&gt;/xmlJsonTranslate/ is used),
 *   `defaultLanguage`: default language code,
 *   `gsSources`: Sources for getCapabilities: example:
+
 	{
 		"mapquest": {
 			"ptype": "gxp_mapquestsource"
@@ -28,7 +29,7 @@
 
           {"EPSG:3003":"+proj=tmerc +lat_0=0 +lon_0=9 +k=0.9996 +x_0=1500000 +y_0=0 +ellps=intl +units=m +no_defs"}
 
-*    `map` Map Configuration. Exemple:
+*    `map` Map Configuration. Example:
 
 		{
 			"projection": "EPSG:900913",
