@@ -4,7 +4,7 @@ Include in buildjs these files:
 * `gxp/src/script/widgets/NominatimGeocoderComboBox.js`
 * `gxp/src/script/plugins/NominatimGeocoder.js`
 
-## Configuration Exemple
+## Configuration Example
 
     {
 	"ptype":"gxp_nominatimgeocoder",
