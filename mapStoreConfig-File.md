@@ -4,6 +4,7 @@
 *   `proxy`:proxy URL
 *   `xmlJsonTranslate`: xmlJsonTranslate service URL (if empty http://&lt;server&gt;:&lt;port&gt;/xmlJsonTranslate/ is used),
 *   `defaultLanguage`: default language code,
+
 *   `gsSources`: Sources for getCapabilities: example:
 
 	{
