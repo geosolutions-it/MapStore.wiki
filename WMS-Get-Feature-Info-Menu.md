@@ -16,7 +16,7 @@ The configuration is the same of WMSGetFeatureInfo:
   * **target** _String_ - the id of the component (default: `paneltbar`)
   * **index** _int_  - the position inside the target component.
 
-Exemple:
+Example:
 
 
     {
