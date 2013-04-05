@@ -26,27 +26,27 @@ In order to use the WPS plugin in MapStore you need to be sure that the files be
 
 ##Plugin Description
 
-The WPS Manager Plugin provides a high level API for interaction with Web Processing Services (WPS) and manager the Process instances.  
+The WPS Manager Plugin provides a high level API to interact with Web Processing Services (WPS) and manage the Process instances.  
 
-An gxp.plugins.WPSManager uses a OpenLayersExt.WPSClient for the WPS intercation and a gxp.plugins.GeoStoreClient to store the Execute instances.
+The gxp.plugins.WPSManager plugin uses a OpenLayersExt.WPSClient for the WPS interaction and a gxp.plugins.GeoStoreClient to store the Execute instances.
 
-When the WPSManager plugin is instantiated a "Geostore Category" called as plugin id is created.
+When the WPSManager plugin is instantiated a "Geostore Category" named as the plugin id is created.
 The WPS Manager Plugin supports synchronous and  asynchronus Execute requests. For each Execute request a "Geostore Resource" is created.
 
-For the asynchronous request supports the status update, for the synchronous requests supports the "raw" data outputs.
+For asynchronous requests, the status update response is supported, for the synchronous requests the "raw" data output is supported.
 
- The resource description contains a execute status information and the output type (raw or not raw).
-The resource store data contains directly the output if the output type is raw or a JSON Object wich contains the Execute response information.
-For the Execute response parsing is used the OpenLayersExt.Format.WPSExecute object.
+The resource description contains the execute status information and the output type (raw or not raw).
+The resource store data contains directly the output if the output type is raw or a JSON Object which contains the Execute response information.
+To parse the Execute response, the OpenLayersExt.Format.WPSExecute object is used.
 
-##Configuration Exemple
+##Configuration Example
 
-Besides the plugin configuration the following script import must be uncommented from the composer.html file:
+Besides the plugin configuration, the following script import must be uncommented in the composer.html file:
 
-    <!-- Externatls OpenLayers libraries to manage WPS processes  --> 
+    <!-- Externals OpenLayers libraries to manage WPS processes  --> 
     <script type="text/javascript" src="script/OpenLayersExt.js"></script>
 
-Then you have to specify the a valid plugin configuration, something like that:
+Then you have to specify a valid plugin configuration, such as:
 
     {
        "ptype": "gxp_wpsmanager",
@@ -59,7 +59,7 @@ Then you have to specify the a valid plugin configuration, something like that:
      }
 
  * `ptype`: ptype of the plugin
- * `id`: plugin identifies
+ * `id`: plugin identifier
  * `url`: URL of the WPS service
  * `geostoreUrl`: GeoStore REST base URL 
  * `geostoreUser`: a valid user name to allow Categorty creation
@@ -67,13 +67,13 @@ Then you have to specify the a valid plugin configuration, something like that:
  * `geostoreProxy`: The proxy to use for Ajax cross domain requests. 
 
 ##Send WPS Execute request
-In order to send a Execute Request with WPSManager plugin you have to use the execute method:
+In order to send an Execute Request with the WPSManager plugin you have to use the execute method:
 
 `wpsManager.execute(processName,executeRequest,callback);`
 
 The **_processName_** is the WPS Process name.
 
-The **_executeRequest_** can be an Object which contains the request properties or a String  which contains directly the WPS Execute request. For the WPS Execute request parsing is used the OpenlayersExt.Format.WPSExecuteRequest which define a object with the request properties.This object properties are:
+The **_executeRequest_** can be an Object which contains the request properties or a String  which contains directly the WPS Execute request. To parse the WPS Execute request, the OpenlayersExt.Format.WPSExecuteRequest object is used; this defines an object with the request properties. This object properties are:
 * _storeExecuteResponse_: ``Boolean`` Optional.  Indicates if the execute response document shall be stored (if true Asynchronous instance).
 * _lineage_: ``Boolean`` Optional. Indicates if the Execute operation response shall include the DataInputs and OutputDefinitions elements.
 * _status_: ``Boolean`` Optional.  Indicates if the stored execute response document shall be updated to provide ongoing reports on the status of execution.
@@ -84,7 +84,7 @@ The **_executeRequest_** can be an Object which contains the request properties 
 The optional **_callback_** is a function to call when the execute response is retrieved.     
 
 ##WPS Execute Synchronous request
-An example of sending WPS Execute synchronous request is the following:
+An example of sending a WPS Execute synchronous request is the following:
 
     wpsManager.execute('JTS:isValid',{
        "inputs": {
@@ -106,7 +106,7 @@ The sequence of interactions is described on the following figure:
 
 
 ##WPS Execute Asynchronous request
-An example of sending WPS Execute asynchronous request is the following:
+An example of sending a WPS Execute asynchronous request is the following:
 
     wpsManager.execute('JTS:isValid',{
        "storeExecuteResponse": true,
