@@ -1,23 +1,25 @@
 ##Overview
+
 The Windows installation script has been created using the NSIS Installer.
 The folder release/installer/win contains *only* the scripting part, which must be compiled using NSIS right after copying the necessary release files into the bin folder.
 In the next section, a step-by-step explanation on how to create a new MapStore EXE installer.
 
-##Configuration
+##Setup
 
-exemple:
+* First of all you need to download and install NSIS Installer from here: http://nsis.sourceforge.net/Main_Page
 
-			var contextSwitcher = new gxp.form.ContextSwitcher({
-				data:[["defaultConfiguration","Google/OST","","","public context"],["mycontext","My Context","","mycontext","a private context"] ["id","Custom Viewer", "viewer","config","descript"] ],
-				currentContext:customConfigName || "defaultConfiguration",
-				paramName:'config'		
-			});
+* Be sure also to install the NSIS Access Control Plugin: http://nsis.sourceforge.net/AccessControl_plug-in
 
-this configuration allows to switch beteeen N configurations changing the config parameter.
-the single entry is 
-`["name","Title","base url(e.g. viewer/composer)","parameter value,"description(optional if you want to use a template"]`
+* Build a MapStore dist or get a release; you need to get anything that will be created *under* mapstore folder
 
-so the configuration above allow to switch between
-* Google/OST    --> /
-* My Context    --> /?config=mycontext
-* Custom Viewer --> /viewer?config=config
+##Create the Installer
+
+Once you the system is ready and you have collected the mapstore release files:
+
+ * copy all the mapstore release files under "release/installer/win/bin"
+
+ * click with the right mouse button over *"MapStoreEXE.nsi"* and from the contextual menu select: *Compile NSIS Script"
+
+ * wait until completion, and at the end test the installer in order to be sure everything has gone as espected
+
+The new installer is ready to be distributed under release/installer/win
