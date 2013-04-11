@@ -23,6 +23,9 @@ For more informations about configuration see the [configuration page](https://g
 ## Widgets
 * [Context Switcher](https://github.com/geosolutions-it/mapstore/wiki/Context-Switcher)
 
+## Windows Installer
+* [Windows Installer](https://github.com/geosolutions-it/mapstore/wiki/Windows-Installer)
+
 ## Tips and Tricks
 ### Map View in a Tab
 
