@@ -15,6 +15,7 @@ A running configuration of this plugin is already available calling the viewer w
 # Configuration 
 The plugin is a panel, so it have to be placed in a custom Panel
 
+
     "customPanels":[
         {
             "xtype":"panel",
@@ -33,3 +34,42 @@ The plugin is a panel, so it have to be placed in a custom Panel
         "outputTarget":"east",
         "toggleGroup":"toolGroup"
     }]
+
+## Marker configuration
+The configuration object that contains markers is `mapcomposer/app/static/data/markerconfigurations.js`.
+is basically a json object containing 1 attribute called `markers`, an array of configuration objects:
+```
+{
+       
+	"markers":[
+		{
+			"name": "red",
+			"icons":{
+				"img":{
+					"markerDefault": "theme/app/img/markers/default_information.png",
+					"markerShadow": "theme/app/img/markers/markers_shadow.png",
+					"markerSelected": "theme/app/img/markers/default_information.png",
+					"markerHighlights": "theme/app/img/markers/default_information_highlights.png"
+				},
+				"markersDimensions":{
+					"width": "21",
+					"height": "25"
+				},
+				"shadowDimensions":{
+					"width": "25",
+					"height": "15"
+				}                                    
+			}
+		} ...]
+     ]
+}
+```
+* `name`: the name of the marker configuration (label to display in marker chooser
+* `icons`: configuration of the icon 
+  * `img`: the images for the marker
+      * `markerDefault`: default icon image
+      * `markerShadow`:  shadow image
+      * `markerSelected`: picture to use when the marker is selected
+      * `markerHighlights`: picture to use when the marker is hightlighted
+  * `markersDimensions`: size of the pictures for the marker (e.g `{width:15,height:12}`)
+  * `shadowDimensions`: size of the shadow
