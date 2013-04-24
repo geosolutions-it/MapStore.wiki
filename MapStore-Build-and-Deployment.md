@@ -51,27 +51,6 @@ MapStore needs also **Http-Proxy** to manage cross origin calls. Before deployin
 
 You can directly download the **http_proxy 1.0.2 release** [here](http://maven.geo-solutions.it/proxy/http_proxy/1.0.2/http_proxy-1.0.2.war)
 
-The MapComposer component provide two GUI tools that allows the user to **import/export** map context. To enable these tools you have to build and deploy the **xmlJsonTranslate** service in your servlet container. To do this enter the followig command in mapstore directory:
-
-    you@prompt:~$ cd mapstore
-    you@prompt:~/mapstore$ cd mapcomposer/backend/xmlJsonTranslate
-    you@prompt:~$ mvn install (Maven build)
-
-After the Maven build phase move the **xmlJsonTranslate.war** file to your servlet container. 
-About the xmlJsonTranslate configuration make sure you have set a correct **temp** path inside the **app.properties** file (if the application is already running you have to reload it). Following an example:
-
-    ### Temp directory
-    temp=yourtomcatdir/webapps/xmlJsonTranslate/temp
-
-
-To enable the xmlJsonTranslate inside the MapComposer configuration you have to add the following property to the composer configuration placed in the mapstore/mapcomposer/app/static/config/mapStoreConfig.js:
-     
-    ... 
-    "xmlJsonTranslate": "http://localhost:8080/xmlJsonTranslate/",
-    ...
-
-You can directly download the **xmlJsonTranslate 1.0.0 release** [here](http://maven.geo-solutions.it/it/geosolutions/xmlJsonTranslate/1.0.0/xmlJsonTranslate-1.0.0.war)
-
 ### MapStore build and deployment
  
 The MapStore application can be run in distribution mode. In distribution mode, scripts are concatenated and minified.
