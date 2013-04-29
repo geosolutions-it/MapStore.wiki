@@ -11,12 +11,20 @@ In the next section, a step-by-step explanation on how to create a new MapStore 
 * Be sure also to install the NSIS Access Control Plugin: http://nsis.sourceforge.net/AccessControl_plug-in
 
 * Build a MapStore dist or get a release; you need to get anything that will be created *under* mapstore folder
+   * In order to build a release version of MapStore, you need to ``cd`` into your gitcloned mapstore working dir and issue the command
+     ``
+     ant release
+     ``
 
 ##Create the Installer
 
-Once you the system is ready and you have collected the mapstore release files:
+Once the system is ready and you have collected the mapstore release files:
 
  * copy all the mapstore release files under "release/installer/win/bin"
+   * if you are using a release you just built, you have to 
+     ``
+     cp -a $MAPSTORE_WORKING_DIR/build/mapstore/* $MAPSTORE_WORKING_DIR/installer/win/bin
+     ``
 
  * click with the right mouse button over *"MapStoreEXE.nsi"* and from the contextual menu select: *Compile NSIS Script"
 
