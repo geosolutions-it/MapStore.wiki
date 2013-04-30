@@ -19,7 +19,7 @@ exemple:
 
 this configuration allows to switch beteeen N configurations changing the config parameter.
 the single entry is 
-`["name","Title","base url(e.g. viewer/composer)","parameter value,"description(optional if you want to use a template"]`
+`["name","Title","base url(e.g. viewer/composer)","parameter","value","description(optional if you want to use a template"]`
 
 so the configuration above allow to switch between
 * Google/OST    --> /
