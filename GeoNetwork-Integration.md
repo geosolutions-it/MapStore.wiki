@@ -12,9 +12,11 @@ So, first you have to download the mapstore-rndt GeoNetwork from the URL below:
 
 or downlaod the WAR file from the link below:
 
-[http://demo.geo-solutions.it/share/mapstore/geonetwork.war](http://demo.geo-solutions.it/share/mapstore/geonetwork.war)
+[http://demo.geo-solutions.it/share/github/mapstore/downloads/war/geonetwork/2.6.5/geonetwork-2.6.5.war](http://demo.geo-solutions.it/share/github/mapstore/downloads/war/geonetwork/2.6.5/geonetwork-2.6.5.war)
 
-Then, when you have the proper GoNetwork version, you have to prepare MapStore to run with it:
+After the download you have to rename the file as 'geonetwork.war'
+
+Then, when you have the proper GeoNetwork version, you have to prepare MapStore to run with it:
 
 1) Go to the 
 
