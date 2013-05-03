@@ -14,7 +14,7 @@ or downlaod the WAR file from the link below:
 
 [http://demo.geo-solutions.it/share/github/mapstore/downloads/war/geonetwork/2.6.5/geonetwork-2.6.5.war](http://demo.geo-solutions.it/share/github/mapstore/downloads/war/geonetwork/2.6.5/geonetwork-2.6.5.war)
 
-After the download you have to rename the file as 'geonetwork.war'
+This is a GeoSolutions customized version. After the download you have to rename the file as 'geonetwork.war'.
 
 Then, when you have the proper GeoNetwork version, you have to prepare MapStore to run with it:
 
