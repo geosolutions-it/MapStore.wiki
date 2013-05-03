@@ -7,6 +7,12 @@ In order to test-drive MapStore download the binary [here](http://goo.gl/cmpWO),
 
 [![MapStore](http://demo.geo-solutions.it/share/images/DownloadMapstore.png)](http://goo.gl/cmpWO)
 
+See also:
+
+* [MapStore GeoNetwork integration](http://goo.gl/Swefa)
+* [MapStore standard (Windows installer)](http://goo.gl/BE02J)
+* [MapStore GeoNetwork integration (Windows installer)](http://goo.gl/UY3oB)
+
 # Components
 The following figure shows the components of the architecture on which the project is based.
 ![MapStore Architecture](http://demo.geo-solutions.it/share/mapstorewiki/MapStore.jpg)
