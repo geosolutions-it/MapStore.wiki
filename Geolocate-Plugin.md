@@ -1,3 +1,6 @@
+This Plugin exposes the OpenLayers Geolocate Control.
+It can be used as a single button to retrieve the current position or as a switch to enable continuous tracking.
+
 ## Needed Files
 Include in buildjs these files:
 
