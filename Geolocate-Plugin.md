@@ -6,7 +6,7 @@ Include in buildjs these files:
 
 ## Configuration Example
 
-{
+        {
             "ptype":"gxp_geolocate",
             "enableTracking" : false,
             "layerName": "Position",
