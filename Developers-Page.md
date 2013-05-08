@@ -20,6 +20,7 @@ For more informations about configuration see the [configuration page](https://g
 * [GetFeature Info Menu] (https://github.com/geosolutions-it/mapstore/wiki/WMS-Get-Feature-Info-Menu)
 * [AOI Plugin](https://github.com/geosolutions-it/mapstore/wiki/AOI-Plugin-Developer)
 * [Import Export](https://github.com/geosolutions-it/mapstore/wiki/Import-Export)
+* [Geolocate](https://github.com/geosolutions-it/mapstore/wiki/Geolocate-Plugin)
 
 ## Widgets
 * [Context Switcher](https://github.com/geosolutions-it/mapstore/wiki/Context-Switcher)
