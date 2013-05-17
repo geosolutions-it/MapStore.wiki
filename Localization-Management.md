@@ -1,5 +1,8 @@
 MapStore provides different levels of localization management. Each widget / plugin allows the definition and management of different languages, moreover there are mechanisms to handle language localization of dynamic data.
 
+### Plugins properties localization
+TODO
+
 ### Layers group name localization
 MapStore  is able to manage the "language localization" of the layers group names  whether they are defined by configuration or that are dynamically added. The localization of the group name depends on the configuration of two properties of the "_layerTree_" plugin:
 
