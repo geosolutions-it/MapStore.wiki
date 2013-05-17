@@ -2,13 +2,14 @@
 
 This section provides several useful informations for a developer in order to: manage the MapStore configuration,  add and configure additional plugins and  develop in general in MapStore.
 
-
 ## Configuration 
 
 By default MapStore loads configuration from config/mapStoreConfig.js. Passing the parameter `config=myconfig` in GET request the page will load: `config/myconfig.js` instead.
 For more informations about configuration see the [configuration page](https://github.com/geosolutions-it/mapstore/wiki/mapStoreConfig-File)
 
 **You can use MapStore as alternative viewer for GeoNetwork**. See the [integration page](https://github.com/geosolutions-it/mapstore/wiki/GeoNetwork-Integration) for more details. 
+
+**MapStore provides different levels of localization management**. See the [localization page](https://github.com/geosolutions-it/mapstore/wiki/Localization-Management) for more details.
 
 
 ## Plugins
