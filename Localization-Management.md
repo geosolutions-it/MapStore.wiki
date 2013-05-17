@@ -63,4 +63,4 @@ for each language supported. Example:
 
 ` Italian style name : "roads_it" `
 
-If the layer information, made ??available by the WMS, not contain a localized style will be used the style not localized (in the example "roads").
+If the layer information, made available by the WMS, not contain a localized style will be used the style not localized (in the example "roads").
