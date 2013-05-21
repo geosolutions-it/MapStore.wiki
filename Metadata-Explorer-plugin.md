@@ -85,7 +85,7 @@ As for the outputTarget but **without** the `south panel` and with `"actionTarge
     * `"limit"`: Limit of search corresponding to the StartPosition of the Protocol CSW getRecords
     * `"timeout"`: Maximum waiting time before the search is canceled
 
-## Important
+## Important!!!
 
 This plugin **requires** that the **viewer** is configured as `Ext.TabPanel`
 
