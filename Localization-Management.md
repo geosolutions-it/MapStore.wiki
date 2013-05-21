@@ -29,9 +29,13 @@ For a localIndexs :
        "it": 1
    } `
 
-The group name must be specified as follows:
+The group name can be specified as follows:
      
 ` group name_nome del gruppo `
+
+or as follows:
+
+` ["group name", "nome del gruppo"] ` 
 
 If the current local code is not defined in _localIndexs_ will be used the value 0.
 
@@ -40,13 +44,37 @@ MapStore is able to manage the "localization language" of a WMS layer title prov
 
 ` <localization code>=<layer title for the language> `
 
-Example:
+In alternative, if an Identifier is defined in the WMS GetCapabilities response, where the authority equals the current locale, the Identifier value is used as the layer Title.
+
+Example (keywords):
 
 ` Original layer title: "roads" `
 
 ` Keyword to define the english layer title : "en=roads" `
 
 ` Keyword to define the italian layer title : "it=strade" `
+
+Example (identifier):
+
+` Original layer title: "roads" `
+
+` Identifier to define the english layer title :` 
+
+```
+<Identifier>
+      <authority>en</authority>
+      <identifier>Roads</identifier>
+</Identifier>
+```
+
+` Identifier to define the italian layer title :`
+
+```
+<Identifier>
+      <authority>it</authority>
+      <identifier>Strade</identifier>
+</Identifier>
+```
 
 If the layer information, made ??available by the WMS, not contain a keyword for a language will be used the original layer title (in the example "roads").
 
