@@ -6,4 +6,4 @@ This plugin allows you to interact with the catalogs that comply with the standa
 
 Include in buildjs this file:
 
-gxp/src/script/plugins/MetadataExplorer.js
+* `gxp/src/script/plugins/MetadataExplorer.js`
