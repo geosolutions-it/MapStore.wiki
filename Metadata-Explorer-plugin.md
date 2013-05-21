@@ -4,15 +4,20 @@ This plugin allows you to interact with the catalogs that comply with the standa
 
 ## Needed Files
 
-Include in buildjs this file:
+Include in buildjs these files:
 
 * `gxp/src/script/plugins/MetadataExplorer.js`
+* `gxp/src/script/plugins/AddLayer.js`
 
 ## Configuration Example
 This plugin can be configured as **outputTarget** that as **actionTarget**
-### OutputTarget configuration
 
+**REMARK:** you need to add to the plugin configuration tools also `addLayer` because it is used to add layers to the map from the Metadata Explorer
+### "outputTarget" configuration
+```javascript
+    ...
     "customPanels":[
+        ...
         {
             "xtype": "panel",
             "title": "Metadata Explorer",
@@ -28,13 +33,11 @@ This plugin can be configured as **outputTarget** that as **actionTarget**
             "ctCls": "south-panel",
             "header": true
         }
-    ]
+    ],
 
 	"customTools":[
-		{
-			"actions": ["-"], 
-			"actionTarget": "paneltbar"
-		}, {
+                ...
+                {
 			"ptype": "gxp_metadataexplorer",
 			"id": "metadataexplorer",
             "outputTarget": "south",
@@ -60,4 +63,64 @@ This plugin can be configured as **outputTarget** that as **actionTarget**
 			"showCapabilitiesGrid": true,
 			"id": "addlayer"
 		}
-]
+          ...
+    ]
+    ...
+```
+### "actionTarget" configuration
+
+As for the outputTarget but **without** the `south panel` and with `"actionTarget": {"target": "paneltbar", "index": 16}` in place of `"outputTarget": "south"`
+
+### Configurations properties
+* `"ptype"`: ptype of the plugin
+* `"id"`: id of the plugin
+* `"outpuTarget"` or `"actionTarget"` : plugin target (plugin general configuration)
+* `"cswconfig"`: An object that contains the configuration parameters of the components
+    * `"catalags"`: Array of catalogs. Each element of this array contains the following fields: `name`,`url`,`description`
+    * `"dcProperties"`: Property 'Dublin Core to be included as a parameter in the advanced search.
+    * `"initialBBox"`: Values ​​of the Bounding Box to be included as a parameter in the advanced search. the object contains the following values `minx`,`miny`,`maxx`,`maxy`
+    * `"cswVersion"`: CSW Protocol Version
+    * `"filterVersion"`: OGC Filter Version
+    * `"start"`: The starting point of search corresponding to the StartPosition of the Protocol CSW getRecords
+    * `"limit"`: Limit of search corresponding to the StartPosition of the Protocol CSW getRecords
+    * `"timeout"`: Maximum waiting time before the search is canceled
+
+## Important
+
+This plugin **requires** that the **viewer** is configured as `Ext.TabPanel`
+
+This is the code that checks for this requirement in `app/templates/composer.html`:
+
+```javascript
+            ...
+            //check if MetadataExplorer plugin is defined in customTools configuration
+            var customToolsME = [];
+            if(serverConfig.customTools){
+                for(var cTools in serverConfig.customTools){
+                    if(serverConfig.customTools[cTools].ptype == "gxp_metadataexplorer"){  
+                        customToolsME.push(serverConfig.customTools[cTools].ptype);
+                    }
+                }
+            }
+            
+            //check if MetadataExplorer plugin is defined in tools configuration
+            var toolsME = [];                
+            if(serverConfig.tools){
+                for(var tools in serverConfig.tools){
+                    if(serverConfig.tools[tools].ptype == "gxp_metadataexplorer"){  
+                        toolsME.push(serverConfig.tools[tools].ptype);
+                    }
+                }
+            }            
+            
+            if(!serverConfig.tab && toolsME.length == 0 && customToolsME.length == 0){
+                appTabsOpts.layout = 'fit';
+                appTabs = new Ext.Panel(appTabsOpts); 
+            }else{
+                appTabs = new Ext.TabPanel(appTabsOpts); 
+            }
+            ...
+```
+
+
+
