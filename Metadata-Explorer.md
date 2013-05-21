@@ -7,6 +7,7 @@ The **Metadata Explorer**  is an indipendent JavaScript component that can comun
 The component provides:
 
 * [Catalog Selection](http://github.com/geosolutions-it/mapstore/wiki/Catalog-Selection) combobox with remote compatibility check.
+* [Add new CSW Catalogs](https://github.com/geosolutions-it/mapstore/wiki/Add-new-CSW-Catalogs) button to add new CSW Catalogs to the list.
 * [Simple Search](http://github.com/geosolutions-it/mapstore/wiki/Simple-Search) functionality that allow to perform an "Any Text Search" inside the catalog.
 * [Advanced Search](http://github.com/geosolutions-it/mapstore/wiki/Advanced-Search) panel, hidden at first, that allow to perform more complex searches.
 
