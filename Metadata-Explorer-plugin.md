@@ -40,7 +40,7 @@ This plugin can be configured as **outputTarget** that as **actionTarget**
                 {
 			"ptype": "gxp_metadataexplorer",
 			"id": "metadataexplorer",
-            "outputTarget": "south",
+            "actionTarget": {"target": "paneltbar", "index": 16},
             "cswconfig": {
                 "catalogs": [
                         {"name": "CSI Piemonte", "url": "http://www.ruparpiemonte.it/geocatalogorp/geonetworkrp/srv/it/csw", "description": "GeoPortale della Regione Piemonte"}
@@ -70,7 +70,40 @@ This plugin can be configured as **outputTarget** that as **actionTarget**
 ### "actionTarget" configuration
 
 As for the outputTarget but **without** the `south panel` and with `"actionTarget": {"target": "paneltbar", "index": 16}` in place of `"outputTarget": "south"`
-
+```javascript
+        ...
+	"customTools":[
+                ...
+                {
+			"ptype": "gxp_metadataexplorer",
+			"id": "metadataexplorer",
+            "outputTarget": "south",
+            "cswconfig": {
+                "catalogs": [
+                        {"name": "CSI Piemonte", "url": "http://www.ruparpiemonte.it/geocatalogorp/geonetworkrp/srv/it/csw", "description": "GeoPortale della Regione Piemonte"}
+                    ],
+                "dcProperty": "title",
+                "initialBBox": {
+                    "minx": 11.145,
+                    "miny": 43.718,
+                    "maxx": 11.348,
+                    "maxy": 43.84
+                },
+                "cswVersion": "2.0.2",
+                "filterVersion": "1.1.0",
+                "start": 1,
+                "limit": 10,
+                "timeout": 60000
+            }            
+		}, {
+			"ptype": "gxp_addlayer",
+			"showCapabilitiesGrid": true,
+			"id": "addlayer"
+		}
+          ...
+    ]
+    ...
+```
 ### Configurations properties
 * `"ptype"`: ptype of the plugin
 * `"id"`: id of the plugin
@@ -121,6 +154,5 @@ This is the code that checks for this requirement in `app/templates/composer.htm
             }
             ...
 ```
-
 
 
