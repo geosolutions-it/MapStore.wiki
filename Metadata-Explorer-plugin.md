@@ -40,7 +40,7 @@ This plugin can be configured as **outputTarget** that as **actionTarget**
                 {
 			"ptype": "gxp_metadataexplorer",
 			"id": "metadataexplorer",
-            "actionTarget": {"target": "paneltbar", "index": 16},
+            "outputTarget": "south",
             "cswconfig": {
                 "catalogs": [
                         {"name": "CSI Piemonte", "url": "http://www.ruparpiemonte.it/geocatalogorp/geonetworkrp/srv/it/csw", "description": "GeoPortale della Regione Piemonte"}
@@ -77,7 +77,7 @@ As for the outputTarget but **without** the `south panel` and with `"actionTarge
                 {
 			"ptype": "gxp_metadataexplorer",
 			"id": "metadataexplorer",
-            "outputTarget": "south",
+            "actionTarget": {"target": "paneltbar", "index": 16},
             "cswconfig": {
                 "catalogs": [
                         {"name": "CSI Piemonte", "url": "http://www.ruparpiemonte.it/geocatalogorp/geonetworkrp/srv/it/csw", "description": "GeoPortale della Regione Piemonte"}
@@ -154,5 +154,4 @@ This is the code that checks for this requirement in `app/templates/composer.htm
             }
             ...
 ```
-
 
