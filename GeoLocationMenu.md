@@ -1,12 +1,12 @@
 This plugin allow the possibility to incapsulate several other tools (already availables on MapStore separately) inside a single Menu.
-This feature avoit rendering problems manly when you are working on a Embed Map (usually the map is smaller). 
+This feature avoit rendering problems manly when you are working on a **Embed Map** (usually the map is smaller). 
   
-The related plugins functionalities managed by the GeoLocalizationMenu are:
+The related plugins functionalities managed by the **GeoLocalizationMenu** are:
 
-* DynamicGeocoder
-* ReverseGeocoder
-* Geolocate (if enabled, no by default)
-* GeoReferences
+* **DynamicGeocoder**
+* **ReverseGeocoder**
+* **Geolocate**(if enabled, no by default)
+* **GeoReferences**
 
 As you can see, this plugin is enabled by default both for the Composer that for the Viewer modes throgth
 the configuration below (you have to use this configuration to enable this plugin with a default configuration):
