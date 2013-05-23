@@ -23,6 +23,7 @@ For more informations about configuration see the [configuration page](https://g
 * [Import Export](https://github.com/geosolutions-it/mapstore/wiki/Import-Export)
 * [Geolocate](https://github.com/geosolutions-it/mapstore/wiki/Geolocate-Plugin)
 * [Metadata Explorer](https://github.com/geosolutions-it/mapstore/wiki/Metadata-Explorer-plugin)
+* [Geo Location Menu](https://github.com/geosolutions-it/mapstore/wiki/GeoLocationMenu)
 
 ## Widgets
 * [Context Switcher](https://github.com/geosolutions-it/mapstore/wiki/Context-Switcher)
