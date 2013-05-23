@@ -8,8 +8,7 @@ The related plugins functionalities managed by the **GeoLocalizationMenu** are:
 * **Geolocate**(if enabled, no by default)
 * **GeoReferences**
 
-As you can see, this plugin is enabled by default both for the Composer that for the Viewer modes throgth
-the configuration below (you have to use this configuration to enable this plugin with a default configuration):
+As you can see, this plugin is enabled by default both for the **Composer** that for the **Viewer** modes through the configuration below (you have to use this configuration to enable this plugin with a default configuration):
 
 `{
 	"ptype": "gxp_geolocationmenu",
@@ -17,8 +16,8 @@ the configuration below (you have to use this configuration to enable this plugi
 	"index": 23
  }`
 
-By defaul the [Geolocate](https://github.com/geosolutions-it/mapstore/wiki/Geolocate-Plugin) plugin isnt enabled in inside the GeoLocationMenu.
-In order to enabel teh Geolocate you can use the configuration approach below:
+By defaul the [**Geolocate**](https://github.com/geosolutions-it/mapstore/wiki/Geolocate-Plugin) plugin isnt enabled in inside the **GeoLocationMenu**.
+In order to enable the Geolocate you can use the configuration approach below:
 
      {
 			"ptype": "gxp_geolocationmenu",
