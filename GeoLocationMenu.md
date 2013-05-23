@@ -66,5 +66,5 @@ In this way a default configuration of the plugin is used. However you can also 
 			"index": 23
      } 
 
- 
+**NOTE:** If the 'geolocate' property is specified inside the plugin configurations this is used and not the default.
 
