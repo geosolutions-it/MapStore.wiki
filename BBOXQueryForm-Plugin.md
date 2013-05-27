@@ -30,7 +30,7 @@ Then you have to specify a valid plugin configuration, such as:
 			"actions": null,
                         "id": "bboxquery",
                         "outputConfig":{
-			 "outputSRS": "EPSG:900913",
+			                     "outputSRS": "EPSG:900913",
                          "selectStyle":{
                             "strokeColor": "#FF0000",
                             "handlerFillColor": "#FFFFFF",
@@ -49,8 +49,9 @@ Then you have to specify a valid plugin configuration, such as:
 
  * `ptype`: ptype of the plugin
  * `featureManager`: The id of the :class:`gxp.plugins.FeatureManager` to use with this tool
- * `outputTarget`: URL of the WPS service
+ * `outputTarget`: plugin identifier
  * `actions`: By default, this tool creates a "Query" action to trigger the output of this tool's form. Set to null if you want to include the form permanently in your layout.
+ * `id`: plugin identifier
  * `outputConfig`: specific configuration for the BBOXFieldSet widget
    * `layerName`: name of the layer to use for the box selection (default AOI)
    * `decimalPrecision`: number of decimal digits used for coordinates (default 5)
