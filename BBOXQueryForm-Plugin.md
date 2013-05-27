@@ -1,0 +1,1 @@
+BBOXQueryForm Plugin TODO
