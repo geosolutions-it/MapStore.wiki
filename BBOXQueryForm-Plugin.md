@@ -11,7 +11,7 @@ In order to use the BBOXQueryForm plugin in MapStore you need to be sure that th
 
 ##Plugin Description
 
-The BBOX Query Form plugins for performing queries on feature layers. Using this plugin you can create alphanumeric queries on attributes of the "features" and / or spatial query on a specific area of ​​interest.
+The BBOX Query Form plugins for performing queries on feature layers. Using this plugin you can create alphanumeric queries on feature attributes and / or spatial query on a specific region of ​​interest.
 
 
 ##Configuration Example
@@ -48,10 +48,10 @@ Then you have to specify a valid plugin configuration, such as:
 		}
 
  * `ptype`: ptype of the plugin
- * `id`: plugin identifier
- * `url`: URL of the WPS service
- * `geostoreUrl`: GeoStore REST base URL 
- * `geostoreUser`: a valid user name to allow Categorty creation
+ * `featureManager`: The id of the :class:`gxp.plugins.FeatureManager` to use with this tool
+ * `outputTarget`: URL of the WPS service
+ * `actions`: By default, this tool creates a "Query" action to trigger the output of this tool's form. Set to null if you want to include the form permanently in your layout.
+ * `outputConfig`: specific configuration for the BBOXFieldSet widget
  * `geostorePassword`: the corresponding user password
  * `geostoreProxy`: The proxy to use for Ajax cross domain requests. 
 
