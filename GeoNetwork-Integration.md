@@ -36,6 +36,10 @@ and edit 'gnBaseUrl' property of the geonetwork.js configuration file specifying
    
 **NOTE: GeoNetwork and MapStore must be deployed in the same container.**
 
+After these configurations the MapStore Viewer with a GeoNetwork integration is available at the URL below:
+
+     http://localhost:8080/mapcomposer/geonetwork
+
 ## Banner customizations
 
 By default the 'geonetwork' mapstore template, located at:
