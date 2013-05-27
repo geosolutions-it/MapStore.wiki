@@ -1,1 +1,114 @@
-BBOXQueryForm Plugin TODO
+## Needed Files
+
+In order to use the BBOXQueryForm plugin in MapStore you need to be sure that the files below are included in the buildjs.cfg file:
+
+* `openlayers-ext/lib/OpenLayers/Control/SetBox.js `
+* `gxp/src/script/widgets/form/BBOXFieldset.js `
+* `gxp/src/script/widgets/FilterBuilder.js `
+* `gxp/src/script/plugins/QueryForm.js `
+
+**NOTE: In the default configuration this is already done.**
+
+##Plugin Description
+
+The BBOX Query Form plugins provides a high level API to interact with Web Processing Services (WPS) and manage the Process instances.  
+
+The gxp.plugins.WPSManager plugin uses a OpenLayersExt.WPSClient for the WPS interaction and a gxp.plugins.GeoStoreClient to store the Execute instances.
+
+When the WPSManager plugin is instantiated a "Geostore Category" named as the plugin id is created.
+The WPS Manager Plugin supports synchronous and  asynchronus Execute requests. For each Execute request a "Geostore Resource" is created.
+
+For asynchronous requests, the status update response is supported, for the synchronous requests the "raw" data output is supported.
+
+The resource description contains the execute status information and the output type (raw or not raw).
+The resource store data contains directly the output if the output type is raw or a JSON Object which contains the Execute response information.
+To parse the Execute response, the OpenLayersExt.Format.WPSExecute object is used.
+
+##Configuration Example
+
+Besides the plugin configuration, the following script import must be uncommented in the composer.html file:
+
+    <!-- Externals OpenLayers libraries to manage WPS processes  --> 
+    <script type="text/javascript" src="script/OpenLayersExt.js"></script>
+
+Then you have to specify a valid plugin configuration, such as:
+
+    {
+       "ptype": "gxp_wpsmanager",
+       "id": "wpsSPM",
+       "url": "http://localhost:8080/geoserver/wps",
+       "geostoreUrl": "http://localhost:8080/geostore/rest",
+       "geostoreUser": "admin",
+       "geostorePassword": "admin",
+       "geostoreProxy": "/http_proxy/proxy?url="
+     }
+
+ * `ptype`: ptype of the plugin
+ * `id`: plugin identifier
+ * `url`: URL of the WPS service
+ * `geostoreUrl`: GeoStore REST base URL 
+ * `geostoreUser`: a valid user name to allow Categorty creation
+ * `geostorePassword`: the corresponding user password
+ * `geostoreProxy`: The proxy to use for Ajax cross domain requests. 
+
+##Send WPS Execute request
+In order to send an Execute Request with the WPSManager plugin you have to use the execute method:
+
+`wpsManager.execute(processName,executeRequest,callback);`
+
+The **_processName_** is the WPS Process name.
+
+The **_executeRequest_** can be an Object which contains the request properties or a String  which contains directly the WPS Execute request. To parse the WPS Execute request, the OpenlayersExt.Format.WPSExecuteRequest object is used; this defines an object with the request properties. This object properties are:
+* _storeExecuteResponse_: ``Boolean`` Optional.  Indicates if the execute response document shall be stored (if true Asynchronous instance).
+* _lineage_: ``Boolean`` Optional. Indicates if the Execute operation response shall include the DataInputs and OutputDefinitions elements.
+* _status_: ``Boolean`` Optional.  Indicates if the stored execute response document shall be updated to provide ongoing reports on the status of execution.
+*  _type_: ``String`` Optional. Type of output ("data" or "raw")
+* _inputs_: ``Object`` Mandatory. The inputs for the process, keyed by input identifier.The data input types currently supported are: OpenLayers.WPSProcess.LiteralData, OpenLayers.WPSProcess.ComplexData, OpenLayers.WPSProcess.BoundingBoxData, OpenLayers.WPSProcess.ReferenceData.
+* _outputs_: ``Array`` Mandatory. Array of OpenLayers.WPSProcess.Output Object
+                                   
+The optional **_callback_** is a function to call when the execute response is retrieved.     
+
+##WPS Execute Synchronous request
+An example of sending a WPS Execute synchronous request is the following:
+
+    wpsManager.execute('JTS:isValid',{
+       "inputs": {
+                geom: new OpenLayers.WPSProcess.ComplexData({
+                      value: "POINT(6 40)",
+                      mimeType: "application/wkt"
+                 })
+       },
+       "outputs": [{
+            "identifier": "result",
+            "mimeType" : "text/xml"
+       }]
+     });
+
+
+The sequence of interactions is described on the following figure:
+
+![WPSManager -  Execute synchronous request - sequence of intercations](http://demo.geo-solutions.it/share/mapstorewiki/WPSSync.png)
+
+
+##WPS Execute Asynchronous request
+An example of sending a WPS Execute asynchronous request is the following:
+
+    wpsManager.execute('JTS:isValid',{
+       "storeExecuteResponse": true,
+       "lineage": true,
+       "status": true,
+       "inputs": {
+                geom: new OpenLayers.WPSProcess.ComplexData({
+                      value: "POINT(6 40)",
+                      mimeType: "application/wkt"
+                 })
+       },
+       "outputs": [{
+            "identifier": "result",
+            "mimeType" : "text/xml"
+       }]
+     });
+
+The sequence of interactions is described on the following figure:
+
+![WPSManager - Execute asynchronous request - sequence of intercations](http://demo.geo-solutions.it/share/mapstorewiki/WPSAsync.png)
