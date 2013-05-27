@@ -13,6 +13,7 @@ For more informations about configuration see the [configuration page](https://g
 
 
 ## Plugins
+Plugins are used to add additional functionality to MapStore in a modular manner. Plugins may have action and / or output. The action refers to a button or a menu item, while the output refers to something visible on the screen as a pop-up window or a panel. In the plugin configuration you can add the property saveState: true. If the property is present and set to true enables the possibility to save the state of the plugin. Plugin must contain the function getState() that returns its status.
 * [Nominatim Geocoder](https://github.com/geosolutions-it/mapstore/wiki/Nominatim-GeoCoder---Developer)
 * [Print Plugin](https://github.com/geosolutions-it/mapstore/wiki/Print-Plugin)
 * [WFS Search](https://github.com/geosolutions-it/mapstore/wiki/WFS-Search)
