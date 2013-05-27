@@ -30,7 +30,7 @@ Then you have to specify a valid plugin configuration, such as:
 			"actions": null,
                         "id": "bboxquery",
                         "outputConfig":{
-			                     "outputSRS": "EPSG:900913",
+			                 "outputSRS": "EPSG:900913",
                          "selectStyle":{
                             "strokeColor": "#FF0000",
                             "handlerFillColor": "#FFFFFF",
@@ -43,7 +43,7 @@ Then you have to specify a valid plugin configuration, such as:
                             "lonMin": -3025581.61356,
                             "latMax": 11641505.29587,   
                             "latMin": 3188181.46493  
-			 }
+			        }
                         }
 		}
 
