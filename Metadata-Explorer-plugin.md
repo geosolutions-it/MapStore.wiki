@@ -41,6 +41,7 @@ This plugin can be configured as **outputTarget** that as **actionTarget**
 			"ptype": "gxp_metadataexplorer",
 			"id": "metadataexplorer",
             "outputTarget": "south",
+            "saveState":true, 
             "cswconfig": {
                 "catalogs": [
                         {"name": "CSI Piemonte", "url": "http://www.ruparpiemonte.it/geocatalogorp/geonetworkrp/srv/it/csw", "description": "GeoPortale della Regione Piemonte"}
@@ -78,6 +79,7 @@ As for the outputTarget but **without** the `south panel` and with `"actionTarge
 			"ptype": "gxp_metadataexplorer",
 			"id": "metadataexplorer",
             "actionTarget": {"target": "paneltbar", "index": 16},
+            "saveState":true,
             "cswconfig": {
                 "catalogs": [
                         {"name": "CSI Piemonte", "url": "http://www.ruparpiemonte.it/geocatalogorp/geonetworkrp/srv/it/csw", "description": "GeoPortale della Regione Piemonte"}
@@ -108,6 +110,7 @@ As for the outputTarget but **without** the `south panel` and with `"actionTarge
 * `"ptype"`: ptype of the plugin
 * `"id"`: id of the plugin
 * `"outpuTarget"` or `"actionTarget"` : plugin target (plugin general configuration)
+* `"saveState"` : set to true to enable to save the plugin's state 
 * `"cswconfig"`: An object that contains the configuration parameters of the components
     * `"catalags"`: Array of catalogs. Each element of this array contains the following fields: `name`,`url`,`description`
     * `"dcProperties"`: Property 'Dublin Core to be included as a parameter in the advanced search.
@@ -154,4 +157,3 @@ This is the code that checks for this requirement in `app/templates/composer.htm
             }
             ...
 ```
-
