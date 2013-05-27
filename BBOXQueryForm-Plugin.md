@@ -11,18 +11,8 @@ In order to use the BBOXQueryForm plugin in MapStore you need to be sure that th
 
 ##Plugin Description
 
-The BBOX Query Form plugins provides a high level API to interact with Web Processing Services (WPS) and manage the Process instances.  
+The BBOX Query Form plugins for performing queries on feature layers. Using this plugin you can create alphanumeric queries on attributes of the "features" and / or spatial query on a specific area of ​​interest.
 
-The gxp.plugins.WPSManager plugin uses a OpenLayersExt.WPSClient for the WPS interaction and a gxp.plugins.GeoStoreClient to store the Execute instances.
-
-When the WPSManager plugin is instantiated a "Geostore Category" named as the plugin id is created.
-The WPS Manager Plugin supports synchronous and  asynchronus Execute requests. For each Execute request a "Geostore Resource" is created.
-
-For asynchronous requests, the status update response is supported, for the synchronous requests the "raw" data output is supported.
-
-The resource description contains the execute status information and the output type (raw or not raw).
-The resource store data contains directly the output if the output type is raw or a JSON Object which contains the Execute response information.
-To parse the Execute response, the OpenLayersExt.Format.WPSExecute object is used.
 
 ##Configuration Example
 
@@ -34,14 +24,28 @@ Besides the plugin configuration, the following script import must be uncommente
 Then you have to specify a valid plugin configuration, such as:
 
     {
-       "ptype": "gxp_wpsmanager",
-       "id": "wpsSPM",
-       "url": "http://localhost:8080/geoserver/wps",
-       "geostoreUrl": "http://localhost:8080/geostore/rest",
-       "geostoreUser": "admin",
-       "geostorePassword": "admin",
-       "geostoreProxy": "/http_proxy/proxy?url="
-     }
+			"ptype": "gxp_bboxqueryform",
+			"featureManager": "featuremanager",
+			"outputTarget": "east",
+			"actions": null,
+                        "id": "bboxquery",
+                        "outputConfig":{
+			 "outputSRS": "EPSG:900913",
+                         "selectStyle":{
+                            "strokeColor": "#FF0000",
+                            "handlerFillColor": "#FFFFFF",
+                            "fillColor": "#FFFFFF",
+                            "fillOpacity":0,
+                            "strokeWidth":2
+                        },
+                        "spatialFilterOptions": {
+                            "lonMax": null,   
+                            "lonMin": null,
+                            "latMax": null,   
+                            "latMin": null  
+			}
+                        }
+		}
 
  * `ptype`: ptype of the plugin
  * `id`: plugin identifier
