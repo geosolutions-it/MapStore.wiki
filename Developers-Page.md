@@ -25,7 +25,6 @@ So in a plugin configuration you can simply add the property `saveState: true`. 
 * [WPS Manager](https://github.com/geosolutions-it/mapstore/wiki/WPS-Manager)
 * [Marker Editor](https://github.com/geosolutions-it/mapstore/wiki/MarkerEditor)
 * [GetFeature Info Menu] (https://github.com/geosolutions-it/mapstore/wiki/WMS-Get-Feature-Info-Menu)
-* [AOI Plugin](https://github.com/geosolutions-it/mapstore/wiki/AOI-Plugin-Developer)
 * [Import Export](https://github.com/geosolutions-it/mapstore/wiki/Import-Export)
 * [Geolocate](https://github.com/geosolutions-it/mapstore/wiki/Geolocate-Plugin)
 * [Metadata Explorer](https://github.com/geosolutions-it/mapstore/wiki/Metadata-Explorer-plugin)
