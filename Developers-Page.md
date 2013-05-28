@@ -15,7 +15,7 @@ For more informations about configuration see the [configuration page](https://g
 ## Plugins
 Plugins (MapStore Tools) are used to add additional functionality to MapStore in a modular manner. Plugins may have action and / or specifics outputs. The action refers to a button or a menu item, while the output refers to something visible on the screen as a pop-up window or a panel (form a grid or something like that). 
 
-In general the tools configuration isnt maintained in the MapStore state (for example is you save the Viewer context in GeoStore). However MapStore provide the possibility to save the plugin state if needed. 
+In general the tools configuration isnt maintained in the MapStore state (for example if you save the Viewer context in GeoStore). However MapStore provide the possibility to save the plugin state if needed. 
 So in a plugin configuration you can simply add the property:
 
 `saveState: true`
