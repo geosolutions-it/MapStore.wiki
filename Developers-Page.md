@@ -16,7 +16,11 @@ For more informations about configuration see the [configuration page](https://g
 Plugins (MapStore Tools) are used to add additional functionality to MapStore in a modular manner. Plugins may have action and / or specifics outputs. The action refers to a button or a menu item, while the output refers to something visible on the screen as a pop-up window or a panel (form a grid or something like that). 
 
 In general the tools configuration isnt maintained in the MapStore state (for example is you save the Viewer context in GeoStore). However MapStore provide the possibility to save the plugin state if needed. 
-So in a plugin configuration you can simply add the property `saveState: true`. If this property is present and set to true enables the possibility to save the state of the plugin. Note that in this case the Plugin must implement the function `getState()` that calculate and returns its status (for more details about this functionality please click on the Medatada Explorer link below).
+So in a plugin configuration you can simply add the property:
+
+`saveState: true`
+
+If this property is present and set to true enables the possibility to save the state of the plugin. Note that in this case the Plugin must implement the function `getState()` that calculate and returns its status (for more details about this functionality please click on the Medatada Explorer link below).
 
 
 * [Nominatim Geocoder](https://github.com/geosolutions-it/mapstore/wiki/Nominatim-GeoCoder---Developer)
