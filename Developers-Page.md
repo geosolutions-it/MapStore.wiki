@@ -28,6 +28,7 @@ If this property is present and set to true enables the possibility to save the 
 * [WFS Search](https://github.com/geosolutions-it/mapstore/wiki/WFS-Search)
 * [WPS Manager](https://github.com/geosolutions-it/mapstore/wiki/WPS-Manager)
 * [Marker Editor](https://github.com/geosolutions-it/mapstore/wiki/MarkerEditor)
+* [WMSGetFeatureInfo] (https://github.com/geosolutions-it/mapstore/wiki/WMS-Get-Feature-Info)
 * [GetFeature Info Menu] (https://github.com/geosolutions-it/mapstore/wiki/WMS-Get-Feature-Info-Menu)
 * [Import Export](https://github.com/geosolutions-it/mapstore/wiki/Import-Export)
 * [Geolocate](https://github.com/geosolutions-it/mapstore/wiki/Geolocate-Plugin)
