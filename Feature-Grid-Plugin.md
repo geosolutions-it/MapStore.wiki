@@ -15,7 +15,8 @@ in addition to those required for [BBOX QueryForm](https://github.com/geosolutio
 
 ##Plugin Description
 
-Plugin for displaying vector features in a grid
+Plugin for displaying vector features in a grid.
+The plugin allows the pagination of records and allows exporting data to CSV format
 
 ##Configuration Example
 
