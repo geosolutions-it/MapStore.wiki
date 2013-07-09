@@ -1,7 +1,5 @@
 ## Needed Files
 
-Plugin for displaying vector features in a grid
-
 In order to use the FeatureGrid plugin in MapStore you need to be sure that the files below are included in the buildjs.cfg file:
 
 * `gxp/src/script/plugins/FeatureManager.js `
@@ -10,3 +8,51 @@ In order to use the FeatureGrid plugin in MapStore you need to be sure that the 
 * `gxp/src/script/plugins/FeatureGrid.js `
 
 in addition to those required for [BBOX QueryForm](https://github.com/geosolutions-it/mapstore/wiki/BBOXQueryForm-Plugin)
+
+**NOTE: In the default configuration this is already done.**
+
+##Plugin Description
+
+Plugin for displaying vector features in a grid
+
+##Configuration Example
+
+Besides the plugin configuration, the following script import must be uncommented in the composer.html file:
+
+    <!-- Externals OpenLayers libraries to manage WPS processes  --> 
+    <script type="text/javascript" src="script/OpenLayersExt.js"></script>
+
+Then you have to specify a valid plugin configuration, such as:
+```javascript
+        ...
+	"customPanels":[
+        ...
+        {
+            "xtype": "panel",
+            "title": "FeatureGrid",      
+            "border": false,
+            "id": "south",
+            "region": "south",
+            "layout": "fit",
+            "height": 330,
+            "collapsed": false,
+            "collapsible": true,
+            "header": true
+        },
+		{
+            "xtype": "panel",
+            "title": "Query Panel",         
+            "border": false,
+            "id": "east",
+			"width": 400,
+			"height": 500,
+            "region": "east",
+            "layout": "fit",
+            "collapsed": false,
+            "collapsible": true,
+            "header": true
+        }
+        ...
+    ],	
+    ...
+```
