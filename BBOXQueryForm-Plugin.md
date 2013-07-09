@@ -26,15 +26,61 @@ Besides the plugin configuration, the following script import must be uncommente
 
 Then you have to specify a valid plugin configuration, such as:
 
-    {
-			"ptype": "gxp_bboxqueryform",
-			"featureManager": "featuremanager",
-			"outputTarget": "east",
-			"actions": null,
-                        "id": "bboxquery",
-                        "outputConfig":{
-			            "outputSRS": "EPSG:900913",
-                         "selectStyle":{
+```javascript
+        ...
+	"customPanels":[
+        ...
+        {
+            "xtype": "panel",
+            "title": "FeatureGrid",      
+            "border": false,
+            "id": "south",
+            "region": "south",
+            "layout": "fit",
+            "height": 330,
+            "collapsed": false,
+            "collapsible": true,
+            "header": true
+        },
+		{
+            "xtype": "panel",
+            "title": "Query Panel",         
+            "border": false,
+            "id": "east",
+            "width": 400,
+            "height": 500,
+            "region": "east",
+            "layout": "fit",
+            "collapsed": false,
+            "collapsible": true,
+            "header": true
+        }
+        ...
+    ],	
+    ...
+	"customTools":[
+               ...
+               {
+                    "ptype": "gxp_featuremanager",
+                    "id": "featuremanager"
+		}, {
+                    "ptype": "gxp_featuregrid",
+                    "featureManager": "featuremanager",
+                    "outputConfig": {
+                        "id": "featuregrid",
+                        "title": "Features"
+                    },
+                    "outputTarget": "south",
+                    "showExportCSV": true
+		}, {
+                    "ptype": "gxp_bboxqueryform",
+                    "featureManager": "featuremanager",
+                    "outputTarget": "east",
+                    "actions": null,
+                    "id": "bboxquery",
+                    "outputConfig":{
+                        "outputSRS": "EPSG:900913",
+                        "selectStyle":{
                             "strokeColor": "#FF0000",
                             "handlerFillColor": "#FFFFFF",
                             "fillColor": "#FFFFFF",
@@ -46,9 +92,13 @@ Then you have to specify a valid plugin configuration, such as:
                             "lonMin": -3025581.61356,
                             "latMax": 11641505.29587,   
                             "latMin": 3188181.46493  
-			            }
                         }
+                    }			
 		}
+            ...
+	]
+        ...
+```
 
  * `ptype`: ptype of the plugin
  * `featureManager`: The id of the :class:`gxp.plugins.FeatureManager` to use with this tool
