@@ -101,4 +101,4 @@ Then you have to specify a valid plugin configuration, such as:
     * `"id"` : id of the plugin
     * `"title"`: title of grid panel
 * `"outputTarget"`: id of the panel where this grid is added
-* `"showExportCSV"`: set to true to enable grid data in CSV format
+* `"showExportCSV"`: set to true to enable grid data in CSV format (default to false).
