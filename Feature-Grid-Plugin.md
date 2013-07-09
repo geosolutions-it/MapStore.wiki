@@ -90,3 +90,16 @@ Then you have to specify a valid plugin configuration, such as:
 	]
         ...
 ```
+
+### Configurations properties
+* `"ptype"`: ptype of the plugin
+* `"featureManager"`: The id of the :class:`gxp.plugins.FeatureManager` to use with this tool
+* `"outputConfig"`:
+    * `"id"` : id of the plugin
+    * `"title"`: title of grid panel
+* `"outputTarget"`: id of the panel where this grid is added
+* `"showExportCSV"`: set to true to enable grid data in CSV format
+
+## Important!!!
+
+This plugin **requires** that the **viewer** is configured as `Ext.TabPanel`
