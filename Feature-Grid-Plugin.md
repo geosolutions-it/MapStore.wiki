@@ -9,4 +9,4 @@ In order to use the FeatureGrid plugin in MapStore you need to be sure that the 
 * `gxp/src/script/widgets/grid/FeatureGrid.js `
 * `gxp/src/script/plugins/FeatureGrid.js `
 
-in addition to those required for BBOXQueryForm plugin
+in addition to those required for [BBOX QueryForm](https://github.com/geosolutions-it/mapstore/wiki/BBOXQueryForm-Plugin)
