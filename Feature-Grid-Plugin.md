@@ -20,7 +20,7 @@ The plugin allows the pagination of records and allows exporting data to CSV for
 
 ##Configuration Example
 
-Besides the plugin configuration, the following script import must be uncommented in the composer.html file:
+Below the plugin configuration, the following script import must be uncommented in the composer.html file:
 
     <!-- Externals OpenLayers libraries --> 
     <script type="text/javascript" src="script/OpenLayersExt.js"></script>
