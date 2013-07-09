@@ -11,7 +11,7 @@ in addition to those required for [BBOX QueryForm](https://github.com/geosolutio
 
 **NOTE: In the default configuration this is already done.**
 
-**IMPORTANT: The plugin requires the use of WMS version 1.1.1**.
+**IMPORTANT!!! The plugin requires the use of WMS version 1.1.1**.
 
 ##Plugin Description
 
