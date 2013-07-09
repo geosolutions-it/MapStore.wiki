@@ -11,6 +11,8 @@ in addition to those required for [BBOX QueryForm](https://github.com/geosolutio
 
 **NOTE: In the default configuration this is already done.**
 
+**IMPORTANT: The plugin requires the use of WMS version 1.1.1**.
+
 ##Plugin Description
 
 Plugin for displaying vector features in a grid
@@ -99,7 +101,3 @@ Then you have to specify a valid plugin configuration, such as:
     * `"title"`: title of grid panel
 * `"outputTarget"`: id of the panel where this grid is added
 * `"showExportCSV"`: set to true to enable grid data in CSV format
-
-## Important!!!
-
-The plugin requires the use of **WMS version 1.1.1**.
