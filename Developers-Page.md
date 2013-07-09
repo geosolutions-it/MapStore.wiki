@@ -35,6 +35,7 @@ If this property is present and set to true enables the possibility to save the 
 * [Metadata Explorer](https://github.com/geosolutions-it/mapstore/wiki/Metadata-Explorer-plugin)
 * [Geo Location Menu](https://github.com/geosolutions-it/mapstore/wiki/GeoLocationMenu)
 * [BBOX QueryForm](https://github.com/geosolutions-it/mapstore/wiki/BBOXQueryForm-Plugin)
+* [Feature Grid](https://github.com/geosolutions-it/mapstore/wiki/BBOXQueryForm-Plugin)
 
 ## Widgets
 * [Context Switcher](https://github.com/geosolutions-it/mapstore/wiki/Context-Switcher)
