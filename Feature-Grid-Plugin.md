@@ -55,4 +55,38 @@ Then you have to specify a valid plugin configuration, such as:
         ...
     ],	
     ...
+	"customTools":[
+               ...
+               {
+			"ptype": "gxp_featuremanager",
+			"id": "featuremanager"
+		}, {
+			"ptype": "gxp_featuregrid",
+			"featureManager": "featuremanager",
+			"outputConfig": {
+				"id": "featuregrid",
+				"title": "Features"
+			},
+			"outputTarget": "south",
+            "showExportCSV": true
+		}, {
+			"ptype": "gxp_bboxqueryform",
+			"featureManager": "featuremanager",
+			"outputTarget": "east",
+			"actions": null,
+            "id": "bboxquery",
+            "outputConfig":{
+                "outputSRS": "EPSG:900913",
+                 "selectStyle":{
+                    "strokeColor": "#FF0000",
+                    "handlerFillColor": "#FFFFFF",
+                    "fillColor": "#FFFFFF",
+                    "fillOpacity":0,
+                    "strokeWidth":2
+                }
+            }			
+		}
+            ...
+	]
+        ...
 ```
