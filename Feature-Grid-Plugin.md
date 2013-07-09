@@ -85,6 +85,12 @@ Then you have to specify a valid plugin configuration, such as:
                             "fillColor": "#FFFFFF",
                             "fillOpacity":0,
                             "strokeWidth":2
+                        },
+                        "spatialFilterOptions": {
+                            "lonMax": 7071444.07339,   
+                            "lonMin": -3025581.61356,
+                            "latMax": 11641505.29587,   
+                            "latMin": 3188181.46493  
                         }
                     }			
 		}
