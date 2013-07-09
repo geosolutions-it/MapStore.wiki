@@ -3,9 +3,11 @@
 In order to use the BBOXQueryForm plugin in MapStore you need to be sure that the files below are included in the buildjs.cfg file:
 
 * `openlayers-ext/lib/OpenLayers/Control/SetBox.js `
+* `openlayers/lib/OpenLayers/Handler/RegularPolygon.js `
 * `gxp/src/script/widgets/form/BBOXFieldset.js `
 * `gxp/src/script/widgets/FilterBuilder.js `
 * `gxp/src/script/plugins/QueryForm.js `
+* `gxp/src/script/plugins/BBOXQueryForm.js `
 
 **NOTE: In the default configuration this is already done.**
 
