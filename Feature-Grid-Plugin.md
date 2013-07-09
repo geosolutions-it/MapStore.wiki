@@ -102,4 +102,4 @@ Then you have to specify a valid plugin configuration, such as:
 
 ## Important!!!
 
-This plugin **requires** that the **viewer** is configured as `Ext.TabPanel`
+The plugin requires the use of **WMS version 1.1.1**.
