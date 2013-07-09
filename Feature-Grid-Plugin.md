@@ -22,7 +22,7 @@ The plugin allows the pagination of records and allows exporting data to CSV for
 
 Besides the plugin configuration, the following script import must be uncommented in the composer.html file:
 
-    <!-- Externals OpenLayers libraries to manage WPS processes  --> 
+    <!-- Externals OpenLayers libraries --> 
     <script type="text/javascript" src="script/OpenLayersExt.js"></script>
 
 Then you have to specify a valid plugin configuration, such as:
