@@ -18,7 +18,7 @@ The BBOX Query Form plugin allows performing queries on feature layers. Using th
 
 Besides the plugin configuration, the following script import must be uncommented in the composer.html file:
 
-    <!-- Externals OpenLayers libraries to manage WPS processes  --> 
+    <!-- Externals OpenLayers libraries --> 
     <script type="text/javascript" src="script/OpenLayersExt.js"></script>
 
 Then you have to specify a valid plugin configuration, such as:
