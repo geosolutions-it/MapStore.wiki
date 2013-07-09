@@ -13,7 +13,7 @@ In order to use the BBOXQueryForm plugin in MapStore you need to be sure that th
 
 ##Plugin Description
 
-The BBOX Query Form plugin allows performing queries on feature layers. Using this plugin you can create alphanumeric queries on feature attributes and/or spatial query on a specific region of ​​interest.
+The BBOX Query Form plugin allows performing queries on feature layers. Using this plugin you can create alphanumeric queries on feature attributes and/or spatial query on a specific region of ​​interest. You can also perform spatial queries by drawing a Polygon or Circle
 
 
 ##Configuration Example
