@@ -44,8 +44,8 @@ Then you have to specify a valid plugin configuration, such as:
             "title": "Query Panel",         
             "border": false,
             "id": "east",
-			"width": 400,
-			"height": 500,
+            "width": 400,
+            "height": 500,
             "region": "east",
             "layout": "fit",
             "collapsed": false,
@@ -58,33 +58,33 @@ Then you have to specify a valid plugin configuration, such as:
 	"customTools":[
                ...
                {
-			"ptype": "gxp_featuremanager",
-			"id": "featuremanager"
+                    "ptype": "gxp_featuremanager",
+                    "id": "featuremanager"
 		}, {
-			"ptype": "gxp_featuregrid",
-			"featureManager": "featuremanager",
-			"outputConfig": {
-				"id": "featuregrid",
-				"title": "Features"
-			},
-			"outputTarget": "south",
-            "showExportCSV": true
+                    "ptype": "gxp_featuregrid",
+                    "featureManager": "featuremanager",
+                    "outputConfig": {
+                        "id": "featuregrid",
+                        "title": "Features"
+                    },
+                    "outputTarget": "south",
+                    "showExportCSV": true
 		}, {
-			"ptype": "gxp_bboxqueryform",
-			"featureManager": "featuremanager",
-			"outputTarget": "east",
-			"actions": null,
-            "id": "bboxquery",
-            "outputConfig":{
-                "outputSRS": "EPSG:900913",
-                 "selectStyle":{
-                    "strokeColor": "#FF0000",
-                    "handlerFillColor": "#FFFFFF",
-                    "fillColor": "#FFFFFF",
-                    "fillOpacity":0,
-                    "strokeWidth":2
-                }
-            }			
+                    "ptype": "gxp_bboxqueryform",
+                    "featureManager": "featuremanager",
+                    "outputTarget": "east",
+                    "actions": null,
+                    "id": "bboxquery",
+                    "outputConfig":{
+                        "outputSRS": "EPSG:900913",
+                        "selectStyle":{
+                            "strokeColor": "#FF0000",
+                            "handlerFillColor": "#FFFFFF",
+                            "fillColor": "#FFFFFF",
+                            "fillOpacity":0,
+                            "strokeWidth":2
+                        }
+                    }			
 		}
             ...
 	]
