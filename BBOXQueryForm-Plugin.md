@@ -118,5 +118,3 @@ Then you have to specify a valid plugin configuration, such as:
    * `spatialFilterOptions`: object with spatial limits for the AOI selection (lonMax, lonMin, latMax, latMin)
    * `displayAOIInLayerSwitcher`: displays the box selection layer in display switcher (default false)
    * `selectStyle`: OpenLayers style object for the box selection layer :class:`OpenLayers.StyleMap`
-
-**NOTE: Enabling proj4js library extent coordinates can be approximated differently. So you have the possibility to define the 'useDefinedExtent' setted to 'true' for the FeatureManager plugin configuration. In this way you can use your defined MaxExtent for WFS queries such as that eventually defined in the JSON 'map' configuration**
