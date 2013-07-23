@@ -7,6 +7,8 @@ The plugin can be configured using the outputConfig field to inject the configur
 
 * **updateField:** the field used as geometry
 * **markerFadeoutEnable:** Set to false in order to enable marker fadeOut (default to true),
+* **separator:**  add a separator like `|` at the start or the end of the tools. can be "start" "end" or false (no separator)
+* **noButton:**  forces the plugin to do not add the button, also if markerFadeoutEnable is false (useful if you have multiple instances of this plugin and you want to use only one button to remove all the markers)
 * **zoom:** the zoom level to use if the geometry has not a computable bbox (e.g. points) when you select a feature.
 * **outputConfig:** the widget configuration
   * **url:** the URL of the WFS service
