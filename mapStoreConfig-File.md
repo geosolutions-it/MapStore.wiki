@@ -50,7 +50,23 @@
 		}
 
 * `tools`:Optional Array of tools configurations. If present, overrides the configuration in Composer.js.
-* `customTools`: Optional Array of tools configurations. If present adds the panels in the same container of the main mapPanel
+* `customTools`: Optional Array of tools configurations. If present adds the panels in the same container of the main mapPanel. You can not create other instances of the existing plugins using this array, but if one of the configuration objects have the attribute `forceMultiple`, you can create skip this control. If you don't user `forceMultiple`, you can also override the default plugins configuration. For exemple, to set a custom extent for the *Zoom To Max Extent* plugin:
+
+			"customTools":[
+			{
+		            "ptype": "gxp_zoomtoextent",
+		            "actionTarget": {"target": "paneltbar", "index": 1},
+			    "extent":[ 1046403.2 , 5200006.1,  1413757.5 ,   5544708.1]
+			},
+			{
+		            "ptype": "gxp_zoomtoextent",
+		            "forceMultiple":true,
+		            "actionTarget": {"target": "paneltbar", "index": 13}
+                    
+			}
+			/...
+
+This configuration will change the extent of the default plugin (first config) and will add another one,using the `forceMultiple` attribute, with the default values instead.
 * `portalConfig`: Optional configuration to override gxp Viewer configuration.
 * `customPanels`: Optional Array of `Ext.Panel` configurations. If present and `tools` is not defined, add tools in Composer.js configuration.
 * `georeferences_data`: Array of regions. If present, overrides the default `georeferences_data` variable 
