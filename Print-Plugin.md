@@ -79,6 +79,10 @@ A short description of the plugin properties:
  * **actionTarget**: (plugin parameters)
  * **target**: id of the toolbar or panel where the print button should appear
  * **index**: index of the button inside the panel / toolbar (order of the plugin relative to the other toolbar plugins).
+ * **legendOnSeparatePage**: (optional, default false) if true the "Legend on separate page" option is checked by default
+ * **defaultResolutionIndex**: (optional, default 0)  index of the default selected option in the resolutions combo box
+ * **defaultLayoutIndex**: (optional, default 0)  index of the default selected option in the layouts combo box
+
 
 ### Limitations
 There are some limitations to the use of the print plugin:
