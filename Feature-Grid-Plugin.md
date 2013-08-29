@@ -91,7 +91,13 @@ Then you have to specify a valid plugin configuration, such as:
 			  "lonMin": -20037508.34,
 			  "latMax": 20037508.34,   
 			  "latMin": -20037508.34  
-		        }	
+		        },
+			"bufferOptions": {
+			  "minValue": 1,
+			  "maxValue": 1000,
+			  "decimalPrecision": 2,
+			  "distanceUnits": "m"
+			}	
                     }			
 		}
             ...
