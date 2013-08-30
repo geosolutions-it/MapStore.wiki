@@ -12,8 +12,7 @@ The configuration is the same of WMSGetFeatureInfo:
  * **closePrevious**: _boolean_ - if `true` just one popup at time will be shown (only for click). default: `true`
  * **useTabPanel**: _boolean_ - get the feature info of the layer in tabs insead of accordion panels (only for click),default: `false`
  * **loadingMask**: _boolean_ - show the loading mask while loading get feature info.only for click) 
- * **format** _String_ - Format to show feature info. ('grid' | 'html'). Default it's 'html'.
-(default:`true`)
+ * **format** _String_ - Format to show feature info. ('grid' | 'html'). Default it's 'html'.(default:`true`) *note*: using the `grid` format, you will download also the geometry, so don't use this format for big geometries.
  * **actionTarget**: _Object_ - info about where to place the tool
   * **target** _String_ - the id of the component (default: `paneltbar`)
   * **index** _int_  - the position inside the target component.
