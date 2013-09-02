@@ -18,5 +18,5 @@ In order to use the Styler in your MapStore instance read the instructions below
 
  * `ptype`: ptype of the plugin
  * `actionTarget`: the styler's tool location inside the MapStore GUI.
- * `sameOriginStyling`: Only allow editing of styles for layers whose sources have a URL that matches the origin of this applicaiton (default to 'true').
+ * `sameOriginStyling`: Only allow editing of styles for layers whose sources have a URL that matches the origin of this applicaiton (default to **true**).
 
