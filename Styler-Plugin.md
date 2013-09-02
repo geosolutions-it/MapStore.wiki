@@ -1,4 +1,4 @@
-The Styler plugin makes it possible to edit styles. This uses the REST config module of GeoServer so, the styler plugin will only work with the GeoServer (with REST module enabled).
+The Styler plugin makes it possible to edit styles. This uses the REST config module of GeoServer so, the Styler plugin will only work with GeoServer (with REST module enabled).
 
 In order to use the Styler in your MapStore instance read the instructions below.
 
