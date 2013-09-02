@@ -4,8 +4,9 @@ In order to use the Styler in your MapStore instance read the instructions below
 
 1. Open the 'buildjs.cfg' file and check if the dependency below is present (inside the GXP block):
      
-     ColorManager.js
-     plugins/Styler.js
+        ColorManager.js
+
+        plugins/Styler.js
 
 2. Below a possible configuration of the Styler plugin to user in your MapStore configuration:
 
