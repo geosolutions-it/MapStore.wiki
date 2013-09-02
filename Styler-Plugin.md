@@ -13,7 +13,6 @@ In order to use the Styler in your MapStore instance read the instructions below
 			"ptype": "gxp_styler",
 			"actionTarget": "paneltbar",
 			"sameOriginStyling": false,
-			"width": 500,
 			"index": 29
 		}
 
