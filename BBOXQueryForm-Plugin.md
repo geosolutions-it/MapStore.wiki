@@ -81,6 +81,7 @@ Then you have to specify a valid plugin configuration, such as:
                     "actions": null,
                     "id": "bboxquery",
                     "outputConfig":{
+                        "toggleGroup": "toolGroup",
                         "outputSRS": "EPSG:900913",
                         "selectStyle":{
                             "strokeColor": "#FF0000",
