@@ -14,6 +14,8 @@ See also:
 * [MapStore standard (Windows installer)](http://goo.gl/BE02J)
 * [MapStore GeoNetwork integration (Windows installer)](http://goo.gl/UY3oB)
 
+**All Releases** [here](http://goo.gl/zsQk0P)
+
 # Components
 The following figure shows the components of the architecture on which the project is based.
 ![MapStore Architecture](http://demo.geo-solutions.it/share/mapstorewiki/MapStore.jpg)
