@@ -29,9 +29,9 @@ The following figure shows the components of the architecture on which the proje
 
 MapStore uses the following main JavaScript Open Source libraries:
 
-* ExtJS 3.3.1 [Click here for more details](http://www.sencha.com/products/extjs3/)
+* ExtJS 3.4.1.1 [Click here for more details](http://www.sencha.com/products/extjs3/download/)
 * GeoExt 1.0 [Click here for more details](http://geoext.org/)
-* OpenLayers 2.11 [Click here for more details](http://openlayers.org/)
+* OpenLayers 2.13.1 [Click here for more details](http://openlayers.org/)
 
 # Build and Deploy Instructions
 You can read the **MapStore** build and deploy instructions [here](wiki/MapStore Build and Deployment).
