@@ -29,7 +29,7 @@ The following figure shows the components of the architecture on which the proje
 
 # MapStore libraries
 
-MapStore current release (v1.3) uses the following main JavaScript Open Source libraries:
+MapStore current release (**v1.3**) uses the following main JavaScript Open Source libraries:
 
 * ExtJS 3.4.1.1 [Click here for more details](http://www.sencha.com/products/extjs3/download/)
 * GeoExt 1.0 [Click here for more details](http://geoext.org/)
