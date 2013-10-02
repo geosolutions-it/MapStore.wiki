@@ -68,7 +68,7 @@
 
 This configuration will change the extent of the default plugin (first config) and will add another one,using the `forceMultiple` attribute, with the default values instead.
 * `portalConfig`: Optional configuration to override gxp Viewer configuration. See [here ](https://github.com/geosolutions-it/mapstore/wiki/Developers-Page) for more details.
-* `customPanels`: Optional Array of `Ext.Panel` configurations. If present and `tools` is not defined, add tools in Composer.js configuration.
+* `customPanels`: Optional Array of `Ext.Panel` configurations. If present allows to introduce additional panels to the viewport.
 * `georeferences_data`: Array of regions. If present, overrides the default `georeferences_data` variable 
   defined in `data/georeferences.js`.
 * `cswconfig`: configuration for cswViewer (if present).
