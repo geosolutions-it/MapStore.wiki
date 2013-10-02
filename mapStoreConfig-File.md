@@ -49,7 +49,8 @@
 		}
 
 * `tools`:Optional Array of tools configurations. If present, overrides the configuration in Composer.js.
-* `customTools`: Optional Array of tools configurations. If present adds the panels in the same container of the main mapPanel. You can not create other instances of the existing plugins using this array, but if one of the configuration objects have the attribute `forceMultiple`, you can create skip this control. If you don't user `forceMultiple`, you can also override the default plugins configuration. For exemple, to set a custom extent for the *Zoom To Max Extent* plugin:
+
+* `customTools`: Optional Array of tools configurations. MapStore provides a default list of plugin used for the viewer. Using customTools you can provide an additional plugin configuration list to the default one.By default you cannot have two configuration of the same plugin. So that defined in customTools override the default one. In order to override this behavior MapStore allows you to specify a forceMultiple (setted to true) for the additional plugin configuration. In this way you can have multiple plugin’s instances. Below an example, to set a custom extent for the Zoom To Max Extent plugin:
 
 			"customTools":[
 			{
