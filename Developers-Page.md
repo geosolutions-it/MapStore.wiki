@@ -4,10 +4,10 @@ This section provides several useful informations for a developer in order to: m
 
 ## Configuration 
 
-By default MapStore loads configuration from config/mapStoreConfig.js. Passing the parameter `config=myconfig` in GET request the page will load: `config/myconfig.js` instead.
+By default MapStore loads configuration from config/mapStoreConfig.js. Passing the parameter `config=myconfig` in a GET request the page will load: `config/myconfig.js` instead.
 For more informations about configuration see the [configuration page](https://github.com/geosolutions-it/mapstore/wiki/mapStoreConfig-File)
 
-**You can use MapStore as alternative viewer for GeoNetwork**. See the [integration page](https://github.com/geosolutions-it/mapstore/wiki/GeoNetwork-Integration) for more details. 
+**You can use MapStore as an alternative viewer for GeoNetwork**. See the [integration page](https://github.com/geosolutions-it/mapstore/wiki/GeoNetwork-Integration) for more details. 
 
 **MapStore provides different levels of localization management**. See the [localization page](https://github.com/geosolutions-it/mapstore/wiki/Localization-Management) for more details.
 
@@ -15,12 +15,12 @@ For more informations about configuration see the [configuration page](https://g
 ## Plugins
 Plugins (MapStore Tools) are used to add additional functionality to MapStore in a modular manner. Plugins may have action and / or specifics outputs. The action refers to a button or a menu item, while the output refers to something visible on the screen as a pop-up window or a panel (form a grid or something like that). 
 
-In general the tools configuration isnt maintained in the MapStore state (for example if you save the Viewer context in GeoStore). However MapStore provide the possibility to save the plugin state if needed. 
+In general the tools configuration isn't maintained in the MapStore state (for example if you save the Viewer context in GeoStore). However MapStore provide the possibility to save the plugin state if needed. 
 So in a plugin configuration you can simply add the property:
 
 `saveState: true`
 
-If this property is present and set to true enables the possibility to save the state of the plugin. Note that in this case the Plugin must implement the function `getState()` that calculate and returns its status (for more details about this functionality please click on the Medatada Explorer link below).
+If this property is present and set to true it enables the possibility to save the state of the plugin. Note that in this case the Plugin must implement the function `getState()` that calculates and returns its status (for more details about this functionality please click on the Medatada Explorer link below).
 
 
 * [Nominatim Geocoder](https://github.com/geosolutions-it/mapstore/wiki/Nominatim-GeoCoder---Developer)
@@ -61,7 +61,8 @@ Many times the "View" header is not needed. To change the configuration of that 
 
 ### Add and customize welcome screen
 
-If you want you can add a welcome sceen during the viewer loading. To do this is very simple by following these steps:
+If you want you can add a welcome sceen during the viewer loading.  
+This is very simple to do following these steps:
 
 1. Go to the composer.html/viewer.html and uncomment the relative code to import the relavant script
 2. MapStore provide for you a default welcome sceen. If you want to customize this please edit the relevant CSS inside the mapstore.css file. The welcome sceen CSS names are: 
@@ -83,17 +84,17 @@ Follow aconfiguration example:
                 ...
          }, mapIdentifier, authorization, fullScreen); 
 
-Make attention that this Plugin only work if the map projection is EPSG:4326. 
+Notice that this Plugin only work if the map projection is EPSG:4326. 
 
 ### Add a new submodule
-In MapStore you can add a new submodule in order to integrate external functionalities. To do this is very simple and you can follow the 'csw' module intergration located at:
+In MapStore you can add a new submodule in order to integrate external functionalities. Doing this is very simple and you can follow the 'csw' module intergration located at:
 
         you@prompt:~$ cd mapstore/
         you@prompt:~$ cd mapcomposer/app/static/externals/csw
 
 In order to add a new external submodule (you have also the possibility to use a Git submodule) you have to follow these steps:
 
-1. Copy you submodule at the following path:
+1. Copy your submodule at the following path:
 
         you@prompt:~$ cd mapcomposer/app/static/externals
 
