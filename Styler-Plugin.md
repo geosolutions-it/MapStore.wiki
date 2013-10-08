@@ -8,7 +8,7 @@ In order to use the Styler in your MapStore instance read the instructions below
 
         plugins/Styler.js
 
-2. Below a possible configuration of the Styler plugin to user in your MapStore configuration:
+2. Below a possible configuration of the Styler plugin to use in your MapStore configuration:
 
         {
 			"ptype": "gxp_styler",
