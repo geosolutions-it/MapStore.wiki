@@ -9,10 +9,12 @@ In order to test-drive MapStore download the binary [here](http://goo.gl/cmpWO),
 
 See also:
 
-* [MapStore online presentation](http://www.slideshare.net/geosolutions/mapstore-create-save-and-share-maps-and-mashups-grassgfoss-2013)
+* [MapStore online presentation](http://www.slideshare.net/search/slideshow?searchfrom=header&q=mapstore+geosolutions)
 * [MapStore GeoNetwork integration](http://goo.gl/Swefa)
 * [MapStore standard (Windows installer)](http://goo.gl/BE02J)
 * [MapStore GeoNetwork integration (Windows installer)](http://goo.gl/UY3oB)
+* [MapStore Training Material](http://goo.gl/LJVn2k)
+* [MapStore OnLine Documentation (EN)](http://demo.geo-solutions.it/share/github/mapstore/downloads/training/windows/doc/en/index.html)
 
 **All Releases** [here](http://goo.gl/zsQk0P)
 
