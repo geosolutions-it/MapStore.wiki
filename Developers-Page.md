@@ -37,6 +37,7 @@ If this property is present and set to true it enables the possibility to save t
 * [BBOX QueryForm](https://github.com/geosolutions-it/mapstore/wiki/BBOXQueryForm-Plugin)
 * [Feature Grid](https://github.com/geosolutions-it/mapstore/wiki/Feature-Grid-Plugin)
 * [Styler](https://github.com/geosolutions-it/mapstore/wiki/Styler-Plugin)
+* [PrintSnapshot ](https://github.com/geosolutions-it/mapstore/wiki/PrintSnapshot)
 
 ## Widgets
 * [Context Switcher](https://github.com/geosolutions-it/mapstore/wiki/Context-Switcher)
