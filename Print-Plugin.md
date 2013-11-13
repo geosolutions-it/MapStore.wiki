@@ -60,6 +60,7 @@ editing the customTools property as follows:
 		"customParams":{
 			"outputFilename":"mapstore-print"
 		},
+                "ignoreLayers": "Google Hybrid,Bing Aerial,Google Terrain,Google Roadmap,Marker,GeoRefMarker",
 		"printService":"http://localhost:8080/geoserver/pdf/",
 		"legendPanelId":"legendPanel",
 		"actionTarget":{
@@ -83,6 +84,7 @@ A short description of the plugin properties:
  * **includeLegend**: (optional, default true) if true the "Include legend" option is checked by default
  * **defaultResolutionIndex**: (optional, default 0)  index of the default selected option in the resolutions combo box
  * **defaultLayoutIndex**: (optional, default 0)  index of the default selected option in the layouts combo box
+ * **ignoreLayers**: (optional) a list of layers to be excluded from printing
 
 
 ### Limitations
