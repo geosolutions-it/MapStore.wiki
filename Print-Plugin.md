@@ -85,6 +85,10 @@ A short description of the plugin properties:
  * **defaultResolutionIndex**: (optional, default 0)  index of the default selected option in the resolutions combo box
  * **defaultLayoutIndex**: (optional, default 0)  index of the default selected option in the layouts combo box
  * **ignoreLayers**: (optional) a list of layers to be excluded from printing
+ * **addLandscapeControl**: (optional, default false) if true, we add landscape control in print preview
+ * **appendLegendOptions**: (optional, default false) if true, we add a new tab in print preview window to configure legend options for the print (icon size, font family...)
+ * **addGraticuleControl**: (optional, default false) if true, we add a new tab in print preview window to configure the graticule layer for the printing. Also, if you active it, bboxFit it's activated.
+ * **bboxFit**: (optional, default false) if true, the scale combo in the print preview it's removed and the map inside the plugin it's exact the same that the actual extent of the map.
 
 
 ### Limitations
