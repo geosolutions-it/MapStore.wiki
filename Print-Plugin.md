@@ -27,7 +27,9 @@ NOTE: this are the info used by the MapStore print plugin.
 
 ### Using print plugin in MapStore
 To use the print plugin in MapStore you need a custom configuration.
-You can find one on the MapStore source repo [here](https://github.com/geosolutions-it/mapstore/blob/master/mapcomposer/app/static/externals/PrintPreview/resources/config.yaml).
+You can find one on the MapStore source repo [here](https://github.com/geosolutions-it/mapstore/blob/master/mapcomposer/app/static/externals/PrintPreview/resources/printing/config.yaml). 
+
+If you want to use mapfish-lib 2.0 or [our modifications over this](https://github.com/geosolutions-it/mapfish-print/wiki), you'll need the [advanced file](https://github.com/geosolutions-it/mapstore/blob/master/mapcomposer/app/static/externals/PrintPreview/resources/printing/advanced/config.yaml)
 
 This file can be customized with your own logo and/or formats.
 
