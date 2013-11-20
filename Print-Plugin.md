@@ -35,7 +35,7 @@ This file can be customized with your own logo and/or formats.
 
 The configuration file uses a banner, that should be reachable from the web, for example copying it in the www Geoserver folder.
 
-The default configuration file and banner are available on the MapStore source repo [here](https://github.com/geosolutions-it/mapstore/tree/master/mapcomposer/app/static/externals/PrintPreview/resources/www) (directory structure respects final file locations on the Geoserver data directory folder).
+The default configuration file and banner are available on the MapStore source repo in 'printing' sub directory [here](https://github.com/geosolutions-it/mapstore/tree/master/mapcomposer/app/static/externals/PrintPreview/resources) (directory structure respects final file locations on the Geoserver data directory folder).
 
 ### MapStore
 All the javascript code and css stylesheets needed to use the plugin are already available in the default MapStore build, but they are non included in the page, so you need to uncomment the following existing lines in the application templates (see composer.html):
