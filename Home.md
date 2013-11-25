@@ -18,6 +18,8 @@ See also:
 
 **All Releases** [here](http://goo.gl/zsQk0P)
 
+**MapStorte v1.4 Release Notes** [here](https://github.com/geosolutions-it/mapstore/wiki/1.4-Release-Notes)
+
 # Components
 The following figure shows the components of the architecture on which the project is based.
 ![MapStore Architecture](http://demo.geo-solutions.it/share/mapstorewiki/MapStore.jpg)
