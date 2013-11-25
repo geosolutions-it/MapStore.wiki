@@ -16,5 +16,5 @@ When you have build and deployed the **ServiceBox** backend component, you can e
 
 The "types" array property defines the data types that you want to manage (supported ['map', 'kml/kmz']). You have to add the plugin configration above in 'customTools' for example as you can see in mapStoreConfig.js file.
 
-You can directly download the **lates servicebox** [here](http://maven.geo-solutions.it/it/geosolutions/servicebox/1.2-SNAPSHOT/servicebox-1.2-SNAPSHOT.war). Before the deploy you have to rename the WAR file in *servicebox.war*.
+You can directly download the **lates servicebox** [here](http://maven.geo-solutions.it/it/geosolutions/servicebox/1.4-SNAPSHOT/servicebox-1.4-SNAPSHOT.war). Before the deploy you have to rename the WAR file in *servicebox.war*.
 
