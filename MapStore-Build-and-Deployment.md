@@ -49,7 +49,7 @@ You can directly download the **GeoStore 1.1.1** [here](http://maven.geo-solutio
 
 MapStore needs also **Http-Proxy** to manage cross origin calls. Before deploying your MapStore instance, read the Http-Proxy build and configuration instructions [here](https://github.com/geosolutions-it/http-proxy/wiki).
 
-You can directly download the **http_proxy 1.0.3 release** [here](http://maven.geo-solutions.it/proxy/http_proxy/1.0.4/http_proxy-1.0.4.war)
+You can directly download the **http_proxy 1.0.4 release** [here](http://maven.geo-solutions.it/proxy/http_proxy/1.0.4/http_proxy-1.0.4.war)
 
 ### MapStore build and deployment
  
