@@ -1,4 +1,4 @@
-## General Informations
+## General Information
 
 This section provides several useful informations for a developer in order to: manage the MapStore configuration,  add and configure additional plugins and  develop in general in MapStore.
 
