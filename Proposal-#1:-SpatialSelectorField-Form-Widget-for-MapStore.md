@@ -35,13 +35,13 @@ The widget will be fully pluggable and will allow a user to draw a ROI on the ma
 4. A Buffer
 5. A GeoCoder
 
-<TODO>
+`TODO`
 
 # Proposal
 
 ## The SpatialSelectorField 
 
-<TODO>
+`TODO`
 
 # Feedback
 
