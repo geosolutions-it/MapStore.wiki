@@ -35,11 +35,13 @@ The widget will be fully pluggable and will allow a user to draw a ROI on the ma
 4. A Buffer
 5. A GeoCoder
 
+<TODO>
+
 # Proposal
 
-## The ResourecAccessManager
+## The SpatialSelectorField 
 
-The DataAccessManager interface is going to be deprecated in favor or the ResourceAccessManager one, which would look as follows:
+<TODO>
 
 # Feedback
 
@@ -47,8 +49,9 @@ This section should contain feedback provided by PSC members who may have a prob
 
 # Backwards Compatibility
 
-The new code will look for implementations of the old DataAccessManager interface, which won't be removed, but deprecated, and adapt it to the new interface via a wrapper. 
-So the existing authorization code, as well as any other implementation of DataAccessManager, will keep on working unaltered.
+The new code will be compatible with GXP and MapPanel. Should be therefore backward compatible with all versions of MapStore.
+
+Notice that for the Buffer and GeoCode selectors, the widget will need the WPSClientManager connected to a GeoServer WPS instance and the WFSDataStore connected to a GeoServer WFS instance.
 
 # Voting
 
