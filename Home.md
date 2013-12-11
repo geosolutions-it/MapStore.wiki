@@ -18,7 +18,13 @@ See also:
 
 **All Releases** [here](http://goo.gl/zsQk0P)
 
-**MapStorte v1.4 Release Notes** [here](https://github.com/geosolutions-it/mapstore/wiki/1.4-Release-Notes)
+**MapStore v1.4 Release Notes** [here](https://github.com/geosolutions-it/mapstore/wiki/1.4-Release-Notes)
+
+
+# Documentation
+ * [Developers](https://github.com/geosolutions-it/mapstore/wiki/Developers-Page)
+ * [Configuration](https://github.com/geosolutions-it/mapstore/wiki/mapStoreConfig-File)
+ * [Users](https://github.com/geosolutions-it/mapstore/wiki/Users-Page)
 
 # Components
 The following figure shows the components of the architecture on which the project is based.
@@ -41,11 +47,6 @@ MapStore current release ( **v1.4** ) uses the following main JavaScript Open So
 
 # Build and Deploy Instructions
 You can read the **MapStore** build and deploy instructions [here](wiki/MapStore Build and Deployment).
-
-# Documentation
- * [Developers](https://github.com/geosolutions-it/mapstore/wiki/Developers-Page)
- * [Configuration](https://github.com/geosolutions-it/mapstore/wiki/mapStoreConfig-File)
- * [Users](https://github.com/geosolutions-it/mapstore/wiki/Users-Page)
 
 # License
 MapStore is based on the [GeoExplorer](http://suite.opengeo.org/opengeo-docs/geoexplorer/) Open Source framework and it is licensed under a GPL license.
