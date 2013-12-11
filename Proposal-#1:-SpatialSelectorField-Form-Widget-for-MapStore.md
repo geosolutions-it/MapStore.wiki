@@ -93,9 +93,36 @@ gxp.widgets.form.SpatialSelectorField = Ext.extend(Ext.form.FieldSet,{
 	 */
 	geodesic: true,
 
-	/** api: config[spatialFilterOptions ]
+	/** api: config[spatialSelectors]
+	 *  ``Object``
+         * Enable/disable spatial selectors options.
+	 */
+	spatialSelectors : [{
+		name : 'BBOX',
+		label : 'Bounding Box',
+		value : 'bbox'
+	}, {
+		name : 'Polygon',
+		label : 'Polygon',
+		value : 'polygon'
+	}, {
+		name : 'Circle',
+		label : 'Circle',
+		value : 'circle'
+	}, {
+		name : 'Buffer',
+		label : 'Buffer',
+		value : 'buffer'
+	}, {
+		name : 'GeoCoder',
+		label : 'Administrative Areas',
+		value : 'geocoder'
+	}],
+
+	/** api: config[spatialFilterOptions]
 	 *  ``String``
          * The target CRS used to transform the geometry selection.
+         * If null no transformation will be applied.
 	 */
 	spatialSourceCRS : 'EPSG:4326',
 
