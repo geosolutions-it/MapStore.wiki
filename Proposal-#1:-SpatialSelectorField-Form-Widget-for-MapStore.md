@@ -227,7 +227,7 @@ The widget can be attached to any Form or Panel with the following syntax:
 ```
 # Feedback
 
-This section should contain feedback provided by PSC members who may have a problem with the proposal.
+This section should contain feedback provided by members who may have a problem with the proposal.
 
 # Backwards Compatibility
 
