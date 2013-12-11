@@ -71,31 +71,33 @@ The proposed interface is like the following
 
 ```no-highlight
 Ext.namespace('gxp.widgets.form');
-gxp.widgets.form.SpatialSelectorField = Ext.extend(Ext.form.FieldSet,{
+gxp.widgets.form.SpatialSelectorField = Ext.extend(Ext.form.FieldSet, {
 
-    xtype: 'gxp_spatial_selector_field',
+	xtype : 'gxp_spatial_selector_field',
 
 	/** api: config[mapPanel]
 	 *  ``Object``
-         *  The MapStore viewport object reference.
+	 *  The MapStore viewport object reference.
 	 */
-	mapPanel: null,
-	
+	mapPanel : null,
+	/** Private **/
+	map : null,
+
 	/** api: config[showSelectionSummary]
 	 *  ``Boolean``
-         *  Whether we want to show or not the selection summary as a pop-up on the map.
+	 *  Whether we want to show or not the selection summary as a pop-up on the map.
 	 */
-	showSelectionSummary: true,
+	showSelectionSummary : true,
 
 	/** api: config[geodesic]
 	 *  ``Boolean``
-         * Whether to use geodesic area adjustement or not.
+	 * Whether to use geodesic area adjustement or not.
 	 */
-	geodesic: true,
+	geodesic : true,
 
 	/** api: config[spatialSelectors]
 	 *  ``Object``
-         * Enable/disable spatial selectors options.
+	 * Enable/disable spatial selectors options.
 	 */
 	spatialSelectors : [{
 		name : 'BBOX',
@@ -106,14 +108,6 @@ gxp.widgets.form.SpatialSelectorField = Ext.extend(Ext.form.FieldSet,{
 		label : 'Polygon',
 		value : 'polygon'
 	}, {
-		name : 'Circle',
-		label : 'Circle',
-		value : 'circle'
-	}, {
-		name : 'Buffer',
-		label : 'Buffer',
-		value : 'buffer'
-	}, {
 		name : 'GeoCoder',
 		label : 'Administrative Areas',
 		value : 'geocoder'
@@ -121,14 +115,14 @@ gxp.widgets.form.SpatialSelectorField = Ext.extend(Ext.form.FieldSet,{
 
 	/** api: config[spatialFilterOptions]
 	 *  ``String``
-         * The target CRS used to transform the geometry selection.
-         * If null no transformation will be applied.
+	 * The target CRS used to transform the geometry selection.
+	 * If null no transformation will be applied.
 	 */
 	spatialSourceCRS : 'EPSG:4326',
 
 	/** api: config[spatialFilterOptions ]
 	 *  ``Object``
-         * Default CRS limits if not selection has been made. Must be compliant with the map CRS.
+	 * Default CRS limits if not selection has been made. Must be compliant with the map CRS.
 	 */
 	spatialFilterOptions : {
 		lonMax : 20037508.34, //90,
@@ -136,38 +130,71 @@ gxp.widgets.form.SpatialSelectorField = Ext.extend(Ext.form.FieldSet,{
 		latMax : 20037508.34, //180,
 		latMin : -20037508.34 //-180
 	},
-			
+
 	/** api: config[defaultStyle]
 	 *  ``Object``
 	 */
 	defaultStyle : {
-	  "strokeColor": "#ee9900",
-	  "fillColor": "#ee9900",
-	  "fillOpacity": 0.4,
-	  "strokeWidth": 1
+		"strokeColor" : "#ee9900",
+		"fillColor" : "#ee9900",
+		"fillOpacity" : 0.4,
+		"strokeWidth" : 1
 	},
-	
+
 	/** api: config[selectStyle]
 	 *  ``Object``
 	 */
 	selectStyle : {
-	  "strokeColor": "#ee9900",
-	  "fillColor": "#ee9900",
-	  "fillOpacity": 0.4,
-	  "strokeWidth": 1
+		"strokeColor" : "#ee9900",
+		"fillColor" : "#ee9900",
+		"fillOpacity" : 0.4,
+		"strokeWidth" : 1
 	},
 
 	/** api: config[temporaryStyle]
 	 *  ``Object``
 	 */
 	temporaryStyle : {
-		"pointRadius": 6,
-		"fillColor": "#FF00FF",
-		"strokeColor": "#FF00FF",
-		"label": "Select",
-		"graphicZIndex": 2
+		"pointRadius" : 6,
+		"fillColor" : "#FF00FF",
+		"strokeColor" : "#FF00FF",
+		"label" : "Select",
+		"graphicZIndex" : 2
 	},
-	
+
+	// Begin pluggable services.
+	/** api: config[wpsManagerID]
+	 *  ``String``
+	 *  WPS Manager Plugin ID .
+	 */
+	wpsManagerID : null,
+
+	/** api: config[wpsUnionProcessID]
+	 *  ``String``
+	 *  ID of the WPS Union Process .
+	 */
+	wpsUnionProcessID : 'JTS:union',
+
+	/** api: config[wpsBufferProcessID]
+	 *  ``String``
+	 *  ID of the WPS Buffer Process .
+	 */
+	wpsBufferProcessID : 'JTS:buffer',
+
+	/** api: config[wpsBaseURL]
+	 *  ``String``
+	 *  WPS Base URL .
+	 */
+	wpsBaseURL : null,
+
+	/** api: config[wfsBaseURL]
+	 *  ``String``
+	 *  WFS Base URL .
+	 */
+	wfsBaseURL : null,
+	// End pluggable services.
+
+	// Begin default FieldSet layout config.
 	autoHeight : true,
 	hidden : false,
 	autoWidth : true,
@@ -179,9 +206,23 @@ gxp.widgets.form.SpatialSelectorField = Ext.extend(Ext.form.FieldSet,{
 	layoutConfig : {
 		columns : 1
 	},
+	// End default FieldSet layout config.
 
 	// Begin i18n.
         /* i18n section here ... */
+```
+
+The widget can be attached to any Form or Panel with the following syntax:
+
+```no-highlight
+	{
+		xtype:'gxp_spatial_selector_field',
+		mapPanel: this.target.mapPanel,
+		showSelectionSummary: this.showSelectionSummary,
+		defaultStyle: this.defaultStyle,
+		selectStyle: this.selectStyle,
+		temporaryStyle: this.temporaryStyle
+	}],
 ```
 # Feedback
 
