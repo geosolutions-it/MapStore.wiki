@@ -9,9 +9,11 @@ This mechanism is loosely based on the GeoServer GSIP mechanism whose details ca
 
 The goal is force developers to communicate over the intent to develop new features for refactor existing ones, asking them to put down their ideas clearly and asking feedback from other developers.
 
-Here below you can find the list of proposals categorized by status. [Here](ssss) you can find the proposal template page.
+Here below you can find the list of proposals categorized by status. [Here](https://github.com/geosolutions-it/mapstore/wiki/Proposal-Template) you can find the proposal template page.
 
 ## Proposals Under Discussion
+
+* [Proposal #1: SpatialSelectorField Form Widget for MapStore](https://github.com/geosolutions-it/mapstore/wiki/Proposal-%231:-SpatialSelectorField-Form-Widget-for-MapStore)
 
 ## Active Proposals
 
