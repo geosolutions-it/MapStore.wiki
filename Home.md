@@ -24,6 +24,8 @@ See also:
  * [Developers](https://github.com/geosolutions-it/mapstore/wiki/Developers-Page)
  * [Configuration](https://github.com/geosolutions-it/mapstore/wiki/mapStoreConfig-File)
  * [Users](https://github.com/geosolutions-it/mapstore/wiki/Users-Page)
+ * [Roadmap]
+ * [Proposals for Enhancement]
 
 # Architecture
 The following figure shows the components of the architecture on which the project is based.
@@ -36,7 +38,7 @@ The following figure shows the components of the architecture on which the proje
 * [GeoStore](https://github.com/geosolutions-it/geostore/wiki) is an open source Java enterprise application for storing, searching and retrieving data on the fly. GeoStore implements a flexible and modular infrastructure developed on top of Java Enterprise technology in order to create, manage, navigate and search map definitions. GeoStore integrates the authentication and authorization management as per Role Based Access Control (RBAC) paradigm. This protects maps from unauthorized access. The standard storage mechanism of GeoStore consists of a DBMS: Oracle and PostgreSQL are supported. 
 * [Http-Proxy](https://github.com/geosolutions-it/http-proxy/wiki) is a forward HTTP proxy to allow the viewer and the composer to make cross origin calls to external servers.
 
-# MapStore libraries
+# MapStore Building Blocks
 
 MapStore current release ( **v1.4** ) uses the following main JavaScript Open Source libraries:
 
