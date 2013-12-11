@@ -20,13 +20,12 @@ See also:
 
 **MapStore v1.4 Release Notes** [here](https://github.com/geosolutions-it/mapstore/wiki/1.4-Release-Notes)
 
-
 # Documentation
  * [Developers](https://github.com/geosolutions-it/mapstore/wiki/Developers-Page)
  * [Configuration](https://github.com/geosolutions-it/mapstore/wiki/mapStoreConfig-File)
  * [Users](https://github.com/geosolutions-it/mapstore/wiki/Users-Page)
 
-# Components
+# Architecture
 The following figure shows the components of the architecture on which the project is based.
 ![MapStore Architecture](http://demo.geo-solutions.it/share/mapstorewiki/MapStore.jpg)
 
