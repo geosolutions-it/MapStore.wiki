@@ -24,8 +24,8 @@ See also:
  * [Developers](https://github.com/geosolutions-it/mapstore/wiki/Developers-Page)
  * [Configuration](https://github.com/geosolutions-it/mapstore/wiki/mapStoreConfig-File)
  * [Users](https://github.com/geosolutions-it/mapstore/wiki/Users-Page)
- * [Roadmap]
- * [Proposals for Enhancement]
+ * [Roadmap] (https://github.com/geosolutions-it/mapstore/wiki/Roadmap)
+ * [Proposals for Enhancement] (https://github.com/geosolutions-it/mapstore/wiki/Proposals-for-Enhancement)
 
 # Architecture
 The following figure shows the components of the architecture on which the project is based.
