@@ -222,6 +222,7 @@ The widget can be attached to any Form or Panel with the following syntax:
 		defaultStyle: this.defaultStyle,
 		selectStyle: this.selectStyle,
 		temporaryStyle: this.temporaryStyle
+		// more config options here (see APIs) ...
 	}],
 ```
 # Feedback
