@@ -65,8 +65,97 @@ If 2 or more geometries are present on the grid (selected by the user) the widge
 
 ## The SpatialSelectorField 
 
-`TODO`
+The widget will be a collapsible form FieldSet containing the selection modes and pluggable services.
 
+The proposed interface is like the following
+
+```no-highlight
+Ext.namespace('gxp.widgets.form');
+gxp.widgets.form.SpatialSelectorField = Ext.extend(Ext.form.FieldSet,{
+
+    xtype: 'gxp_spatial_selector_field',
+
+	/** api: config[mapPanel]
+	 *  ``Object``
+         *  The MapStore viewport object reference.
+	 */
+	mapPanel: null,
+	
+	/** api: config[showSelectionSummary]
+	 *  ``Boolean``
+         *  Whether we want to show or not the selection summary as a pop-up on the map.
+	 */
+	showSelectionSummary: true,
+
+	/** api: config[geodesic]
+	 *  ``Boolean``
+         * Whether to use geodesic area adjustement or not.
+	 */
+	geodesic: true,
+
+	/** api: config[spatialFilterOptions ]
+	 *  ``String``
+         * The target CRS used to transform the geometry selection.
+	 */
+	spatialSourceCRS : 'EPSG:4326',
+
+	/** api: config[spatialFilterOptions ]
+	 *  ``Object``
+         * Default CRS limits if not selection has been made. Must be compliant with the map CRS.
+	 */
+	spatialFilterOptions : {
+		lonMax : 20037508.34, //90,
+		lonMin : -20037508.34, //-90,
+		latMax : 20037508.34, //180,
+		latMin : -20037508.34 //-180
+	},
+			
+	/** api: config[defaultStyle]
+	 *  ``Object``
+	 */
+	defaultStyle : {
+	  "strokeColor": "#ee9900",
+	  "fillColor": "#ee9900",
+	  "fillOpacity": 0.4,
+	  "strokeWidth": 1
+	},
+	
+	/** api: config[selectStyle]
+	 *  ``Object``
+	 */
+	selectStyle : {
+	  "strokeColor": "#ee9900",
+	  "fillColor": "#ee9900",
+	  "fillOpacity": 0.4,
+	  "strokeWidth": 1
+	},
+
+	/** api: config[temporaryStyle]
+	 *  ``Object``
+	 */
+	temporaryStyle : {
+		"pointRadius": 6,
+		"fillColor": "#FF00FF",
+		"strokeColor": "#FF00FF",
+		"label": "Select",
+		"graphicZIndex": 2
+	},
+	
+	autoHeight : true,
+	hidden : false,
+	autoWidth : true,
+	collapsed : false,
+	checkboxToggle : true,
+	autoHeight : true,
+	layout : 'table',
+	bodyCssClass : 'aoi-fields',
+	layoutConfig : {
+		columns : 1
+	},
+
+	// Begin i18n.
+        /* i18n section here ... */
+```
 # Feedback
 
 This section should contain feedback provided by PSC members who may have a problem with the proposal.
