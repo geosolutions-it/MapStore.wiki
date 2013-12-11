@@ -1,4 +1,3 @@
-# MapStore Improvement Proposals
 MapStore Improvements Proposals are the formal mechanism used to manage any sort of major change to MapStore. Examples of changes which are managed by the GSIP process include:
 
 * major features
