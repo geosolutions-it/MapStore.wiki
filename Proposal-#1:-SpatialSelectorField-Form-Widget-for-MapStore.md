@@ -43,7 +43,7 @@ The user will be able to drow a sqaure bounding box on the map. The ROI will be 
 
 The user will be able to draw a polygon on the map. The double click will close the selection. The ROI will be represented by the geometry.
 
-## A Circle
+### A Circle
 
 The user will be able to draw a circle on the map by selecting the center first and then the radius. The ROI will be represented by the geometry.
 
