@@ -35,7 +35,31 @@ The widget will be fully pluggable and will allow a user to draw a ROI on the ma
 4. A Buffer
 5. A GeoCoder
 
-`TODO`
+### Square Bounding Box selection
+
+The user will be able to drow a sqaure bounding box on the map. The ROI will be represented by the LL-UR coordinates of the ebvelope.
+
+### Custom Polygon
+
+The user will be able to draw a polygon on the map. The double click will close the selection. The ROI will be represented by the geometry.
+
+## A Circle
+
+The user will be able to draw a circle on the map by selecting the center first and then the radius. The ROI will be represented by the geometry.
+
+### A Buffer
+
+The user will be asked for a point on the map and a buffer size in meters. The pluggable WPS service will compute the buffer and the new geometry will be drawn on the map. The ROI will be represented by the geometry.
+
+### A GeoCoder
+
+The GeoCoder will make use of the pluggable GeoServer WFS service.
+The user will be able to choose between a single free-text location or an address plus a number.
+Once the service has found the records, a drop-down list will be shown to the user. A click on the selected voice will add the geocoded geometry to a grid.
+
+The grid shows all the geocoded locations selected by the user. The latter will be able to remove one or all the records from the grid, or add more records through the controller above.
+
+If 2 or more geometries are present on the grid (selected by the user) the widget will make use of a pluggable GeoServer WPS JTS-Union process to create a single geometry collection. The ROI will be represented by the geometry.
 
 # Proposal
 
