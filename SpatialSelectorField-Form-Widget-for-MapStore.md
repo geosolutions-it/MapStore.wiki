@@ -3,11 +3,39 @@ A pluggable and configurable Form Fieldset, providing several ways to setup a Re
 The widget allows to enable/disable different methods selectable through a combo-box:
 
 1. Square Bounding Box selection
-uses
 2. Custom Polygon
 3. A Circle
 4. A Buffer
 5. A GeoCoder
+
+### Example Usage
+```no-highlight
+		me.roiFieldSet = {
+				ref: 'roiFieldSet',
+				xtype:'gxp_spatial_selector_field',
+				mapPanel: this.target.mapPanel,
+				loadingMaskId: 'change-matrix-form-panel',
+				wpsManager: this.wpsManager,
+				wpsUnionProcessID: this.wpsUnionProcessID,
+				wpsBufferProcessID: this.wpsBufferProcessID,
+				wfsBaseURL: this.wfsBaseURL,
+				spatialOutputCRS: this.spatialOutputCRS,
+				showSelectionSummary: this.showSelectionSummary,
+				zoomToCurrentExtent: this.zoomToCurrentExtent,
+				defaultStyle: this.defaultStyle,
+				selectStyle: this.selectStyle,
+				temporaryStyle: this.temporaryStyle,
+				labelStyle: this.labelStyle,
+				bufferOptions: this.bufferOptions,
+				geocoderTypeName: this.geocoderTypeName,
+				geocoderTypeTpl: this.geocoderTypeTpl,
+				geocoderTypeRecordModel: this.geocoderTypeRecordModel,
+				geocoderTypeSortBy: this.geocoderTypeSortBy,
+				geocoderTypeQueriableAttributes: this.geocoderTypeQueriableAttributes,
+				geocoderTypeDisplayField: this.geocoderTypeDisplayField,
+				geocoderTypePageSize: this.geocoderTypePageSize
+		};
+```
 
 ## gxp.widgets.form.SpatialSelectorField
 **inherits from**
