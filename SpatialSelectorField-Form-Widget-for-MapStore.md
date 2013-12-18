@@ -1,12 +1,24 @@
+A pluggable and configurable Form Fieldset, providing several ways to setup a Region Of Interest on the Map Viewport.
 
+The widget allows to enable/disable different methods selectable through a combo-box:
+
+1. Square Bounding Box selection
+uses
+2. Custom Polygon
+3. A Circle
+4. A Buffer
+5. A GeoCoder
+
+## gxp.widgets.form.SpatialSelectorField
 **inherits from**
 * Ext.form.FieldSet
 
 ## Summary
-**gxp.widgets.form.SpatialSelectorField**
 ### Properties
+**xtype : 'gxp_spatial_selector_field'**
+
 ```no-highlight
-   xtype : 'gxp_spatial_selector_field'
+
 	/** api: config[mapPanel]
 	 *  ``Object``
 	 *  The MapStore viewport object reference.
@@ -473,25 +485,52 @@
 
 ### Functions
 ```no-highlight
+	/**
+	 * api: method[reset]
+	 * Fully reset the fieldset status and put it on its default configuration.
+	 * 
+	 */
 	reset: function()
 
 	/**
 	 * api: method[addFeatureSummary]
+	 * Shows a small pupup on the map near the geometry with the summary Area, Length and Centroids 
+	 * whenever appliable.
+	 * 
+	 * @param outputValue Enum {'bbox','polygon','circle','buffer'}
+	 * @param obj 
+	 *    if outputValue == 'bbox': OpenLayers.Bounds
+	 *    if outputValue == 'polygon','circle','buffer': OpenLayers.Feature.Vector
 	 */
 	addFeatureSummary : function(outputValue, obj)
 
 	/**
 	 * api: method[removeFeatureSummary]
+	 * Removes the feature summary popup.
+	 * 
 	 */
 	removeFeatureSummary : function()
 
 	/**
 	 * api: method[setCurrentExtent]
+	 * Computes the current extent given the selected geometries. This method is internally called by 
+	 * the selectors and also by the GeoCoder. The output value can be found on the currentExtent 
+	 * property field.
+	 * 
+	 * @param outputValue Enum {'bbox','polygon','circle','buffer','geocoder','wps'}
+	 * @param obj
+	 *    if outputValue == 'bbox': OpenLayers.Bounds
+	 *    if outputValue == 'geocoder': Ext.data.Store
+	 *    if outputValue == 'polygon','circle','buffer','wps': OpenLayers.Feature.Vector
 	 */
 	setCurrentExtent : function(outputValue, obj)
 
 	/**
-	 * WPS Union Process Call...
+	 * api: method[WPSUnionGeometriesRequest]
+	 * Makes a call to the WPS Union Process trhough the WPS Manager and returns the Geometry 
+	 * Collection.
+	 * 
+	 * @param geoms var geoms = [] of OpenLayers.Geometry
 	 */
 	WPSUnionGeometriesRequest : function(geoms)
 ```
