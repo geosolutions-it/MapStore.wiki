@@ -10,31 +10,76 @@ The widget allows to enable/disable different methods selectable through a combo
 
 ### Example Usage
 ```no-highlight
-		me.roiFieldSet = {
-				ref: 'roiFieldSet',
-				xtype:'gxp_spatial_selector_field',
-				mapPanel: this.target.mapPanel,
-				loadingMaskId: 'change-matrix-form-panel',
-				wpsManager: this.wpsManager,
-				wpsUnionProcessID: this.wpsUnionProcessID,
-				wpsBufferProcessID: this.wpsBufferProcessID,
-				wfsBaseURL: this.wfsBaseURL,
-				spatialOutputCRS: this.spatialOutputCRS,
-				showSelectionSummary: this.showSelectionSummary,
-				zoomToCurrentExtent: this.zoomToCurrentExtent,
-				defaultStyle: this.defaultStyle,
-				selectStyle: this.selectStyle,
-				temporaryStyle: this.temporaryStyle,
-				labelStyle: this.labelStyle,
-				bufferOptions: this.bufferOptions,
-				geocoderTypeName: this.geocoderTypeName,
-				geocoderTypeTpl: this.geocoderTypeTpl,
-				geocoderTypeRecordModel: this.geocoderTypeRecordModel,
-				geocoderTypeSortBy: this.geocoderTypeSortBy,
-				geocoderTypeQueriableAttributes: this.geocoderTypeQueriableAttributes,
-				geocoderTypeDisplayField: this.geocoderTypeDisplayField,
-				geocoderTypePageSize: this.geocoderTypePageSize
-		};
+me.roiFieldSet = {
+ref: 'roiFieldSet',
+xtype:'gxp_spatial_selector_field',
+mapPanel: this.target.mapPanel,
+loadingMaskId: 'change-matrix-form-panel',
+wpsManager: this.wpsManager,
+wpsUnionProcessID: "JTS:union",
+wpsBufferProcessID: "JTS:buffer",
+wfsBaseURL: "http://localhost:8180/geoserver/wfs?",
+spatialOutputCRS: "EPSG:4326",
+showSelectionSummary: true,
+zoomToCurrentExtent: true,
+defaultStyle: {
+ "fillColor"   : "#FFFFFF",
+ "strokeColor" : "#FF0000",
+ "fillOpacity" : 0.5,
+ "strokeWidth" : 1
+},
+selectStyle: {
+  "fillColor"   : "#FFFFFF",
+  "strokeColor" : "#FF0000",
+  "fillOpacity" : 0.5,
+  "strokeWidth" : 1
+},
+temporaryStyle: {
+  "strokeColor": "#ee9900",
+  "fillColor": "#ee9900",
+  "fillOpacity": 0.4,
+  "strokeWidth": 1
+},
+labelStyle: {
+  "fontColor": "#a52505",
+  "fontSize": "18px",
+  "fontFamily": "Courier New, monospace",
+  "fontWeight": "bold",
+  "label": "${label}",
+  "labelOutlineColor": "white",
+  "labelOutlineWidth": 5
+},
+bufferOptions: {
+  "minValue": 1,
+  "maxValue": 1000000,
+  "decimalPrecision": 2,
+  "distanceUnits": "m"
+},
+geocoderTypeName : "it.geosolutions:geocoder",
+geocoderTypeTpl : "<tpl for=\".\"><hr><div class=\"search-item\"><h3>{name}</span></h3>Parent: {custom}</div></tpl>",
+geocoderTypeRecordModel:[
+ {
+   "name":"id",
+   "mapping":"id"
+ },
+ {
+   "name":"name",
+   "mapping":"properties.name"
+ },
+ {
+   "name":"custom",
+   "mapping":"properties.parent"
+ },
+ {
+   "name":"geometry",
+   "mapping":"geometry"
+ }
+],
+geocoderTypeSortBy:"name",
+geocoderTypeQueriableAttributes:[
+   "name"
+ ]
+};
 ```
 
 ## gxp.widgets.form.SpatialSelectorField
