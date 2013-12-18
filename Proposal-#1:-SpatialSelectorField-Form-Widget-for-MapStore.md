@@ -238,3 +238,4 @@ Notice that for the Buffer and GeoCode selectors, the widget will need the WPSCl
 # Voting
 
 Alessio Fabiani: +1
+Mauro Bartolomeoli: +1
