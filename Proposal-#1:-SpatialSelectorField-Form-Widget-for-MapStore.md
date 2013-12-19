@@ -25,7 +25,7 @@ Choose one of: **Under Discussion**, In Progress, Completed, Rejected, Deferred
 
 Developing MapStore for several customers, we identified a commonly used and required form widget very useful on a wide variety of projects.
 
-Waht we propose to implement basically, is a pluggable and configurable form widget providing a set of selectors allowing the MapStore user to create a "Region Of Interest" on the map.
+What we propose to implement basically, is a pluggable and configurable form widget providing a set of selectors allowing the MapStore user to create a "Region Of Interest" on the map.
 
 The widget will be fully pluggable and will allow a user to draw a ROI on the map using different methods selectable through a combo-box:
 
@@ -237,5 +237,6 @@ Notice that for the Buffer and GeoCode selectors, the widget will need the WPSCl
 
 # Voting
 
-Alessio Fabiani: +1
-Mauro Bartolomeoli: +1
+Alessio Fabiani: +1  
+Mauro Bartolomeoli: +1  
+Lorenzo Pini: +1  
