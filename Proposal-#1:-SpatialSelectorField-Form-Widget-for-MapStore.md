@@ -240,3 +240,4 @@ Notice that for the Buffer and GeoCode selectors, the widget will need the WPSCl
 Alessio Fabiani: +1  
 Mauro Bartolomeoli: +1  
 Lorenzo Pini: +1  
+Tobia Di Pisa: +1
