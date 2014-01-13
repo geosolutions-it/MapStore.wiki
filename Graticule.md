@@ -1,4 +1,4 @@
-This plugin wraps the OpenLayers **Graticule** control in order to provide a MapStore's to show a graticule on the map.
+This plugin wraps the OpenLayers **Graticule** control in order to provide a MapStore's tool to show a graticule on the map.
 
 ## Configuration
 
