@@ -3,7 +3,9 @@ This plugin wraps the OpenLayers OverviewMap control in order to provide a mini 
 ## Configuration
 
 The most complete configuration of this tool is:
-        {
+
+
+    {
 	    "ptype": "gxp_overviewmap",
 	    "layers": [{
 		"wmsserver":"http://localhost:8080/geoserver/wms",
