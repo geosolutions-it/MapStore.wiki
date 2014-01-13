@@ -40,6 +40,7 @@ If this property is present and set to true it enables the possibility to save t
 * [PrintSnapshot ](https://github.com/geosolutions-it/mapstore/wiki/PrintSnapshot)
 * [MousePosition](https://github.com/geosolutions-it/mapstore/wiki/MousePosition-Plugin)
 * [OverviewMap](https://github.com/geosolutions-it/mapstore/wiki/Overview-Map)
+* [Graticule](https://github.com/geosolutions-it/mapstore/wiki/Graticule)
 
 ## Widgets
 * [Context Switcher](https://github.com/geosolutions-it/mapstore/wiki/Context-Switcher)
