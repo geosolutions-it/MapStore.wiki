@@ -1,4 +1,4 @@
-This plugin wraps the OpenLayers OverviewMap control in order to provide a mini preview of the current map extent.
+This plugin wraps the OpenLayers **OverviewMap** control in order to provide a mini preview of the current map extent.
 
 ## Configuration
 
