@@ -29,5 +29,11 @@ The most complete configuration of this tool is:
 	    }]
 	}
 
+The basic configuration is:
+
+    {
+	    "ptype": "gxp_overviewmap"
+    }
+
 * `ptype`: The plugin name : `gxp_overviewmap`.
 * `layers`: The layers to use inside the preview. Make attention to the layers configuration ('isBaseLayer' and 'transparent') in order to correctly show each of them inside the preview.
