@@ -69,7 +69,7 @@ Then you have to specify a valid plugin configuration, such as:
 ##Send WPS Execute request
 In order to send an Execute Request with the WPSManager plugin you have to use the execute method:
 
-`wpsManager.execute(processName,executeRequest,callback);`
+`wpsManager.execute(processName,executeRequest,callback,savedInfoCallback);`
 
 The **_processName_** is the WPS Process name.
 
@@ -81,7 +81,9 @@ The **_executeRequest_** can be an Object which contains the request properties 
 * _inputs_: ``Object`` Mandatory. The inputs for the process, keyed by input identifier.The data input types currently supported are: OpenLayers.WPSProcess.LiteralData, OpenLayers.WPSProcess.ComplexData, OpenLayers.WPSProcess.BoundingBoxData, OpenLayers.WPSProcess.ReferenceData.
 * _outputs_: ``Array`` Mandatory. Array of OpenLayers.WPSProcess.Output Object
                                    
-The optional **_callback_** is a function to call when the execute response is retrieved.     
+The optional **_callback_** is a function called when the execute response is retrieved.     
+
+The optional **_savedInfoCallback_** is a function called when the an asynchronous execute response is retrieved and the relatd status is stored on GeoStore (available from 1.5 release).     
 
 ##WPS Execute Synchronous request
 An example of sending a WPS Execute synchronous request is the following:
@@ -127,3 +129,43 @@ An example of sending a WPS Execute asynchronous request is the following:
 The sequence of interactions is described on the following figure:
 
 ![WPSManager - Execute asynchronous request - sequence of intercations](http://demo.geo-solutions.it/share/mapstorewiki/WPSAsync.png)
+
+##WPS Execute Asynchronous request with final download (available from 1.5 release)
+An example of sending a WPS Execute asynchronous request that returns a link to download the result is the following:
+
+    wpsManager.execute('JTS:pointN',{
+       "storeExecuteResponse": true,
+       "lineage": true,
+       "status": true,
+       "inputs": {
+                geom: new OpenLayers.WPSProcess.ComplexData({
+                      value: "LINESTRING(0 0, 1 1)",
+                      mimeType: "application/wkt"
+                 }),
+                 index: new OpenLayers.WPSProcess.LiteralData({value:parseInt(document.getElementById("pointN").value, 10)})
+       },
+       "outputs": [{
+            "identifier": "result",
+            "mimeType": "text/xml; subtype=gml/3.1.1",
+            "asReference": true
+
+       }]
+     }, function() {}, downloadCallback);
+
+     function downloadCallback() {
+            wpsManager.onDownloadReady(id, function(url) {     
+                 Ext.Msg.show({
+                    title: "Download" ,
+                    msg: '<a href="' + url + '" target="_blank">Click here to download</a>',
+                    buttons: Ext.Msg.OK,
+                    icon: Ext.Msg.INFO
+                 });
+            }, function() {
+                Ext.Msg.show({
+                    title: "Error" ,
+                    msg: 'Error executing process',
+                    buttons: Ext.Msg.OK,
+                    icon: Ext.Msg.ERROR
+                 });
+            });
+     }
