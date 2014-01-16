@@ -45,6 +45,7 @@ If this property is present and set to true it enables the possibility to save t
 ## Widgets
 * [Context Switcher](https://github.com/geosolutions-it/mapstore/wiki/Context-Switcher)
 * [AdvancedScaleOverlay](https://github.com/geosolutions-it/mapstore/wiki/AdvancedScaleOverlay)
+* [SpatialSelectorField](https://github.com/geosolutions-it/mapstore/wiki/SpatialSelectorField-Form-Widget-for-MapStore)
 
 ## Windows Installer
 * [Windows Installer](https://github.com/geosolutions-it/mapstore/wiki/Windows-Installer)
