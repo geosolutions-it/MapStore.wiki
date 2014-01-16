@@ -13,10 +13,10 @@ Here below you can find the list of proposals categorized by status. [Here](http
 
 ## Proposals Under Discussion
 
-* [Proposal #1: SpatialSelectorField Form Widget for MapStore](https://github.com/geosolutions-it/mapstore/wiki/Proposal-%231:-SpatialSelectorField-Form-Widget-for-MapStore)
-
 ## Active Proposals
 
 ## Completed Proposals
+
+* [Proposal #1: SpatialSelectorField Form Widget for MapStore](https://github.com/geosolutions-it/mapstore/wiki/Proposal-%231:-SpatialSelectorField-Form-Widget-for-MapStore)
 
 ## Deferred and/or Rejected Proposals
