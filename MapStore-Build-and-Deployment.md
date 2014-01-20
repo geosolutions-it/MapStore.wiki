@@ -8,14 +8,6 @@ To get a copy of the application source code, use this command **from the GIT sh
 
 **To initialize, build and to run the application you need [Ant](http://ant.apache.org/) and [Maven](http://maven.apache.org/). In addition, to pull in external dependencies, you'll neeed [Git](http://git-scm.com/) installed. Before running in development mode or preparing the application for deployment, you need to pull in external dependencies.**
 
-## Getting dependencies
-
-The MapStore contains a submodule to manage **CSW** (Catalog Service for the Web). After cloning the application 
-you have to initialize and pull this component. Do this by running the following command in the mapstore directory:
- 
-    you@prompt:~$ cd mapstore/
-    you@prompt:~/mapstore$ ant init (to assemble the ringoJS server side JavaScript)
-
 ## Running MapStore in development mode
 
 The **MapComposer** application can be run in development mode. In development mode, individual scripts are available to a debugger. To run the application in development mode, run `ant debug`:
@@ -65,7 +57,17 @@ After the build you will have two new directories created:
 * mapmanager/build/mapstore
 
 To deploy your MapStore move the built 'mapstore' and 'mapcomposer' directories to your servlet container.
- 
+
+**NOTE:** You can build also a WAR file of 'mapstore' and 'mapcomposer' simply using the 'war' ant target instead of 'dist':
+
+    you@prompt:~$ cd mapstore
+    you@prompt:~/mapstore$ ant war
+
+After the build you will have two new WAR file created:
+
+* mapcomposer/build/mapcomposer.war
+* mapmanager/build/mapstore.war
+
 ## Configuring MapStore
 
 **MapManager configurations** : go to the deployed 'mapmanager/src' directory and edit the 'config.js' file to set the own URLs (basically you have only modify the 'localhost:8080' if needed).
@@ -87,7 +89,6 @@ curl -XPOST -H 'Content-type: application/json' -d '{longUrl:"http://repubblica.
 http://localhost:8080/http_proxy/proxy/?url=https%3A//www.googleapis.com/urlshortener/v1/url%3Fkey%3DYOUR_API_KEY
 ```-->
 
-
 **MapComposer configurations** : go to the deployed 'mapcomposer/WEB-INF/app/static/config' directory and edit the 'mapStoreConfig.js' file to set:
 
 *  The GeoStore URL
@@ -97,3 +98,11 @@ http://localhost:8080/http_proxy/proxy/?url=https%3A//www.googleapis.com/urlshor
 *  External plugin configuration.
 
 For more information see the [configuration page.](https://github.com/geosolutions-it/mapstore/wiki/mapStoreConfig-File).
+
+## MapStore Sphinx documentation
+
+The Sphinx documentation teaches you about MapStore, giving an overview of the main tools and funcionalities.
+This Sphinx doc is also used as a part of the MapStore training (you can find [here](http://goo.gl/LJVn2k) the training material and [here](http://demo.geo-solutions.it/share/github/mapstore/downloads/training/windows/doc/en/index.html) the related online documentation, resulting from the Sphinx's build ).
+
+You can find the Sphinx documentation source of MapStore [here](https://github.com/geosolutions-it/mapstore/tree/master/doc/en).
+**You need Sphinx installed in your system in order to build this documentation**. Detailed instructions on how to install Sphinx can be found [here](http://docs.geoserver.org/latest/en/docguide/install.html). 
