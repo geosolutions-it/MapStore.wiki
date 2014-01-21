@@ -13,6 +13,8 @@ Here below you can find the list of proposals categorized by status. [Here](http
 
 ## Proposals Under Discussion
 
+* [Proposal #2: ServiceBox action servlet with Spring-Framework](https://github.com/geosolutions-it/servicebox/wiki/Proposal-%231:-ServiceBox-action-servlet-with-Spring-Framework)
+
 ## Active Proposals
 
 ## Completed Proposals
