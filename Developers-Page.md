@@ -23,6 +23,7 @@ So in a plugin configuration you can simply add the property:
 If this property is present and set to true it enables the possibility to save the state of the plugin. Note that in this case the Plugin must implement the function `getState()` that calculates and returns its status (for more details about this functionality please click on the Medatada Explorer link below).
 
 
+* [Google Source](https://github.com/geosolutions-it/mapstore/wiki/Google-Source---Developer)
 * [Nominatim Geocoder](https://github.com/geosolutions-it/mapstore/wiki/Nominatim-GeoCoder---Developer)
 * [Print Plugin](https://github.com/geosolutions-it/mapstore/wiki/Print-Plugin)
 * [WFS Search](https://github.com/geosolutions-it/mapstore/wiki/WFS-Search)
