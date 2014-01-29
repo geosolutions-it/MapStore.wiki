@@ -257,3 +257,11 @@ In MapStore google 45 degrees view is disabled by default. To enable it, you can
        "ptype": "gxp_googlesource",
        "enableTilt":false 
     },
+
+### Enable display of localized Google Map layers and related onmap messages (from 1.5)
+In MapStore google layers are displayed by default using the browser locale. To use the current MapStore locale instead, using the following configuration snippet:
+
+    "google": {
+       "ptype": "gxp_googlesource",
+       "localized":true
+    },
