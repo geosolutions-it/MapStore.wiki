@@ -16,5 +16,13 @@ You have also the possibility to modify the GeoStore configuration for the initi
 * you@prompt:~/mapstore-binary/config/users.xml
 * you@prompt:~/mapstore-binary/config/categores.xml
 
-## More Information
+### More Information
 For more information about these configuration please visit the GeoStore WIKI [here](https://github.com/geosolutions-it/geostore/wiki/Documentation-index).
+
+## Change icons size
+From version **1.5** MapStore has bigger Navigation and ZoomSlider Tools icons 
+If you want to rever the previous look (with smaller icons) do the following:
+
+* Move into the folder mapcomposer\app\static\theme\app\
+* rename openlayers.css in openlayers-medium.css
+* rename openlayers-small.css in openlayers.css
