@@ -1,7 +1,7 @@
 **WMS Get Feature Info Menu** is an alterantive to the WMSGetFeatureInfo tool in mapstore.
 This tool extends the functionalities of the other tools allowing to choose a new option to query the selected layer on mouse hover.
 
-The information can be displayed in a **Popup** (the default configuration), or in a **Panel** decided by the user.
+The information can be displayed in a **Popup** (the default configuration), or in a **Panel** set by the user.
 
 Enabling this tool and selecting a layer in the layer tree, the user will be able to inspect the informations about the selected layer moving the mouse over the map.
 
