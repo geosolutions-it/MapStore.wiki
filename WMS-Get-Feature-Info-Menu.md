@@ -1,6 +1,8 @@
 **WMS Get Feature Info Menu** is an alterantive to the WMSGetFeatureInfo tool in mapstore.
 This tool extends the functionalities of the other tools allowing to choose a new option to query the selected layer on mouse hover.
 
+The information can be displayed in a **Popup** (the default configuration), or in a **Panel** decided by the user.
+
 Enabling this tool and selecting a layer in the layer tree, the user will be able to inspect the informations about the selected layer moving the mouse over the map.
 
 You can easly replace the old tool with this new one changing the ptype `gxp_wmsgetfeatureinfo` to `gxp_wmsgetfeatureinfo_menu` in the `Composer.js` and/or `Viewer.js` under `mapcomposer/app/static/script/GeoExplorer/` directory.
@@ -11,6 +13,8 @@ The configuration is the same of WMSGetFeatureInfo:
  * **toggleGroup**: _String_ -  the name of the button group mutually exclusive  
  * **closePrevious**: _boolean_ - if `true` just one popup at time will be shown (only for click). default: `true`
  * **useTabPanel**: _boolean_ - get the feature info of the layer in tabs insead of accordion panels (only for click),default: `false`
+ * **infoPanelId**: _string_ - this is the identifier of the panel where you want to display the features info. If this property is omitted, or if it is left blank, the details are displayed in a pop-up, which is the default setting
+ * **disableAfterClick**: _boolean_ - if `true` this property allows you to disable control after every click ,default: `false`
  * **loadingMask**: _boolean_ - show the loading mask while loading get feature info.only for click) 
  * **format** _String_ - Format to show feature info. ('grid' | 'html'). Default it's 'html'.(default:`true`) *note*: using the `grid` format, you will download also the geometry, so don't use this format for big geometries.
  * **actionTarget**: _Object_ - info about where to place the tool
@@ -18,7 +22,7 @@ The configuration is the same of WMSGetFeatureInfo:
   * **index** _int_  - the position inside the target component.
 
 
-Example:
+Example (information displayed in a **Popup**):
 ```
 
     {
@@ -26,6 +30,8 @@ Example:
         "toggleGroup":"toolGroup",
         "closePrevious": true,
         "useTabPanel": false,
+        "infoPanelId": "",
+        "disableAfterClick": false,
         "loadingMask": true,
         "actionTarget":{
             "target":"paneltbar",
@@ -33,6 +39,40 @@ Example:
         }
     }
 ```
+
+Example (information displayed in a **Panel**):
+
+    "customPanels":[
+        {
+            "xtype": "panel",
+            "iconCls": "getfeatureinfo-icon",
+            "border": false,
+            "id": "infoPanel",
+            "region": "east",
+            "layout": "fit",
+            "split":true,
+            "width": 400,
+            "collapsed": true,
+            "collapsible": true,
+            "header": true
+        }
+    ]
+
+    "customTools":[
+        {
+            "ptype":"gxp_wmsgetfeatureinfo_menu",
+            "toggleGroup":"toolGroup",
+            "closePrevious": true,
+            "useTabPanel": false,
+            "infoPanelId": "infoPanel",
+            "disableAfterClick": false,
+            "loadingMask": true,
+            "actionTarget":{
+                "target":"paneltbar",
+                "index":20
+            }
+        }
+    ]
 
 
 
