@@ -2,7 +2,7 @@
 
 Enabling this tool and clicking on the map the user can get information on all WMS active layers.
 
-The information can be displayed in a popup (the default configuration), or in a panel decided by the user
+The information can be displayed in a **Popup** (the default configuration), or in a **Panel** set by the user
 
 The configuration is:
 
