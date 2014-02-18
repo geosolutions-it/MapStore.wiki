@@ -1,1 +1,3 @@
-WFSGrid Plugin
+## Introduction
+
+## Configuration
