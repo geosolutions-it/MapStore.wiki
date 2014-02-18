@@ -42,6 +42,8 @@ If this property is present and set to true it enables the possibility to save t
 * [MousePosition](https://github.com/geosolutions-it/mapstore/wiki/MousePosition-Plugin)
 * [OverviewMap](https://github.com/geosolutions-it/mapstore/wiki/Overview-Map)
 * [Graticule](https://github.com/geosolutions-it/mapstore/wiki/Graticule)
+* [WFSGrid](https://github.com/geosolutions-it/mapstore/wiki/WFSGrid-Plugin)
+* [TabPanelWFSGrid](https://github.com/geosolutions-it/mapstore/wiki/TabPanelWFSGrid-Plugin)
 
 ## Widgets
 * [Context Switcher](https://github.com/geosolutions-it/mapstore/wiki/Context-Switcher)
