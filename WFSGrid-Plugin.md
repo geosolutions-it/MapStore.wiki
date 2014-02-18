@@ -1,6 +1,6 @@
 ## Introduction
 
-This plugin allows you to display WFS features in a custom grid inside MapComposer. You can also add some action column to the grid, that allow you to visualize and zoom to features.
+This plugin allows you to display WFS features in a custom grid inside MapComposer. You can also add some action columns to the grid, that allow you to visualize and zoom to features.
 
 ## Needed Files
 
