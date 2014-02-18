@@ -1,1 +1,3 @@
-TabPanelWFSGrid Plugin
+## Introduction
+
+## Configuration
