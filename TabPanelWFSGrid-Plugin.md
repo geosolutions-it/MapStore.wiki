@@ -11,17 +11,19 @@ Include in buildjs these files:
 
 ### Configurations properties
 
-* `"ptype"`: `"gxp_wfsgrid"`,
+* `"ptype"`: `"gxp_tabpanelwfsgrids"`,
 * `"wfsURL"`: _string_, URL of the WFS service,
 * `"outpuTarget"`: _string_, plugin target (plugin general configuration),
 * `"srsName"` : _string_, srs in the form, for example "EPSG:4326",
-* `"paging"` : _boolean_, if set to `"true"` enable the pagination of the features in the grid, default to `"true"`,
-* `"pageSize"` : _int_, number of features to visualize for page, default to 10,
-* `"title"` : _string_, optional title of the grid,
-* `"fields"` : _array object_, Explicitly configure grid store fields to use (columns array of the
+* `"panels"` : _object_, object that contains the configuration of the panels,
+  * `"panel_name"` :  _string_, unique name of the panel that contains the tabpanels,
+    * `"tab_name"` :  _string_, name to show in a panel 
+    * `"paging"` : _boolean_, if set to `"true"` enable the pagination of the features in the grid, default to `"true"`,
+    * `"pageSize"` : _int_, number of features to visualize for page, default to 10,
+    * `"fields"` : _array object_, Explicitly configure grid store fields to use (columns array of the
 Ext.Grid),
-* `"columns"` : _array object_, Explicitly configure grid columns to use (columns array of the Ext.Grid),
-* `"actionColumns"` : _array object_, Explicitly configure grid actioncolumn.
+    * `"columns"` : _array object_, Explicitly configure grid columns to use (columns array of the Ext.Grid),
+    * `"actionColumns"` : _array object_, Explicitly configure grid actioncolumn.
 
 Possible **Action Column Type** are:
 
@@ -43,6 +45,7 @@ View this issue [Check WFS Grid zoom #323](https://github.com/geosolutions-it/Ma
     "customPanels":[
         {
             "xtype": "panel",
+            "title": "WFSGrid TabPanel",
             "border": false,
             "layout": "fit",
             "id": "south",
