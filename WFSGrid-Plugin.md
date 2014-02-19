@@ -33,7 +33,8 @@ Possible **Action Column Type** are:
 * `"type"`: `"zoom"`,
 * `"sourceSRS"`: _string_, source srs of wfs layer
 
-**REMARK:** view this issue [Check WFS Grid zoom #323](https://github.com/geosolutions-it/MapStore/issues/323) to manage layers served by geoserver with SRS `EPSG:4326`
+## Important!!!
+View this issue [Check WFS Grid zoom #323](https://github.com/geosolutions-it/MapStore/issues/323) to manage layers served by geoserver with SRS `EPSG:4326`
 
 ### Configuration Example
 ```javascript
