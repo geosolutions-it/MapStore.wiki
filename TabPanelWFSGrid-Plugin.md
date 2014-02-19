@@ -17,7 +17,7 @@ Include in buildjs these files:
 * `"srsName"` : _string_, srs in the form, for example "EPSG:4326",
 * `"panels"` : _object_, object that contains the configuration of the panels,
   * `"panel_name"` :  _string_, unique name of the panel that contains the tabpanels,
-    * `"tab_name"` :  _string_, name to show in a panel 
+    * `"tab_name"` :  _string_, name to show in a panel
     * `"paging"` : _boolean_, if set to `"true"` enable the pagination of the features in the grid, default to `"true"`,
     * `"pageSize"` : _int_, number of features to visualize for page, default to 10,
     * `"fields"` : _array object_, Explicitly configure grid store fields to use (columns array of the
