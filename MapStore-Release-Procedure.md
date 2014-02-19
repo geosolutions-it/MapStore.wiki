@@ -1,4 +1,3 @@
-# MapStore RELEASE procedure
 
 1) Open the issue inside the related milestone in github
 
