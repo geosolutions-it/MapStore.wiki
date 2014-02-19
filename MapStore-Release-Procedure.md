@@ -1,4 +1,3 @@
-
 1) Open the issue inside the related milestone in github
 
 2) Create a new branch 1.N.x
@@ -15,7 +14,7 @@
 		- MapManager
 		- WMSGetFeatureInfo tools
 		- MarkerEditor
-		- Metauada explorer
+		- Metadata Explorer
 		- Import Export
 		- Print plugin 
 		- BBOXQueryForm
