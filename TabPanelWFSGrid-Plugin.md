@@ -22,8 +22,8 @@ Include in buildjs these files:
     * `"pageSize"` : _int_, number of features to visualize for page, default to 10,
     * `"fields"` : _array object_, Explicitly configure grid store fields to use (columns array of the
 Ext.Grid),
-    * `"columns"` : _array object_, Explicitly configure grid columns to use (columns array of the Ext.Grid),
-    * `"actionColumns"` : _array object_, Explicitly configure grid actioncolumn.
+     * `"columns"` : _array object_, Explicitly configure grid columns to use (columns array of the Ext.Grid),
+     * `"actionColumns"` : _array object_, Explicitly configure grid actioncolumn.
 
 Possible **Action Column Type** are:
 
