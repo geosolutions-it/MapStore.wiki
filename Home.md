@@ -18,7 +18,7 @@ See also:
 
 **All Releases** [here](http://goo.gl/zsQk0P)
 
-**MapStore v1.4 Release Notes** [here](https://github.com/geosolutions-it/mapstore/wiki/1.4-Release-Notes)
+**MapStore v1.5 Release Notes** [here](https://github.com/geosolutions-it/mapstore/wiki/1.5-Release-Notes)
 
 # Documentation
  * [Developers](https://github.com/geosolutions-it/mapstore/wiki/Developers-Page)
@@ -40,7 +40,7 @@ The following figure shows the components of the architecture on which the proje
 
 # MapStore Building Blocks
 
-MapStore current release ( **v1.4** ) uses the following main JavaScript Open Source libraries:
+MapStore current release ( **v1.5** ) uses the following main JavaScript Open Source libraries:
 
 * ExtJS 3.4.1.1 [Click here for more details](http://www.sencha.com/products/extjs3/download/)
 * GeoExt 1.0 [Click here for more details](http://geoext.org/)
