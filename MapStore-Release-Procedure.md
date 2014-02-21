@@ -30,6 +30,25 @@ Then should be tested also:
 
 7) Upload MapStore binaries (`mapstore-binary-v1.x-zip` and `mapstoregn-binary-1.x.zip`) and installers (`mapstore-1.x.exe` and `mapstoregn-1.x.exe`) to [demo server](http://demo.geo-solutions.it/share/github/mapstore/downloads/binaries/) and copy to the lastest versions.
 
+You need 
+
+* Create a folder on `/home/www/share/github/mapstore/downloads/binaries/1.N.x`
+* Upload files via **sftp**
+
+When you'll finished the status of the files should be:
+
+```
+.
+├── 1.N.x
+│   ├── mapstore-1.N.x.exe
+│   ├── mapstore-binary-v1.N.x.zip
+│   ├── mapstoregn-1.N.x.exe
+│   └── mapstoregn-binary-1.N.x.zip
+├── mapstore-binary-latest.zip <-- Copy of mapstore-binary-v1.N.x.zip
+├── mapstoregn-binary-latest.zip <-- Copy of mapstoregn-binary-1.N.x.zip
+├── mapstoregn-latest.exe <-- Copy of mapstoregn-1.N.x.exe
+└── mapstore-latest.exe <-- Copy of mapstore-1.N.x.exe
+```
 8) In 1.N.x do commit&push(-m "Prepare for next 1.N release iteration")
 
 9) In 1.N.x create a Tag v1.N and push it:
@@ -49,10 +68,17 @@ Then should be tested also:
 
 13) Upload war files generated with `ant site` to demo2 server:
 
-* Update http_proxy, geostore, servicebox applications if needed
-* Backup geostore db
-* Migrate geostore with [mapstore-migrator](https://github.com/geosolutions-it/mapstore-migrator)
-* Check the status of the demo
+* Update http_proxy, geostore, servicebox applications if needed on `/usr/local/tomcat_instances/geostore/webapps/`
+
+Maybe you need to run the [mapstore-migrator](https://github.com/geosolutions-it/mapstore-migrator). If it's needed you should follow belowed steps: 
+
+1. Backup geostore db `pg_dump geostore > geostore.dmp`
+2. Clone repository
+3. Change the [migrate.properties](https://github.com/geosolutions-it/mapstore-migrator/blob/master/src/main/config/migration.properties)
+4. Recompile migrator
+5. Run the migrator
+
+Finally you must check the **status of the demo**, checking [all maps available](http://mapstore.geo-solutions.it/mapstore/#pianisupporto)
 
 14) Write release notes of the 1.x version like [1.4 Release Notes](https://github.com/geosolutions-it/mapstore/wiki/1.4-Release-Notes) and add to main wiki page.
 
