@@ -80,6 +80,6 @@ Maybe you need to run the [mapstore-migrator](https://github.com/geosolutions-it
 
 Finally you must check the **status of the demo**, checking [all maps available](http://mapstore.geo-solutions.it/mapstore/#pianisupporto)
 
-14) Write release notes of the 1.x version like [1.4 Release Notes](https://github.com/geosolutions-it/mapstore/wiki/1.4-Release-Notes) and add to main wiki page.
+14) Write release notes of the 1.x version like [1.4 Release Notes](https://github.com/geosolutions-it/mapstore/wiki/1.4-Release-Notes) and add to [main wiki page](https://github.com/geosolutions-it/MapStore/wiki).
 
 15) Close the opened issue on GitHub
