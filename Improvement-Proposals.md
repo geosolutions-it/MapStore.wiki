@@ -13,12 +13,13 @@ Here below you can find the list of proposals categorized by status. [Here](http
 
 ## Proposals Under Discussion
 
-* [Proposal #2: ServiceBox action servlet with Spring-Framework](https://github.com/geosolutions-it/servicebox/wiki/Proposal-%231:-ServiceBox-action-servlet-with-Spring-Framework)
-
 ## Active Proposals
+
+* [Proposal #3: Pluggable SpatialSelector and SpatialSelectorQueryPanel](https://github.com/geosolutions-it/MapStore/wiki/Proposal-%233:-Pluggable-SpatialSelector-and-SpatialSelectorQueryPanel)
 
 ## Completed Proposals
 
 * [Proposal #1: SpatialSelectorField Form Widget for MapStore](https://github.com/geosolutions-it/mapstore/wiki/Proposal-%231:-SpatialSelectorField-Form-Widget-for-MapStore)
+* [Proposal #2: ServiceBox action servlet with Spring-Framework](https://github.com/geosolutions-it/servicebox/wiki/Proposal-%231:-ServiceBox-action-servlet-with-Spring-Framework)
 
 ## Deferred and/or Rejected Proposals
