@@ -363,6 +363,7 @@ This section should contain feedback provided by members who may have a problem 
 
 * Sometimes geocoder combobox is not loaded.
 * Improve geocoder to allow work without WPS selecting only one record to perform the query
+* Improve code documentation.
 
 # Backwards Compatibility
 
