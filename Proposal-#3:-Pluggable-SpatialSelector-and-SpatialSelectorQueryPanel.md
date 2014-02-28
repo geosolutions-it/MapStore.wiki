@@ -353,7 +353,8 @@ You can extend it as you want, but you have available this methods based on the 
 * **geocoderTypeDisplayField**: Feature type property to select as name on the grid.
 * **geocoderTypePageSize**: Page size for the WFS search combo
 * **wpsUnionProcessID**: ID of the WPS Union Process. Default is `JTS:union`
-* **wpsManagerID**: ID for the WPS manager tool to use to perform the union
+* **wpsManagerID**: Id of the WPS Manager to be used for the union. If it's null, or the tool is not found, it will disable the multiple selection
+* **multipleSelection**: Append a grid and allow multiple WFS record selections. It needs a WPS manager configured.
 
 # Feedback
 
@@ -361,9 +362,9 @@ This section should contain feedback provided by members who may have a problem 
 
 ## Pending issues
 
-* Sometimes geocoder combobox is not loaded.
-* Improve geocoder to allow work without WPS selecting only one record to perform the query
-* Improve code documentation.
+* ~~Sometimes geocoder combobox is not loaded.~~
+* ~~Improve geocoder to allow work without WPS selecting only one record to perform the query~~
+* ~~Improve code documentation.~~
 
 # Backwards Compatibility
 
