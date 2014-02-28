@@ -359,6 +359,11 @@ You can extend it as you want, but you have available this methods based on the 
 
 This section should contain feedback provided by members who may have a problem with the proposal.
 
+## Pending issues
+
+* Sometimes geocoder combobox is not loaded.
+* Improve geocoder to allow work without WPS selecting only one record to perform the query
+
 # Backwards Compatibility
 
 The old spatial selector field and query panel are already available, but they are deprecated.
