@@ -55,9 +55,9 @@
 		}
 * `tools`:Optional Array of tools configurations. If present, overrides the configuration in Composer.js.
 * `viewerTools`: Optional Array of tools that overrides the default tools for the Viewer. If you want to customize the viewer with other custom layer selector, you can remove the LayerChooser from the toolbar adding `disableLayerChooser:true` to this configuration. **NOTE**:_This options is not tested yet with configuration saving on GeoStore_.
-* `removeTools`: Optional Array of tools to be removed from standard configuration. It can be a list of ids (of the standard plugins) or a list of objects with name - value matching properties (for example to remove all plugins of a certain ptype). Each standard plugin has an id of the form `<plugintype>_plugin` An example:
+* `removeTools`: Optional Array of tools to be removed from standard configuration. It can be a list of ids (of the standard plugins) or a list of objects with name - value matching properties (for example to remove all plugins of a certain ptype). Each standard plugin has an id that looks like `<plugintype>_plugin`. You can also remove standard separators, whose id is the combination of following plugin's id with a separator suffix (e.g. zoombox_separator). An example:
 
-                       "removeTools":["googleearth_plugin"]
+                       "removeTools":["googleearth_plugin", "googleearth_separator"]
 
 or
 
