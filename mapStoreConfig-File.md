@@ -55,6 +55,16 @@
 		}
 * `tools`:Optional Array of tools configurations. If present, overrides the configuration in Composer.js.
 * `viewerTools`: Optional Array of tools that overrides the default tools for the Viewer. If you want to customize the viewer with other custom layer selector, you can remove the LayerChooser from the toolbar adding `disableLayerChooser:true` to this configuration. **NOTE**:_This options is not tested yet with configuration saving on GeoStore_.
+* `removeTools`: Optional Array of tools to be removed from standard configuration. It can be a list of ids (of the standard plugins) or a list of objects with name - value matching properties (for example to remove all plugins of a certain ptype. Each standard plugin has an id of the form `<plugintype>_plugin` For example:
+
+                       "removeTools":["googleearth_plugin"]
+
+or
+
+                       "removeTools":[{
+                           "ptype": "gxp_googleearth"
+                       }]
+
 * `customTools`: Optional Array of tools configurations. MapStore provides a default list of plugin used for the viewer. Using customTools you can provide an additional plugin configuration list to the default one.By default you cannot have two configuration of the same plugin. So that defined in customTools override the default one. In order to override this behavior MapStore allows you to specify a forceMultiple (setted to true) for the additional plugin configuration. In this way you can have multiple plugin’s instances. Below an example, to set a custom extent for the Zoom To Max Extent plugin:
 
 			"customTools":[
