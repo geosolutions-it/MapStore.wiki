@@ -12,7 +12,7 @@ MapStore 1.6
 
 ## State
 
-Choose one of: Under Discussion, **In Progress**, Completed, Rejected, Deferred
+Choose one of: Under Discussion, In Progress, **Completed**, Rejected, Deferred
 
 # Motivation
 
