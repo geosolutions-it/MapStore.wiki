@@ -15,7 +15,7 @@ Here below you can find the list of proposals categorized by status. [Here](http
 
 ## Active Proposals
 
-* [Proposal #4: MapStore Templating System](https://github.com/geosolutions-it/MapStore/wiki/Proposal-%234:-MapStore-Templating-System)
+* [Proposal #4: Basic MapStore Templating System](https://github.com/geosolutions-it/MapStore/wiki/Proposal-%234:-Basic-MapStore-Templating-System)
 * [Proposal #5: Geocoder based on WFS spatial selectors](https://github.com/geosolutions-it/MapStore/wiki/Proposal-%235:-Geocoder-based-on-WFS-spatial-selectors)
 
 ## Completed Proposals
