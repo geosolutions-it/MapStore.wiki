@@ -34,3 +34,5 @@ The Roadmap of every (*real*) Open Source product heavily depends on what client
 ## What
 
 ### Proposals
+
+### Idea
