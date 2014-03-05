@@ -10,7 +10,7 @@ Alejandro Díaz (alediator)
 
 ## Assigned to Release
 
-MapStore 1.6
+[MapStore 1.6](https://github.com/geosolutions-it/MapStore/issues?milestone=7&state=open)
 
 ## State
 
