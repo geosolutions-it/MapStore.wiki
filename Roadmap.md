@@ -11,7 +11,7 @@ The Roadmap of every (*real*) Open Source product heavily depends on what client
 
 1.  [Proposal #4](https://github.com/geosolutions-it/MapStore/wiki/Proposal-%234:-Basic-MapStore-Templating-System)
 
-2 [Proposal #5](https://github.com/geosolutions-it/MapStore/wiki/Proposal-%235:-Geocoder-based-on-WFS-spatial-selectors)
+2. [Proposal #5](https://github.com/geosolutions-it/MapStore/wiki/Proposal-%235:-Geocoder-based-on-WFS-spatial-selectors)
 
  
 
