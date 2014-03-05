@@ -63,6 +63,22 @@ The **MapManager** Panel will contain another Tab panel for the Templates manage
 ![](https://31.media.tumblr.com/3f164e115019c6a8a2d475830e0a0285/tumblr_n1ymyrjhqn1tv0zgfo1_1280.png)
 
 ![](https://24.media.tumblr.com/5c9361aaaa45afa8aee99731980f7be3/tumblr_n1yp0gfuKL1tv0zgfo1_1280.png)
+
+### Assign a Default Template to a map from the MapManager
+
+![](https://24.media.tumblr.com/4233f5703f8a325a6e1d4462bb69a0f7/tumblr_n1yq83FctJ1tv0zgfo1_1280.png)
+
+### Dinamically Select a Template for a map
+
+Every **Template** will be store as a special **Resource** with a specific **Category** on GeoStore.
+As a Resource the Template will have a unique ID, which is an Integer number.
+
+It is always possible to dinamically select the Map Template by specifing the Template ID on the Map URL **Query Parameters**.
+
+Something like:
+
+`http://host:port/MapStore/${map_id}?config=${configuration_name}&configId=${template_id}`
+
 # Feedback
 
 This section should contain feedbacks provided by members who may have a problem with the proposal.
