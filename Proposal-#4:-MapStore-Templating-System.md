@@ -77,7 +77,7 @@ It is always possible to dinamically select the Map Template by specifing the Te
 
 Something like:
 
-`http://host:port/MapStore/${map_id}?config=${configuration_name}&configId=${template_id}`
+`http://host:port/MapStore?${map_id}&config=${configuration_name}&configId=${template_id}`
 
 # Feedback
 
