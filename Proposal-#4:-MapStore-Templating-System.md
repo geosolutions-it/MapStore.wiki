@@ -4,7 +4,7 @@ Allow header and footer dynamic templates for the maps on MapStore.
 
 ### Proposed By
 
-Tobia di Pisa (tdiposa)
+Tobia di Pisa (tdipisa)
 Alessio Fabiani (afabiani)
 Alejandro Díaz (alediator)
 
