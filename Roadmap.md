@@ -26,7 +26,6 @@ The Roadmap of every (*real*) Open Source product heavily depends on what client
 
 ### Ideas
 
-1.
 
 # Release 2.0
 ## When
