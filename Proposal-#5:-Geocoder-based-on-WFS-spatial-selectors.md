@@ -478,3 +478,4 @@ The new code will be compatible with GXP and MapPanel. Should be therefore backw
 # Voting
 
 Alejandro Díaz: +1
+Mauro Bartolomeoli: +1
