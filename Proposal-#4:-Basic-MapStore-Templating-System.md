@@ -12,7 +12,7 @@ Alejandro Díaz (alediator)
 
 [MapStore 1.6](https://github.com/geosolutions-it/MapStore/issues?milestone=7&state=open)
 
-See Issue #337 .
+See Issue [#337](https://github.com/geosolutions-it/MapStore/issues/337).
 
 ## State
 
