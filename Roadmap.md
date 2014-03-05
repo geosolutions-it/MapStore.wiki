@@ -7,7 +7,7 @@ The Roadmap of every (*real*) Open Source product heavily depends on what client
 ## What
 * [Open Issues](https://github.com/geosolutions-it/MapStore/issues?milestone=7&state=open)
 
-* **Proposals**
+### Proposals
 
 1.  [Proposal #4](https://github.com/geosolutions-it/MapStore/wiki/Proposal-%234:-Basic-MapStore-Templating-System)
 
@@ -22,9 +22,11 @@ The Roadmap of every (*real*) Open Source product heavily depends on what client
 ## What
 * [Open Issues](https://github.com/geosolutions-it/MapStore/issues?milestone=7&state=open)
 
-* **Proposals**
+### Proposals
 
-* **Ideas**
+### Ideas
+
+1.
 
 # Release 2.0
 ## When
@@ -32,4 +34,4 @@ The Roadmap of every (*real*) Open Source product heavily depends on what client
 
 ## What
 
-* **Proposals**
+### Proposals
