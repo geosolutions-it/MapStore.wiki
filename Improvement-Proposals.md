@@ -15,7 +15,7 @@ Here below you can find the list of proposals categorized by status. [Here](http
 
 ## Active Proposals
 
-* [Proposal #4: MapStore Templating System](https://github.com/geosolutions-it/MapStore/wiki/Proposal-%233:-Pluggable-SpatialSelector-and-SpatialSelectorQueryPanel)
+* [Proposal #4: MapStore Templating System](https://github.com/geosolutions-it/MapStore/wiki/Proposal-%234:-MapStore-Templating-System)
 
 ## Completed Proposals
 
