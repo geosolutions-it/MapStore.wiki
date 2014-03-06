@@ -64,7 +64,7 @@ The **MapManager** Panel will contain another Tab panel for the Templates manage
 
 ![](https://31.media.tumblr.com/3f164e115019c6a8a2d475830e0a0285/tumblr_n1ymyrjhqn1tv0zgfo1_1280.png)
 
-![](https://24.media.tumblr.com/5c9361aaaa45afa8aee99731980f7be3/tumblr_n1yp0gfuKL1tv0zgfo1_1280.png)
+![](http://25.media.tumblr.com/490070c404a7f6f6637a13577ba1bda6/tumblr_n20gvl60k41tv3ui9o1_1280.png)
 
 ### Assign a Default Template to a map from the MapManager
 
