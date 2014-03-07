@@ -20,6 +20,7 @@ See also:
 
 * **MapStore v1.4 Release Notes** [here](https://github.com/geosolutions-it/mapstore/wiki/1.4-Release-Notes)
 * **MapStore v1.5 Release Notes** [here](https://github.com/geosolutions-it/mapstore/wiki/1.5-Release-Notes)
+* **MapStore v1.5.1 Release Notes** [here](https://github.com/geosolutions-it/MapStore/wiki/1.5.1-Release-Notes)
 
 # Documentation
  * [Developers](https://github.com/geosolutions-it/mapstore/wiki/Developers-Page)
