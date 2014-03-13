@@ -1,6 +1,6 @@
 #Overview
 
-Improve MapStore to allow multiple url for WMS services and increase the number of simultaneous requests limitated from the browser.
+Improve MapStore to allow multiple url for WMS services and increase the number of simultaneous requests limited by the browser.
 
 ### Proposed By
 Lorenzo Natali (offtherailz) 
