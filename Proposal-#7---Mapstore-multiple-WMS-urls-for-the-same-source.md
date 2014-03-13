@@ -107,3 +107,4 @@ This section should contain feedback provided by members who may have a problem 
 # Voting
 
 Tobia Di Pisa +1.
+Mauro Bartolomeoli +1.
