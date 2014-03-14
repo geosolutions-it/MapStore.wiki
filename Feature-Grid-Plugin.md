@@ -72,34 +72,32 @@ Then you have to specify a valid plugin configuration, such as:
                     "outputTarget": "south",
                     "exportFormats": ["CSV","shape-zip"]
 		}, {
-                    "ptype": "gxp_bboxqueryform",
+                    "ptype": "gxp_spatialqueryform",
                     "featureManager": "featuremanager",
+                    "featureGridContainer": "south",
                     "outputTarget": "east",
+                    "showSelectionSummary": true,
                     "actions": null,
                     "id": "bboxquery",
                     "outputConfig":{
-                        "outputSRS": "EPSG:900913",
-                        "selectStyle":{
-                            "strokeColor": "#FF0000",
-                            "handlerFillColor": "#FFFFFF",
-                            "fillColor": "#FFFFFF",
-                            "fillOpacity":0,
-                            "strokeWidth":2
-                        },
-		        "spatialFilterOptions": {	
-			  "lonMax": 20037508.34,   
-			  "lonMin": -20037508.34,
-			  "latMax": 20037508.34,   
-			  "latMin": -20037508.34  
-		        },
-			"bufferOptions": {
-			  "minValue": 1,
-			  "maxValue": 1000,
-			  "decimalPrecision": 2,
-			  "distanceUnits": "m"
-			}	
-                    }			
-		}
+                        "outputSRS": "EPSG:900913"
+                    },
+                    "spatialSelectorsConfig":{
+                          "bbox":{
+                              "xtype": "gxp_spatial_bbox_selector"
+                          },
+                          "buffer":{
+                              "xtype": "gxp_spatial_buffer_selector"
+                          },
+                          "circle":{
+                              "xtype": "gxp_spatial_circle_selector",
+                              "zoomToCurrentExtent": true
+                          },
+                          "polygon":{
+                              "xtype": "gxp_spatial_polygon_selector"
+                          }
+                    }
+                }
             ...
 	]
         ...
