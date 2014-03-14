@@ -2,19 +2,19 @@
 
 In order to use the SpatialSelectorQueryForm plugin in MapStore you need to be sure that the files below are included in the buildjs.cfg file:
 
-* `openlayers-ext/lib/OpenLayers/Control/SetBox.js `
-* `openlayers/lib/OpenLayers/Handler/RegularPolygon.js `
-* `gxp/src/script/widgets/form/BBOXFieldset.js `
-* `gxp/src/script/widgets/FilterBuilder.js `
-* `gxp/src/script/plugins/QueryForm.js `
-* `gxp/src/script/plugins/spatialselector/SpatialSelectorMethod.js `
-* `gxp/src/script/plugins/spatialselector/BBOXSpatialSelectorMethod.js
-* `gxp/src/script/plugins/spatialselector/BufferSpatialSelectorMethod.js
-* `gxp/src/script/plugins/spatialselector/PolygonSpatialSelectorMethod.js
-* `gxp/src/script/plugins/spatialselector/CircleSpatialSelectorMethod.js
-* `gxp/src/script/plugins/spatialselector/GeocoderSpatialSelectorMethod.js
-* `gxp/src/script/plugins/spatialselector/SpatialSelector.js
-* `gxp/src/script/plugins/SpatialSelectorQueryForm.js
+* `openlayers-ext/lib/OpenLayers/Control/SetBox.js`
+* `openlayers/lib/OpenLayers/Handler/RegularPolygon.js`
+* `gxp/src/script/widgets/form/BBOXFieldset.js`
+* `gxp/src/script/widgets/FilterBuilder.js`
+* `gxp/src/script/plugins/QueryForm.js`
+* `gxp/src/script/plugins/spatialselector/SpatialSelectorMethod.js`
+* `gxp/src/script/plugins/spatialselector/BBOXSpatialSelectorMethod.js`
+* `gxp/src/script/plugins/spatialselector/BufferSpatialSelectorMethod.js`
+* `gxp/src/script/plugins/spatialselector/PolygonSpatialSelectorMethod.js`
+* `gxp/src/script/plugins/spatialselector/CircleSpatialSelectorMethod.js`
+* `gxp/src/script/plugins/spatialselector/GeocoderSpatialSelectorMethod.js`
+* `gxp/src/script/plugins/spatialselector/SpatialSelector.js`
+* `gxp/src/script/plugins/SpatialSelectorQueryForm.js`
 
 **NOTE: In the default configuration this is already done.**
 
@@ -24,7 +24,7 @@ In order to use the SpatialSelectorQueryForm plugin in MapStore you need to be s
 
 The Spatial Selector Query Form plugin allows performing queries on feature layers. Using this plugin you can create alphanumeric queries on feature attributes and/or spatial query on a specific region of ​​interest.
 
-You can also perform spatial queries by the available plugins: 
+You can also perform spatial queries by the available selector methods: 
 
 * BBOXSpatialSelectorMethod: `gxp_spatial_bbox_selector`
 * BufferSpatialSelectorMethod: `gxp_spatial_buffer_selector`
