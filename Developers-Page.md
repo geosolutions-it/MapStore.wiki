@@ -44,6 +44,7 @@ If this property is present and set to true it enables the possibility to save t
 * [Graticule](https://github.com/geosolutions-it/mapstore/wiki/Graticule)
 * [WFSGrid](https://github.com/geosolutions-it/mapstore/wiki/WFSGrid-Plugin)
 * [TabPanelWFSGrid](https://github.com/geosolutions-it/mapstore/wiki/TabPanelWFSGrid-Plugin)
+* [Custom Geocoder based on WFS](https://github.com/geosolutions-it/MapStore/wiki/Custom-Geocoder-based-on-WFS)
 
 ## Widgets
 * [Context Switcher](https://github.com/geosolutions-it/mapstore/wiki/Context-Switcher)
