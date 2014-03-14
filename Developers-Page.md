@@ -35,7 +35,7 @@ If this property is present and set to true it enables the possibility to save t
 * [Geolocate](https://github.com/geosolutions-it/mapstore/wiki/Geolocate-Plugin)
 * [Metadata Explorer](https://github.com/geosolutions-it/mapstore/wiki/Metadata-Explorer-plugin)
 * [Geo Location Menu](https://github.com/geosolutions-it/mapstore/wiki/GeoLocationMenu)
-* [BBOX QueryForm](https://github.com/geosolutions-it/mapstore/wiki/BBOXQueryForm-Plugin)
+* [SpatialSelectorQueryForm](https://github.com/geosolutions-it/MapStore/wiki/SpatialSelectorQueryForm-Plugin)
 * [Feature Grid](https://github.com/geosolutions-it/mapstore/wiki/Feature-Grid-Plugin)
 * [Styler](https://github.com/geosolutions-it/mapstore/wiki/Styler-Plugin)
 * [PrintSnapshot ](https://github.com/geosolutions-it/mapstore/wiki/PrintSnapshot)
