@@ -1,4 +1,4 @@
-Now you can add only one action for this plugin.
+This plugin it's added by default. Now you can add only one action for this plugin.
 
 You must remove the default one with `"removeTools":["zoombox_plugin"]` and append the customized one:
 
