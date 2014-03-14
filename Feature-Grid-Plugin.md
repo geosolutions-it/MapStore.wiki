@@ -7,7 +7,7 @@ In order to use the FeatureGrid plugin in MapStore you need to be sure that the 
 * `gxp/src/script/widgets/grid/FeatureGrid.js `
 * `gxp/src/script/plugins/FeatureGrid.js `
 
-in addition to those required for [BBOX QueryForm](https://github.com/geosolutions-it/mapstore/wiki/BBOXQueryForm-Plugin)
+in addition to those required for [Spatial Selector QueryForm](https://github.com/geosolutions-it/MapStore/wiki/SpatialSelectorQueryForm-Plugin)
 
 **NOTE: In the default configuration this is already done.**
 
@@ -70,7 +70,7 @@ Then you have to specify a valid plugin configuration, such as:
                         "title": "Features"
                     },
                     "outputTarget": "south",
-                    "showExportCSV": true
+                    "exportFormats": ["CSV","shape-zip"]
 		}, {
                     "ptype": "gxp_bboxqueryform",
                     "featureManager": "featuremanager",
@@ -112,4 +112,8 @@ Then you have to specify a valid plugin configuration, such as:
     * `"id"` : id of the plugin
     * `"title"`: title of grid panel
 * `"outputTarget"`: id of the panel where this grid is added
-* `"showExportCSV"`: set to true to enable grid data in CSV format (default to false).
+* `"showExportCSV"`: set to true to enable grid data in CSV format (default to false). Deprecated. Use instead exportFormats = ["CSV"].
+* `"exportFormats"`: `Array` With the extra formats to download. For example: `["CSV","shape-zip","excel", "excel2007"]`
+* `"exportAction"`: Export action type. It can be `button` (append one button for each export format) or `window` (append only one button `Export` and show options in a new window). Default is `window`.
+* `"defaultComboFormatValue"`: Default output format selection for export (for exportAction == `window`). Default is 'CSV'.
+* `"exportFormatsConfig"`: (optional) Specific configuration by export format. The default one include a valid configuration for shp-zip export (this format requires the geometry property)
