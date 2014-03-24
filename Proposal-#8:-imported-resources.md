@@ -34,9 +34,9 @@ It would look like this:
 
 Imported layers and services can be grouped by name. In a CKAN integration, the name would be the one from the source dataset (in the pic "Dataset name 01", "Dataset name 02", ...)
 
-Every resource is checked when it is imported into MapStore. This check is already in place, and its outcome is shown in a popup dialog. This new panel would also present the information that are now in the dialog, making the dialog no longer useful, so taht it could be exluded by configuration).
+Every resource is checked when it is imported into MapStore. This check is already in place, and its outcome is shown in a popup dialog. This new panel would also present the information that are now in the dialog, making the dialog no longer useful, so taht it could be excluded by configuration).
 
-- Resources (both layers and services) **not available** (i.e. whose WMS entrypoint is not reachable) would present a red exclamation mark.
+- Resources (both layers and services) **not available** (i.e. whose WMS entrypoint is not reachable) would present a red exclamation mark. Clicking on the resource some details about the error found will be shown.
 - **Available services** would present a green "+". clicking on this the user will be presented the same dialog used in the "add layer" action, with the selected WMS service already selected in the dropdown.
 - **Available layers** that are already in the layer list will present the active/not active status given by the related checkbox
 - **Available layers** that have been removed in the layer list will present a green "+" button to readd them in the layer list.
