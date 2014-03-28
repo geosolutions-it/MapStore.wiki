@@ -47,14 +47,13 @@ The nominatim plugin for not included projections can use proj4js lib.
 Some projections definition could not have correction parameters for transformation from/to EPSG:4326, so they have to be set manually. The corrective parameter is `+towgs84`
 MapStore allow to override Proj4js definitions (see this [configuration](https://github.com/geosolutions-it/mapstore/wiki/mapStoreConfig-File) ). 
 
-###Exemple:
+###Example:
 
  EPSG:3003 (Monte Mario / Italy zone 1) definition don't include these parameters. this may cause a shift of a hundred meters. 
 For Peninsular zone configuration the additional configuration is: 
  
-        "proj4jsDefs":{
+    "proj4jsDefs":{
             "EPSG:3003":"+proj=tmerc +lat_0=0 +lon_0=9 +k=0.9996 +x_0=1500000 +y_0=0 +ellps=intl +units=m +towgs84=-104.1,-49.1,-9.9,0.971,-2.917,0.714,-11.68 +no_defs"
-
 	},
 ####Correction Parameters for EPSG:3003
 
