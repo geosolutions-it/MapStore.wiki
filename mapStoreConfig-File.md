@@ -6,7 +6,7 @@
 
 *   `gsSources`: Sources for getCapabilities: example:
 
-	{
+	      {
 		"mapquest": {
 			"ptype": "gxp_mapquestsource"
 		}, 
@@ -22,8 +22,38 @@
 		"ol": { 
 			"ptype": "gxp_olsource" 
 		}
-	},
+               }
 
+    Below a possible use case example:
+
+      	"geosolutions": {
+			"ptype": "gxp_wmssource",
+			"url": "http://localhost:8080/geoserver/ows",
+			"title": "GeoSolutions GeoServer",
+			"authParam": "authkey",
+			"version":"1.1.1",
+		    "layersCachedExtent": [
+				-20037508.34,-20037508.34,
+				20037508.34,20037508.34
+			],
+			"layerBaseParams":{
+				"FORMAT":"image/png8",
+				"TILED":true
+			}
+		}
+     * `ptype`: the type of the tool
+     * `url`: the URL of the WMS source
+     * `title`: the name of the WMS source visible in other MapStore's tools (if missing the one existing in
+                WMS Capabilities is used) 
+     * `authParam`: the Authentication param (setted on GeoServer, i.e. 'authkey') in order to reflect  
+                    authorizations settings on MapStore's map. 
+     * `version`: the version to use for the WMS 
+     * `layersCachedExtent`: during the GeoServer/GeoWebCache integration this property is used to align 
+                             the extent used from MapStore with the defined Gridset in GWC(GeoServer 
+                             WMS capabilities returns in this case only 4326 as SRS for the bbox of the 
+                             layers, and the coordinate conversion to the map's SRS performed by proj4js is 
+                             not aligned with the GWC Gridset, so tiles are not created properly).
+     * `layerBaseParams`: the base params to use for each WMS GetMap request.
 
 *   `proj4jsDefs`: additional proj4js Definitions example: 
 
