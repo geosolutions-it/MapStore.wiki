@@ -234,7 +234,6 @@ To configure them, use the validators section, like in the following example:
 		  "ptype": "gxp_spatialqueryform",
 		  ...
                   "validators": {
-                     "validators": {
                         "myfeature": {
                            "email": {
                               "type": "regex",
@@ -242,10 +241,8 @@ To configure them, use the validators section, like in the following example:
                               "invalidText": "Insert a correct email in the format aa@bb.com"
                            }                
                         }
-                     }
                   }
-	    }
-            ...
-	]
-        ...
+	       }
+            
+
 ```
