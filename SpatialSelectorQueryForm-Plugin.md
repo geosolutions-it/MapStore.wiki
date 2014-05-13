@@ -114,7 +114,10 @@ Then you have to specify a valid plugin configuration, such as:
 		        "polygon":{
 		            "xtype": "gxp_spatial_polygon_selector"
 		        }
-		  }
+		  },
+                  "validators": {
+                     ...
+                  }
 	    }
             ...
 	]
@@ -199,6 +202,8 @@ This selector show a WFS combobox to search features in the configured layer. If
 
 * ptype: `gxp_spatial_geocoding_selector`
 
+
+
 #### Configuration
 
 * **labelStyle**: Style for the label on selected features
@@ -213,3 +218,34 @@ This selector show a WFS combobox to search features in the configured layer. If
 * **wpsUnionProcessID**: ID of the WPS Union Process. Default is `JTS:union`
 * **wpsManagerID**: Id of the WPS Manager to be used for the union. If it's null, or the tool is not found, it will disable the multiple selection
 * **multipleSelection**: Append a grid and allow multiple WFS record selections. It needs a WPS manager configured.
+
+## Widgets by field type
+From 1.6 release, the widgets used to enter values in the Query by attributes section, are specific for the field data type. For example, numeric fields only allow entering a number, while date fields allows using a calendar to choose a date.
+This new behaviour is automatic, and no configuration is needed to enable it.
+
+## Validation
+From 1.6 release, optional validation can be configured for fields specific features and fields.
+Currently only regular expression based validators are supported for text fields.
+To configure them, use the validators section, like in the following example:
+
+```javascript
+        ...
+	       {
+		  "ptype": "gxp_spatialqueryform",
+		  ...
+                  "validators": {
+                     "validators": {
+                        "myfeature": {
+                           "email": {
+                              "type": "regex",
+                              "value": "^([a-zA-Z0-9_\\.\\-])+\\@(([a-zA-Z0-9\\-])+\\.)+([a-zA-Z0-9]{2,4})+$",
+                              "invalidText": "Insert a correct email in the format aa@bb.com"
+                           }                
+                        }
+                     }
+                  }
+	    }
+            ...
+	]
+        ...
+```
