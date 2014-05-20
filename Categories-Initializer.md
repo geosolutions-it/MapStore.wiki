@@ -19,8 +19,9 @@ You can configure it adding this plugin with this configuration:
 	{
 	    "ptype": "gxp_categoryinitializer",
             "geostoreUser": "admin",
-            "geostorePassword": "admin"
-            "neededCategories": ["TEMPLATES", "MAPS", "MAPSTORECONFIG"]
+            "geostorePassword": "admin",
+            "neededCategories": ["TEMPLATE", "MAP", "MAPSTORECONFIG"],
+            "confirmCategoryCreation": true
 	}
 ```
 
@@ -29,3 +30,4 @@ The basic parameters are:
 * **geostoreUser**: Administrator user name 
 * **geostorePassword**: Administrator user password
 * **neededCategories**: Array of categories to be created if don't exists
+* **confirmCategoryCreation**: Show a confirm dialog before the categories creation
