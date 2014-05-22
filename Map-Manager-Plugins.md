@@ -65,6 +65,7 @@ By default it contains:
 * [mxp.plugins.MapManager](mxp.plugins.MapManager)
 * [mxp.plugins.Login](mxp.plugins.Login)
 * [mxp.plugins.LanguageSelector](mxp.plugins.LanguageSelector)
+* [mxp.plugins.CategoriesInitializer](mxp.plugins.CategoriesInitializer)
 
 ### Admin tools
 
