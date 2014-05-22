@@ -27,6 +27,6 @@ You can configure it adding this plugin with this configuration:
 
 The basic parameters are:
 
-* **pluginId**: Id of this plugin (to be referenced by other plugins)
+* **loginManager**: Login plugin id to get the user information
 * **addManageGroupsButton**: Show 'Manage group' button. Default its true
 * **showEnabled**: Show `enabled` property of the user as a checkbox and allows to change it. Default is false
