@@ -13,7 +13,7 @@ The **actionTarget** and **outputTarget** properties are specific configurations
 
 The first thing you must know in this application is the default layout.
 
-//TODO Image
+![Map Manager basic layout](https://24.media.tumblr.com/7cf162a5a7b30198937a2635a8bdaa31/tumblr_n5zhatNc531tv3ui9o1_500.png)
 
 The **north** container basically contains the buttons added by each plugin and the **mainTabPanel** is the default target for the **addOutput** functions.
 
