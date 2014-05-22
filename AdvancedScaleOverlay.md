@@ -5,7 +5,7 @@ This widget creates a panel for showing an advanced ScaleLine control with:
 3. Scale Bar (using the OpenLayers Control) 
 4. ComboBox for selecting scale bar units
 
-Likewise the default *ScaleOverlay* widget in MapStore you can enable multiple units for the scale bar using teh configuration below in your configuration file:
+Likewise the default *ScaleOverlay* widget in MapStore you can enable multiple units for the scale bar using the configuration below in your configuration file:
 
     "scaleOverlayUnits":{
         "bottomOutUnits":"nmi",    
@@ -16,5 +16,5 @@ Likewise the default *ScaleOverlay* widget in MapStore you can enable multiple u
 
 By default the standard **ScaleOverlay** tool in MapStore is used, so in order to enable the 'AdvancedScaleOverlay' you have simply to add the following configuration property to the configuration file:
 
-    "advancedScaleOverlay": true,
+    "scaleOverlayMode": "advanced",
 
