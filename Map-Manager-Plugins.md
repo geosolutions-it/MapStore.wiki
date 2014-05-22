@@ -19,7 +19,7 @@ The **north** container basically contains the buttons added by each plugin and 
 
 # managerConfig.js
 
-This file contains current configuration for the Map Manager. 
+This [file](https://github.com/geosolutions-it/MapStore/blob/master/mapcomposer/app/static/config/managerConfig.js) contains current configuration for the Map Manager. 
 
 The lastest changes allow you to customize the plugins in different levels:
 
