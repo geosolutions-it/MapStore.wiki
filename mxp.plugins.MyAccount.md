@@ -27,4 +27,4 @@ You can configure it adding this plugin with this configuration:
 
 The basic parameters are:
 
-* **loginManager**: Login plugin id get the user information
+* **loginManager**: Login plugin id to get the user information
