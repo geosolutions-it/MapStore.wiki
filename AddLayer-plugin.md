@@ -12,7 +12,7 @@ The complete plugin configuration is:
 			"showReport": false,
 			"directAddLayer": false,
 			"id": "addlayer",
-                        "directAddLayerProps":{
+            "directAddLayerProps":{
 		           "params":{
 			       "styles": "",
 			       "format": "image/png8",
@@ -25,7 +25,7 @@ The complete plugin configuration is:
 			       "opacity": 1,
 			       "buffer": 1
 		           }
-	                 }
+	        }
 		}
 
 * `ptype`: the plugin name : `gxp_addlayer`.
