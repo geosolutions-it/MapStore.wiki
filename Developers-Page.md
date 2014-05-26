@@ -46,12 +46,12 @@ If this property is present and set to true it enables the possibility to save t
 * [TabPanelWFSGrid](https://github.com/geosolutions-it/mapstore/wiki/TabPanelWFSGrid-Plugin)
 * [Custom Geocoder based on WFS](https://github.com/geosolutions-it/MapStore/wiki/Custom-Geocoder-based-on-WFS)
 * [ZoomBox Plugin](https://github.com/geosolutions-it/MapStore/wiki/ZoomBox-Plugin)
+* [AddLayer Plugin](https://github.com/geosolutions-it/MapStore/wiki/AddLayer-plugin)
 
 ## Widgets
 * [Context Switcher](https://github.com/geosolutions-it/mapstore/wiki/Context-Switcher)
 * [AdvancedScaleOverlay](https://github.com/geosolutions-it/mapstore/wiki/AdvancedScaleOverlay)
 * [SpatialSelectorField](https://github.com/geosolutions-it/mapstore/wiki/SpatialSelectorField-Form-Widget-for-MapStore)
-* [AddLayer Plugin](https://github.com/geosolutions-it/MapStore/wiki/AddLayer-plugin)
 
 ## Windows Installer
 * [Windows Installer](https://github.com/geosolutions-it/mapstore/wiki/Windows-Installer)
