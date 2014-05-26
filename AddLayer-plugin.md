@@ -5,7 +5,7 @@ The AddLayer can be used both to add a new layerRecord (using teh 'addLayer' met
 
 The complete plugin configuration is:
 
-                {
+       {
 			"ptype": "gxp_addlayer",
 			"showCapabilitiesGrid": true,
 			"useEvents": false,
@@ -28,9 +28,28 @@ The complete plugin configuration is:
 	                 }
 		}
 
-* `ptype`: the plugin name : `gxp_addlayer`
-* `ptype`: the plugin name : `gxp_addlayer`
-* `ptype`: the plugin name : `gxp_addlayer`
-* `ptype`: the plugin name : `gxp_addlayer`
-* `ptype`: the plugin name : `gxp_addlayer`
-* `ptype`: the plugin name : `gxp_addlayer`
+* `ptype`: the plugin name : `gxp_addlayer`.
+* `showCapabilitiesGrid`: If setted to true, if the WMS source has been added correctly but any layer found using the gived name, this show the MapStore's capabilities grid in order to allow to the user to select one of the available layers from the source.
+* `useEvents`: If true fire the **_ready_** event after adding a layer (default false).
+* `showReport`: If true after adding a layer or a WMS source shows a simple grid that contains info about the newly added WMS layers on source (default false).
+* `directAddLayer`: If true, use the WMS url and the layer's name in order to dyrectly add a WMS into the map (**without loading capabilities and creating a new layerRecord**).
+* `id`: the plugin instance Id. More AddLayer plugins can be enabled at the same time.
+* `directAddLayerProps`: Used for the 'directAddLayer' bheavior and allow the possibility to customize the OpenLayers's options and parameters to use for the WMS layer to add.
+
+The method to use in order to add a new layer dynamically into the map is 'addLayer'. This method accept some options (in a JavaScript Object) that can be used in order to add a new layer also in a GeoNetwork integrated context.
+Below a list of supported options:
+
+* `msLayerTitle`: The title of the WMS layer to add.
+* `msLayerName`: The name of the WMS layer to add.
+* `wmsURL`: The URL of the WMS source. 
+* `gnUrl`: The GeoNetwork base URL to use for metadata link in contextual menu.
+* `enableViewTab`: 
+* `msLayerUUID`: 
+* `gnLangStr`: The locale to use for GeopNetwork metadata's URL.
+* `customParams`: Allow to specify an additionsl Javascript Object for custom params/options/vendors to use for the WMS layer record, as an instance:
+         
+          {
+		     cql_filter: _'the_filter'_,
+		     styles: _'the_style'_,
+		     displayInLayerSwitcher: _'display_or_not'_,
+	      }
