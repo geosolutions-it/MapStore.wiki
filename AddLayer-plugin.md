@@ -49,7 +49,7 @@ Below a list of supported options:
 * `customParams`: Allow to specify an additionsl Javascript Object for custom params/options/vendors to use for the WMS layer record, as an instance:
          
           {
-		     cql_filter: _'the_filter'_,
-		     styles: _'the_style'_,
-		     displayInLayerSwitcher: _'display_or_not'_,
+		     cql_filter: **the-filter**,
+		     styles: **the-style**,
+		     displayInLayerSwitcher: **display-or-not**,
 	      }
