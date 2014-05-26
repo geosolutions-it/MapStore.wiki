@@ -43,8 +43,8 @@ Below a list of supported options:
 * `msLayerName`: The name of the WMS layer to add.
 * `wmsURL`: The URL of the WMS source. 
 * `gnUrl`: The GeoNetwork base URL to use for metadata link in contextual menu.
-* `enableViewTab`: 
-* `msLayerUUID`: 
+* `enableViewTab`: In a GeoNetwork integrated solution this allows to activate the WebGIS tab clicking the 'Interactive Map' button in order to see the added layer.
+* `msLayerUUID`: The GeoNetwork metadata UUID.
 * `gnLangStr`: The locale to use for GeopNetwork metadata's URL.
 * `customParams`: Allow to specify an additionsl Javascript Object for custom params/options/vendors to use for the WMS layer record, as an instance:
          
