@@ -47,6 +47,7 @@ If this property is present and set to true it enables the possibility to save t
 * [Custom Geocoder based on WFS](https://github.com/geosolutions-it/MapStore/wiki/Custom-Geocoder-based-on-WFS)
 * [ZoomBox Plugin](https://github.com/geosolutions-it/MapStore/wiki/ZoomBox-Plugin)
 * [AddLayer Plugin](https://github.com/geosolutions-it/MapStore/wiki/AddLayer-plugin)
+* [MapManager Plugins](https://github.com/geosolutions-it/MapStore/wiki/Map-Manager-Plugins)
 
 ## Widgets
 * [Context Switcher](https://github.com/geosolutions-it/mapstore/wiki/Context-Switcher)
