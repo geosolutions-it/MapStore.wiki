@@ -219,6 +219,9 @@ This selector show a WFS combobox to search features in the configured layer. If
 * **wpsManagerID**: Id of the WPS Manager to be used for the union. If it's null, or the tool is not found, it will disable the multiple selection
 * **multipleSelection**: Append a grid and allow multiple WFS record selections. It needs a WPS manager configured.
 
+## Interaction with FeatureManager
+For an optimal usage of the plugin together with the FeatureManager (gxp_featuremanager) we suggest to configure paging type to WFS for this one, using the configuration option **"pagingType" : 1**.
+
 ## Widgets by field type
 From 1.6 release, the widgets used to enter values in the Query by attributes section, are specific for the field data type. For example, numeric fields only allow entering a number, while date fields allows using a calendar to choose a date.
 This new behaviour is automatic, and no configuration is needed to enable it.
