@@ -246,3 +246,24 @@ To configure them, use the validators section, like in the following example:
             
 
 ```
+## Autocomplete for filter values
+From 1.7 release, optional autocomplete functionality has been added for string fields of features served by a Geoserver instance with the gs:PagedUnique WPS process installed (currently only available on master nightly builds).
+
+To configure autocomplete, use the autoComplete section, like in the following example:
+
+```javascript
+        ...
+	       {
+		  "ptype": "gxp_spatialqueryform",
+		  ...
+                  "autoComplete": {
+                        "sources": ["default"],
+                        "url": "http://localhost:8080/geoserver/wps"
+                   },
+	       }
+            
+
+```
+
+* **sources**: array of sources backed by a Geoserver with the gs:PagedUnique WPS process
+* **url**: WPS Base URL
