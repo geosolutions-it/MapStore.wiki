@@ -61,7 +61,8 @@ Then you have to specify a valid plugin configuration, such as:
                ...
                {
                     "ptype": "gxp_featuremanager",
-                    "id": "featuremanager"
+                    "id": "featuremanager",
+                    "pagingType": 1
 		}, {
                     "ptype": "gxp_featuregrid",
                     "featureManager": "featuremanager",
