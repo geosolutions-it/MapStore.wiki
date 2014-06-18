@@ -261,7 +261,8 @@ To configure autocomplete, use the autoComplete section, like in the following e
 		  ...
                   "autoComplete": {
                         "sources": ["default"],
-                        "url": "http://localhost:8080/geoserver/wps"
+                        "url": "http://localhost:8080/geoserver/wps",
+                        "pageSize": 10
                    },
 	       }
             
@@ -270,3 +271,4 @@ To configure autocomplete, use the autoComplete section, like in the following e
 
 * **sources**: array of sources backed by a Geoserver with the gs:PagedUnique WPS process
 * **url**: WPS Base URL
+* **pageSize**: pageSize for the autocomplete combo
