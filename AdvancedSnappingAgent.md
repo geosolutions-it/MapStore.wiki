@@ -4,6 +4,12 @@ This component wraps the OpenLayers's Snapping control in order to snap feature'
         
         //..
         {
+            "ptype": "gxp_featuremanager",
+            "id": "featuremanager",
+            "paging": true,
+			"pagingType": 1,
+            "autoLoadFeatures": false
+        },{
             "ptype": "gxp_featureeditor",
             "featureManager": "featuremanager",
 			"toggleGroup": "toolGroup",
