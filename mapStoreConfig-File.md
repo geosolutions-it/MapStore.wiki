@@ -305,7 +305,42 @@ This is an extract from customPanelSample.js
         "toggleGroup":"toolGroup"
 }]
 ```
-      
+
+###Use a TabPanel to contains MetadataExplorer and FeatureGrid
+    //...
+    "customPanels":[
+        {
+            "xtype": "tabpanel",
+            "title": "Data Viewer",
+            "border": false,
+            "id": "south",
+            "region": "south",
+            "split":true,
+            "height": 330,
+            "collapsed": true,
+            "collapsible": true,
+           ** "activeItem": 0,**
+            "header": true,
+			**"hideMode": "offsets",**
+            "items": [
+				{
+					"xtype": "container",
+					"title": "Feature Grid",
+					"border": false,
+					**"layout": "fit",**
+					"id": "featuregrid"
+				},{
+					"xtype": "container",
+					"title": "Metadata Explorer",
+					"iconCls": "csw-viewer",             
+					"border": false,
+					**"layout": "fit",**
+					"id": "metadata"
+				}
+            ]
+        },
+        //...
+
 ### Enable 45 degrees view with Google Aerial/Hybrid backgrounds
 In MapStore google 45 degrees view is disabled by default. To enable it, you can set the `enableTilt` flag to true in the google source:
 
