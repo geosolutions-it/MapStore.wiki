@@ -607,3 +607,15 @@ geocoderTypeQueriableAttributes:[
 	 */
 	WPSUnionGeometriesRequest : function(geoms)
 ```
+
+# Advanced Configuration Options
+## Unit of Measure and Reference System
+The following configuration options allow to customize the 
+
+*`displayProjection`: _e.g. `EPSG:4326`_ display coordinates in the indicated reference system. If null, use the map one. Available for 
+** circle
+** BBOX
+* `metricUnit`: the unit of measure for distances and areas in the summary. default `km`. (other available are `mi`,`nmi`,`m` and so on...). Available for 
+** circle
+** BBOX
+** infoSRS: display/hide the info link to spatial referenc for the bounding box srs. only for BBOX (default: `true`).
