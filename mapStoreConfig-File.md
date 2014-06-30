@@ -319,22 +319,22 @@ This is an extract from customPanelSample.js
             "height": 330,
             "collapsed": true,
             "collapsible": true,
-           ** "activeItem": 0,**
+            "activeItem": 0,
             "header": true,
-			**"hideMode": "offsets",**
+			"hideMode": "offsets",
             "items": [
 				{
 					"xtype": "container",
 					"title": "Feature Grid",
 					"border": false,
-					**"layout": "fit",**
+					"layout": "fit",
 					"id": "featuregrid"
 				},{
 					"xtype": "container",
 					"title": "Metadata Explorer",
 					"iconCls": "csw-viewer",             
 					"border": false,
-					**"layout": "fit",**
+					"layout": "fit",
 					"id": "metadata"
 				}
             ]
