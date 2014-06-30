@@ -48,6 +48,7 @@ If this property is present and set to true it enables the possibility to save t
 * [ZoomBox Plugin](https://github.com/geosolutions-it/MapStore/wiki/ZoomBox-Plugin)
 * [AddLayer Plugin](https://github.com/geosolutions-it/MapStore/wiki/AddLayer-plugin)
 * [MapManager Plugins](https://github.com/geosolutions-it/MapStore/wiki/Map-Manager-Plugins)
+* [Advanced Snapping Agent](https://github.com/geosolutions-it/MapStore/wiki/AdvancedSnappingAgent)
 
 ## Widgets
 * [Context Switcher](https://github.com/geosolutions-it/mapstore/wiki/Context-Switcher)
