@@ -1,4 +1,4 @@
-This component wrap the OpenLayers's Snapping control in order to snap feature's vertex during the editing operations. He interacts with the gxp.FeatureManager and gxp.FeatureEditor in order to manage snapping's operations. 
+This component wraps the OpenLayers's Snapping control in order to snap feature's vertex during the editing operations. He interacts with the gxp.FeatureManager and gxp.FeatureEditor in order to manage snapping's operations. 
 
 ## **Configuration**
         
@@ -25,4 +25,21 @@ This component wrap the OpenLayers's Snapping control in order to snap feature's
 
 * `ptype`: The plugin type (`gxp_advancedsnappingagent`).
 * `id`: The plugin's id.
+* `targets`: Array of objects. Allows to specify layers (source and name) for wich enable the snapping.
+An example below.
+
+        {
+			"ptype": "gxp_advancedsnappingagent",
+			"id": "snapping-agent",
+			"actionTarget":{
+                "target":"paneltbar",
+                "index":16
+            },
+            "targets": [{
+                "source": "geosolutions",
+                "name": "topp:states"
+            }]
+        }
+
+
 * `actionTarget`: As usually, this means the action target location inside the Viewport.
