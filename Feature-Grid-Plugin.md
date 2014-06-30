@@ -116,3 +116,4 @@ Then you have to specify a valid plugin configuration, such as:
 * `"exportAction"`: Export action type. It can be `button` (append one button for each export format) or `window` (append only one button `Export` and show options in a new window). Default is `window`.
 * `"defaultComboFormatValue"`: Default output format selection for export (for exportAction == `window`). Default is 'CSV'.
 * `"exportFormatsConfig"`: (optional) Specific configuration by export format. The default one include a valid configuration for shp-zip export (this format requires the geometry property)
+* `"showNumberOfRecords"`: (optional) Default to false. When tha value of this property is true, shows the total number of records availables (this requires that the featureManager.pagingType is setted to 1 that means standard WFS paging). 
