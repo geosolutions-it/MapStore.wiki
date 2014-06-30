@@ -25,7 +25,7 @@ This component wraps the OpenLayers's Snapping control in order to snap feature'
 
 * `ptype`: The plugin type (`gxp_advancedsnappingagent`).
 * `id`: The plugin's id.
-* `targets`: Array of objects. Allows to specify layers (source and name) for wich enable the snapping.
+* `targets`: (Optional) Array of objects. Allows to specify layers (source and name) for wich enable the snapping. By default the snapping will be enabled for each selected layers inside the LayerTree.
 An example below.
 
         {
