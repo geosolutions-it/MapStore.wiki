@@ -24,9 +24,9 @@ See also:
 * **MapStore v1.6 Release Notes** [here](https://github.com/geosolutions-it/mapstore/wiki/1.6-Release-Notes)
 
 # Documentation
+ * [Users](https://github.com/geosolutions-it/mapstore/wiki/Users-Page)
  * [Developers](https://github.com/geosolutions-it/mapstore/wiki/Developers-Page)
  * [Configuration](https://github.com/geosolutions-it/mapstore/wiki/mapStoreConfig-File)
- * [Users](https://github.com/geosolutions-it/mapstore/wiki/Users-Page)
  * [Roadmap] (https://github.com/geosolutions-it/mapstore/wiki/Roadmap)
  * [Proposals for Enhancement] (https://github.com/geosolutions-it/mapstore/wiki/Improvement-Proposals)
 
