@@ -31,7 +31,7 @@ The complete plugin configuration is:
 * `ptype`: the plugin name : `gxp_addlayer`.
 * `showCapabilitiesGrid`: If setted to true, if the WMS source has been added correctly but any layer found using the gived name, this show the MapStore's capabilities grid in order to allow to the user to select one of the available layers from the source.
 * `useEvents`: If true fire the **_ready_** event after adding a layer (default false).
-* `showReport`: If true after adding a layer or a WMS source shows a simple grid that contains info about the newly added WMS layers on source (default false).
+* `showReport`: Default to 'never'. After adding a layer or a WMS source shows a simple grid that contains info about the newly added WMS layers on source. Possible values are: 'errors' (shows a repot dialog of imported resorces only if errors occurs), 'never' (never visualize the report), 'always' (always visualize the report).
 * `directAddLayer`: If true, use the WMS url and the layer's name in order to dyrectly add a WMS into the map (**without loading capabilities and creating a new layerRecord**).
 * `id`: the plugin instance Id. More AddLayer plugins can be enabled at the same time.
 * `directAddLayerProps`: Used for the 'directAddLayer' bheavior and allow the possibility to customize the OpenLayers's options and parameters to use for the WMS layer to add.
