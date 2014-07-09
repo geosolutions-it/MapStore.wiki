@@ -181,3 +181,10 @@ You must create each custom tools for the users (or groups) on GeoStore. There a
 * User _admim_ configuration:  ```curl -u admin:admin -XPOST -H 'Content-type: text/xml' -d '<Resource><Attributes><attribute><name>owner</name><type>STRING</type><value>admin</value></attribute></Attributes><description>test</description><metadata></metadata><name>test2</name><category><name>ADMINCONFIG</name></category><store><data><![CDATA[[{"ptype":"mxp_mapmanager","loginManager":"loginTool","actionTarget":null},{"ptype":"mxp_templatemanager","loginManager":"loginTool","actionTarget":{"target":"north.tbar","index":0}},{"ptype":"mxp_usermanager","loginManager":"loginTool","actionTarget":{"target":"north.tbar","index":1}},{"ptype":"mxp_login","pluginId":"loginTool","actionTarget":{"target":"north.tbar","index":4}},{"ptype":"mxp_languageselector","actionTarget":{"target":"north.tbar","index":8}}]]]></data></store></Resource>' http://localhost:9191/geostore/rest/resources```
 
 You can change it as you need to customize the map mananager by user/user groups
+
+# Other Configurations
+Following a list of root elements of managerConfig.js elements to use: 
+
+* `"loginDataStorage" : "sessionStorage"` : keep login on refresh
+* `"locales" `: a array of the allowed locales for the application. Every element is an array composed by the code and the extended name of the language. E.g. `"locales":[["en,"English"],["de","Detush"]]`
+ 
