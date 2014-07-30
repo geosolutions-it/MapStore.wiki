@@ -1,7 +1,7 @@
 ## Needed Files
 Include in buildjs these files:
 
-* `gxp/src/script/widgets/NominatimGeocoderComboBox.js`
+* `gxp/src/script/widgets/form/NominatimGeocoderComboBox.js`
 * `gxp/src/script/plugins/NominatimGeocoder.js`
 
 ## Configuration Example
