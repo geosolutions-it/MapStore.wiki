@@ -1,7 +1,6 @@
-The Time plugin makes it possible to manage time animation (Google Earth like) inside MapStore.
-This plugin can work only accordingly the Time support for WMS GetCapabilities (i.e. inside GeoServer the Time dimension must be configured).
+The Time plugin makes it possible to manage time animation (Google Earth like) inside MapStore. This plugin can work only with the Time support for WMS GetCapabilities (i.e. inside GeoServer the Time dimension must be configured).
 
-The Time plugin dependencies are added by default to the MapStore build. 
+The Time plugin's dependencies are added by default to the MapStore build.
 
 See the buildjs.cfg about that, for OpenLayers dependencies we have:
 
