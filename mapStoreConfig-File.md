@@ -3,7 +3,7 @@
 *   `geoStoreBase`: Geostore URL (if empty http://&lt;server&gt;:&lt;port&gt;/geostore/rest/ is used)
 *   `proxy`:proxy URL
 *   `defaultLanguage`: default language code,
-
+*   `actionToolScale`: Allow to change the actions buttons dimension, possible values are: small, medium, large.
 *   `gsSources`: Sources for getCapabilities: example:
 
 	      {
