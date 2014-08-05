@@ -77,6 +77,7 @@ editing the customTools property as follows:
 A short description of the plugin properties:
  * **ptype**: plugin name
  * **customParams**: custom parameters for the print service request
+ * **printParams**: parameters for the WMS vendor options managements
  * **outputFileName**: name of the file to download
  * **printService**: url of the print service
  * **legendPanelId**: identifier of the legend panel (if defined)
