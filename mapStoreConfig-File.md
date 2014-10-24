@@ -217,7 +217,7 @@ To add an empty background to the backgrounds list, add the following configurat
        }
 
 
-### Enable loading / error icons
+### Enable loading / error icons (from 1.7)
 Using the loadingProgress flag on a wms source it is possible to show loading and error icons on layer tree nodes for layers contained in the specific source.
 
 	{
