@@ -216,21 +216,21 @@ To add an empty background to the backgrounds list, add the following configurat
             ]
        }
 
-### Configure a different background color for OL Map
-Interact directly with the CSS settings and then use a specific Theme for the OL Map inside the MapStore 
-configuration, for example:
 
-1) Define a new file named 'bg.css' in 'app\static\theme\app' which contains simply:
+### Enable loading / error icons
+Using the loadingProgress flag on a wms source it is possible to show loading and error icons on layer tree nodes for layers contained in the specific source.
 
-     div.olMap{
-	      background-color: #000000;
-     }
-
-2) Then refer this inside the MapStore configuration:
-
-
-        "map": {
-				"theme": "theme/app/bg.css",
+	{
+		"ptype": "gxp_wmssource",
+		"url": "http://localhost:8080/geoserver/ows",
+		"title": "GeoSolutions GeoServer",
+		"version":"1.1.1",
+		"layerBaseParams":{
+			"FORMAT":"image/png8",
+			"TILED":true
+		},
+		"loadingProgress": true
+	}
 
 ### Add Custom panels directly from configuration
 The `customPanels` attribute is an Array that can contain many Ext.Component configuration object that will be placed inside MapStore. 
