@@ -55,6 +55,7 @@
                              not aligned with the GWC Gridset, so tiles are not created properly).
      * `layerBaseParams`: the base params to use for each WMS GetMap request.
      * `loadingProgress`: if true, a loading spinner icon is shown on the layer tree node when the layer is loading and an error icon when one or more tiles cannot be loaded (available from version 1.7)
+     * `useCapabilities`: if false, the source doesn't use WMS capabilities to load layers data, speeding up MapStore start; to be used for layers that can be completely configured statically. Depending on the properties configured on each layer some functionalities will not be available (for example if a bbox is not given, zoom to layer will not work) (available from version 1.7)
 
 *   `proj4jsDefs`: additional proj4js Definitions example: 
 
