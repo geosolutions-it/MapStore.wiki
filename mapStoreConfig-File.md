@@ -1,4 +1,28 @@
-## Configuration Options
+## Global Configuration Options
+
+Such configuration options are common for every MapStore or MapStoreManager configuration. These options can be written ones for all setting them in the global javascript file `localConfig.js`:
+    [/static/config/common/localConfig.js](https://github.com/geosolutions-it/MapStore/blob/master/mapcomposer/app/static/config/common/localConfig.js)
+```
+var localConfig = {
+   geoStoreBase: "http://myserver.com/geostore/rest/",
+   proxy:"/http_proxy/proxy/?url=",
+   loginDataStorage : sessionStorage,
+   defaultLanguage: "en"
+};
+```
+This file will be loaded from MapStore and MapManager and the option can be used as default or overridden by the specific configuration. (e.g. geoStoreBase in localConfig will be overridden by the geoStoreBase in mapStoreConfig.js, if present).
+In a typical MapStore installation, the common configuration options can be:
+* `geoStoreBase`: GeoStore URL for the application
+* `proxy`: the proxy for X-Origin Ajax calls
+* `loginDataStorage`: local storage for authentication data. 
+* `defaultLanguage`: default languages supported by the application
+* `header` : the default header for maps and manager
+* `footer` : the default footer for maps and manager
+* `adminUrl` : the url of OpenSDI Manager
+* ...
+    
+
+## MapStore Configuration Options
 
 *   `geoStoreBase`: Geostore URL (if empty http://&lt;server&gt;:&lt;port&gt;/geostore/rest/ is used)
 *   `proxy`:proxy URL
