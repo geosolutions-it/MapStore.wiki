@@ -9,7 +9,7 @@ The plugins functionalities are based on `gxp.Tool` with the functions:
 
 The **actionTarget** and **outputTarget** properties are specific configurations for be used to put each plugin in different panels and don't link it to current layout
 
-** You can find a list of the available plugins at this page : 
+**You can find a list of the available plugins at this page** : 
 * [Manager's Available Plugins and Widgets](Map-Manager-Plugins-and-Widgets)
 
 # Panels layout
