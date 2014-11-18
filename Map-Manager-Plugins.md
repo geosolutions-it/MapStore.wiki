@@ -11,6 +11,7 @@ The **actionTarget** and **outputTarget** properties are specific configurations
 
 ** You can find a list of the available plugins at this page : 
 * [Manager's Available Plugins and Widgets](Map-Manager-Plugins-and-Widgets)
+
 # Panels layout
 
 The first thing you must know in this application is the default layout.
