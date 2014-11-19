@@ -8,6 +8,8 @@ The plugins functionalities are based on `gxp.Tool` with the functions:
 * **addOutput**: Usually called when generated buttons are pressed. It show the plugin widgets to **outputTarget** panels
 
 The **actionTarget** and **outputTarget** properties are specific configurations for be used to put each plugin in different panels and don't link it to current layout
+ Other available options common for all manager tools are : 
+* `autoOpen` run `addOutput()` method during `addActions()` method (so on tool load): **note**: if the method has not actions, the output will be added automatically, this option should run 2 times.  
 
 **You can find a list of the available plugins at this page** : 
 * [Manager's Available Plugins and Widgets](Map-Manager-Plugins-and-Widgets)
