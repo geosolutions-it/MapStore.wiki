@@ -78,7 +78,7 @@ Tobia Di Pisa:
 
 # Voting
 
-Mauro Bartolomeoli: +1:  
+Mauro Bartolomeoli:+1:  
 
 Lorenzo Natali :+1: 
 
