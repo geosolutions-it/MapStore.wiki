@@ -44,7 +44,7 @@ The static folder will usually contains:
  * **images**: folder for application image files
  * **script**: folder for application javascript files (plugins, widgets, etc.)
 
-A first prototype together with a sample application can be found here: https://github.com/mbarto/mapstore/compare/mapstore_application?expand=1
+A first prototype together with a sample application can be found here: https://github.com/mbarto/mapstore/tree/mapstore_application
 
 ### Launching a MapStore application in debug mode
 To launch a specific application in debug mode, simply launch the command (from the root MapStore folder):
