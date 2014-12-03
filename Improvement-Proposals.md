@@ -13,7 +13,7 @@ Here below you can find the list of proposals categorized by status. [Here](http
 
 ## Proposals Under Discussion
 
-* [Proposal #7: Extensions support](https://github.com/geosolutions-it/MapStore/wiki/Proposal-%237:-Extensions-Support)
+* [Proposal #7: Applications support](https://github.com/geosolutions-it/MapStore/wiki/Proposal-%237:-Applications-Support)
 
 ## Active Proposals
 
