@@ -4,7 +4,7 @@ Support MapStore Applications that are composed by a  core MapStore together wit
 
 ### Proposed By
 
-Mauro Bartolomeoli (mbarto)
+Mauro Bartolomeoli (mbarto), Tobia Di Pisa (tdipisa)
 
 ## Assigned to Release
 
