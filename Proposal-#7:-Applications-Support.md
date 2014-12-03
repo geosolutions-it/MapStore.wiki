@@ -42,7 +42,7 @@ Inside the application folder these files will be present:
  * **config.js**: RingoJS file with endpoints for the application
  * **index.js**: and other RingoJS that implement a particular endpoint for the application
  * **buildjs.cfg**: js build file, including custom plugins and needed standard ones
- * **templates/<template>.html**: one or more custom template for the application
+ * **templates/app_template.html**: one or more custom template for the application
  * **static**: container folder for the static custom stuff (plugins, widgets, config files, css, images)
 
 The static folder will usually contains:
@@ -51,6 +51,23 @@ The static folder will usually contains:
  * **images**: folder for application image files
  * **script**: folder for application javascript files (plugins, widgets, etc.)
 
+### Launching a MapStore application in debug mode
+To launch a specific application in debug mode, simply launch the command (from the root MapStore folder):
+
+```no-highlight
+ant debug -Dapplication=application_name
+```
+
+The application_name is the name of the folder containing the application files.
+
+### Building a MapStore application
+To build a specific application war, simply launch the command (from the root MapStore folder):
+
+```no-highlight
+ant war -Dapplication=application_name
+```
+
+The application_name is the name of the folder containing the application files.
 
 # Feedback
 
