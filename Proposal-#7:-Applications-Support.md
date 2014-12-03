@@ -72,6 +72,9 @@ Tobia Di Pisa:
 - Why we need the config.js file? We can't manage this internally in MapStore (i.e. defining an external templates configuration that can be used inside the core config.js)?
 - I think that the buildjs.cfg should override single dependency blocks.
 
+Mauro Bartolomeoli:
+ I am going to investigate if both requests (that make sense) are quite simple to implement for a first release.
+
 # Backwards Compatibility
 
 
