@@ -2,13 +2,6 @@
 
 Support MapStore Applications that are composed by a  core MapStore together with custom plugins and templates, without the need to create a MapStore branch.
 
-* Overview
-* Motivation
-* Proposal
-* Feedback
-* Backwards Compatibility
-* Voting
-
 ### Proposed By
 
 Mauro Bartolomeoli (mbarto)
@@ -80,6 +73,9 @@ This section should contain feedback provided by members who may have a problem 
 # Voting
 
 Mauro Bartolomeoli: +1  
+
 Lorenzo Natali: 
+
 Lorenzo Pini: 
+
 Tobia Di Pisa:
