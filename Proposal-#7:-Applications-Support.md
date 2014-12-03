@@ -76,7 +76,7 @@ This section should contain feedback provided by members who may have a problem 
 
 Mauro Bartolomeoli: +1  
 
-Lorenzo Natali: 
+Lorenzo Natali :+1: 
 
 Lorenzo Pini: 
 
