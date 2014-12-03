@@ -68,16 +68,20 @@ The application_name is the name of the folder containing the application files.
 
 This section should contain feedback provided by members who may have a problem with the proposal.
 
+Tobia Di Pisa:
+- Why we need the config.js file? We can't manage this internally in MapStore (i.e. defining an external templates configuration that can be used inside the core config.js)?
+- I think that the buildjs.cfg should override single dependency blocks.
+
 # Backwards Compatibility
 
 
 
 # Voting
 
-Mauro Bartolomeoli: +1  
+Mauro Bartolomeoli: +1:  
 
 Lorenzo Natali :+1: 
 
 Lorenzo Pini: 
 
-Tobia Di Pisa:
+Tobia Di Pisa:+1:
