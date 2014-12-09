@@ -22,7 +22,7 @@ You can configure it adding this plugin with this configuration:
         "fileDocURL": "my_startup_page.html",
         "actionTarget":{
              "target": "north.tbar",
-             "index": 3
+             "index": 6
             }
 
     }
@@ -32,11 +32,5 @@ The basic parameters are:
 
 * **fileDocURL**: The URL of the window content ( if present the window will display an iframe)
 * **description** if fileDocURL is null, this configuration string will contain the html to display in the window.
+* **showOnStartup** Display the window on startup.
 
-Also you can change this parameters to allow the categories creation without prompt:
-
-* **tpl**: template for the category view on the left
-* **attributeFields** Array of Extjs form fields definitions for additional attributes for the resources. The attributes present in the resources will be automatically detected, but if you want to force the creation on these attributes, add the fields configuration to this array.
-* **buttonText**: the text to show for the actionButton and tab title
-* **iconCls**: Icon class for the actionbar and the tab
-* **leftPanelWidth**: Ask user admin credentials for categories initializing. Default it's true.
