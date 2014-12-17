@@ -4,7 +4,7 @@ The Static Page plugin provides a static HTML based section which allows adminis
      
         plugins/StaticPage.js
 
-2. Below a possible configuration of the Styler plugin to use in your MapStore configuration:
+2. Below a possible configuration of the Static Page plugin to use in your MapStore configuration:
 
 		{
 			"ptype": "gxp_staticpage",
