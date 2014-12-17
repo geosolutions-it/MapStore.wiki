@@ -51,6 +51,7 @@ If this property is present and set to true it enables the possibility to save t
 * [Advanced Snapping Agent](https://github.com/geosolutions-it/MapStore/wiki/AdvancedSnappingAgent)
 * [Resource Status](https://github.com/geosolutions-it/MapStore/wiki/ResourceStatus-Plugin)
 * [Time Plugin](https://github.com/geosolutions-it/MapStore/wiki/Time-Plugin)
+* [Static Page Plugin](https://github.com/geosolutions-it/MapStore/wiki/Static-Page-Plugin)
 
 ## Widgets
 * [Context Switcher](https://github.com/geosolutions-it/mapstore/wiki/Context-Switcher)
