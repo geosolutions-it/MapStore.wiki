@@ -133,3 +133,61 @@ These are the requirements for flows configuration:
  * the **EventConsumerConfiguration** section needs to contain a **listenerId** for a **LoggingProgressListener**; the LoggingProgressListener has to be referenced **only** by EventConsumerConfiguration so that it can track global progress / task
  * each **ActionConfiguration** section needs to contain a **listenerId** for a **LoggingProgressListener**; the LoggingProgressListener has to be referenced **only** by that ActionConfiguration so that it can track the action progress / task
  * the **EventConsumerConfiguration** and each **ActionConfiguration** needs to contain a **listenerId** for a **CumulatingProgressListener**; the same CumulatingProgressListener has to be shared by all the sections (global and actions)
+
+### Example GeoBatch Flow
+```
+<FlowConfiguration>
+
+    <id>flow_id</id>
+    ...
+
+    <EventConsumerConfiguration>
+
+        <listenerId>ConsumerLogger0</listenerId>
+        <listenerId>Cumulator</listenerId>
+
+        <Action1Configuration>
+            <listenerConfigurations/>
+            
+            <!-- Listeners -->
+            <listenerId>ConsumerLogger1</listenerId>
+            <listenerId>Cumulator</listenerId>
+        </Action1Configuration>
+ 
+        <Action2Configuration>
+            <listenerConfigurations/>
+            
+            <!-- Listeners -->
+            <listenerId>ConsumerLogger2</listenerId>
+            <listenerId>Cumulator</listenerId>
+        </Action2Configuration>
+
+    </EventConsumerConfiguration>
+
+
+    <ListenerConfigurations>
+        <LoggingProgressListener>
+            <serviceID>loggingListenerService</serviceID>
+            <id>ConsumerLogger0</id>
+            <loggerName>it.geosolutions.ConsLogger</loggerName>
+        </LoggingProgressListener>
+        <LoggingProgressListener>
+            <serviceID>loggingListenerService</serviceID>
+            <id>ConsumerLogger1</id>
+            <loggerName>it.geosolutions.ConsLogger</loggerName>
+        </LoggingProgressListener>
+        <LoggingProgressListener>
+            <serviceID>loggingListenerService</serviceID>
+            <id>ConsumerLogger2</id>
+            <loggerName>it.geosolutions.ConsLogger</loggerName>
+        </LoggingProgressListener>
+        
+        <CumulatingProgressListener>
+            <serviceID>cumulatingListenerService</serviceID>
+            <id>Cumulator</id>
+	    <appendToListenerForwarder>true</appendToListenerForwarder>
+        </CumulatingProgressListener>
+    </ListenerConfigurations>
+
+</FlowConfiguration>
+```
