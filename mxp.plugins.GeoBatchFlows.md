@@ -59,3 +59,67 @@ The basic parameters are:
 * **forceOrder**: if true forces the order of flows in the left panel to be sorted according to **order** attributes in flows configuration in the **runConfigs** section
 * **consumersPlugins**: custom plugins list for the runs grid
 * **autoOpen** if true the panel will be shown on startup.
+* **runConfigs** list of configuration objects for the single flows (explained in detail in the next section).
+
+# Flows Configuration
+Each flow needs to be configured in the **runConfigs** section of the plugin configuration.
+
+The exact configuration parameters depend on the flow type.
+
+Each flow type is implemented by a different ExtJS plugin (xtype).
+
+Some default plugins are present in standard MapStore, others can be implemented for specific usage.
+
+The list of standard flow types is:
+ * **geobatch_run_local**: this flow type doesn't require any input from the user, the flow is started using an empty *geobatch.run* file
+ * **geobatch_run_local_form**: this flow type allows the user to choose a file from a preconfigured folder (using a file manager widget) or upload a new one to be submitted to GeoBatch as the flow input
+
+## Global Configuration Notes
+Each flow needs a configuration block inside the **runConfigs** section.
+
+The block needs to have the GeoBatch flow id as a key (the name of the flow configuration XML file), so that the configuration is automatically matched with the corresponding GeoBatch flow.
+
+Some configuration properties are mandatory for any flow type.
+
+```
+    "runConfigs": {
+        "flow_id":{
+            "xtype": "...",
+            "order": 1
+        }
+    }
+```
+ * **xtype**: widget implementing the flow input form and starting it
+ * **order**: optional number indicating the order of the flow in the list (if the **forceOrder** option is true)
+
+## Example Configuration for geobatch_run_local
+```
+    "runConfigs": {
+        "flow_id":{
+            "xtype": "geobatch_run_local",
+            "order": 1
+        }
+    }
+```
+
+## Example Configuration for geobatch_run_local_form
+
+PS. **MapStore and GeoBatch application needs to share a folder for file uploading and ingestion**
+
+geobatch_run_local_form uses a simplified file manager plugin internally, to show files to be ingested and allow the upload of new files. Each flow can use a different folder so that files are logically organized.
+
+```
+    "runConfigs": {
+        "flow_id":{
+            "xtype": "geobatch_run_local_form",
+            "baseDir": "/geobatch/upload/folder",
+            "fileRegex": "\\.zip$",
+            "path":"/folder",
+            "order": 1
+        }
+    }
+```
+These additional configuration properties are needed:
+ * **baseDir**: absolute path of a server folder where the uploaded file will be copied for ingestion (needs to be shared between the MapStore application and GeoBatch application)
+ * **fileRegex**: Regular Expression filter for files to be shown for ingestion by the file manager
+ * **path**: sub path of the file manager root from which the user will choose a file to ingest
