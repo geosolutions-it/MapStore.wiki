@@ -24,7 +24,7 @@ On the right, a grid shows the list of runs for the currently selected flow, wit
 
 The plugin is quite complex and can require a detailed configuration of the flows.
 
-# Basic Configuration
+### Basic Configuration
 
 You can configure it adding this plugin with this configuration:
 
@@ -61,7 +61,7 @@ The basic parameters are:
 * **autoOpen** if true the panel will be shown on startup.
 * **runConfigs** list of configuration objects for the single flows (explained in detail in the next section).
 
-# Flows Configuration
+### Flows Configuration
 Each flow needs to be configured in the **runConfigs** section of the plugin configuration.
 
 The exact configuration parameters depend on the flow type.
@@ -92,7 +92,7 @@ Some configuration properties are mandatory for any flow type.
  * **xtype**: widget implementing the flow input form and starting it
  * **order**: optional number indicating the order of the flow in the list (if the **forceOrder** option is true)
 
-## Example Configuration for geobatch_run_local
+#### Example Configuration for geobatch_run_local
 ```
     "runConfigs": {
         "flow_id":{
@@ -102,7 +102,7 @@ Some configuration properties are mandatory for any flow type.
     }
 ```
 
-## Example Configuration for geobatch_run_local_form
+#### Example Configuration for geobatch_run_local_form
 
 PS. **MapStore and GeoBatch application needs to share a folder for file uploading and ingestion**
 
