@@ -24,7 +24,7 @@ On the right, a grid shows the list of runs for the currently selected flow, wit
 
 The plugin is quite complex and can require a detailed configuration of the flows.
 
-### Basic Configuration
+## Basic Configuration
 
 You can configure it adding this plugin with this configuration:
 
@@ -74,7 +74,7 @@ The list of standard flow types is:
  * **geobatch_run_local**: this flow type doesn't require any input from the user, the flow is started using an empty *geobatch.run* file
  * **geobatch_run_local_form**: this flow type allows the user to choose a file from a preconfigured folder (using a file manager widget) or upload a new one to be submitted to GeoBatch as the flow input
 
-## Global Configuration Notes
+#### Global Configuration Notes
 Each flow needs a configuration block inside the **runConfigs** section.
 
 The block needs to have the GeoBatch flow id as a key (the name of the flow configuration XML file), so that the configuration is automatically matched with the corresponding GeoBatch flow.
@@ -123,3 +123,13 @@ These additional configuration properties are needed:
  * **baseDir**: absolute path of a server folder where the uploaded file will be copied for ingestion (needs to be shared between the MapStore application and GeoBatch application)
  * **fileRegex**: Regular Expression filter for files to be shown for ingestion by the file manager
  * **path**: sub path of the file manager root from which the user will choose a file to ingest
+
+## GeoBatch Flows Configuration
+To enable a correct progress / task visualizzation for flow instances, GeoBatch flows need to be configured accordingly.
+
+Moreover a recent version of GeoBatch (from the master branch) has to be used.
+
+These are the requirements for flows configuration:
+ * the **EventConsumerConfiguration** section needs to contain a **listenerId** for a **LoggingProgressListener**; the LoggingProgressListener has to be referenced **only** by EventConsumerConfiguration so that it can track global progress / task
+ * each **ActionConfiguration** section needs to contain a **listenerId** for a **LoggingProgressListener**; the LoggingProgressListener has to be referenced **only** by that ActionConfiguration so that it can track the action progress / task
+ * the **EventConsumerConfiguration** and each **ActionConfiguration** needs to contain a **listenerId** for a **CumulatingProgressListener**; the same CumulatingProgressListener has to be shared by all the sections (global and actions)
