@@ -133,6 +133,7 @@ These are the requirements for flows configuration:
  * the **EventConsumerConfiguration** section needs to contain a **listenerId** for a **LoggingProgressListener**; the LoggingProgressListener has to be referenced **only** by EventConsumerConfiguration so that it can track global progress / task
  * each **ActionConfiguration** section needs to contain a **listenerId** for a **LoggingProgressListener**; the LoggingProgressListener has to be referenced **only** by that ActionConfiguration so that it can track the action progress / task
  * the **EventConsumerConfiguration** and each **ActionConfiguration** needs to contain a **listenerId** for a **CumulatingProgressListener**; the same CumulatingProgressListener has to be shared by all the sections (global and actions)
+ * the **CumulatingProgressListener** needs to have the **appendToListenerForwarder** property set to true
 
 ### Example GeoBatch Flow
 ```
