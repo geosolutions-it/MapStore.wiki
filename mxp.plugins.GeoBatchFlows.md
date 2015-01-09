@@ -16,6 +16,8 @@ and their dependencies
 
 This plugin adds a new admin panel to start and manage GeoBatch ingestion flows. 
 
+GeoStore is used to archive completed flows.
+
 The panel contains a list of available flows on the left, with the ability to start a new run for one of them.
 
 On the right, a grid shows the list of runs for the currently selected flow, with the ability to choose between **Active** and **Archived** runs.
@@ -50,6 +52,10 @@ You can configure it adding this plugin with this configuration:
 
 The basic parameters are:
 
-* **fileDocURL**: The URL of the window content ( if present the window will display an iframe)
-* **description** if fileDocURL is null, this configuration string will contain the html to display in the window.
-* **showOnStartup** Display the window on startup.
+* **geoBatchRestURL**: The URL of the GeoBatch rest service
+* **geoStoreRestURL**: The URL of the GeoStore rest service (used for runs archival)
+* **skipFlowsNotInRunConfigs** if true, only flows configured in the runConfigs section will be shown on the flows (left) panel, if false all the flows available in GeoBatch will be shown.
+* **showConsumersDetails**: if true enables a detail collapsable panel on each run row (in the right panel); this detail panel will show progress and info for each flow action, in addition to global progress and info
+* **forceOrder**: if true forces the order of flows in the left panel to be sorted according to **order** attributes in flows configuration in the **runConfigs** section
+* **consumersPlugins**: custom plugins list for the runs grid
+* **autoOpen** if true the panel will be shown on startup.
