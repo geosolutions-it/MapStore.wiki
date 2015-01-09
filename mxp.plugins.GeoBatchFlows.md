@@ -16,25 +16,35 @@ and their dependencies
 
 This plugin adds a new admin panel to start and manage GeoBatch ingestion flows. 
 
-The panel contains a list of available flows on the left, with the ability to start a new instance for one of them.
+The panel contains a list of available flows on the left, with the ability to start a new run for one of them.
 
 On the right, a grid shows the list of runs for the currently selected flow, with the ability to choose between **Active** and **Archived** runs.
 
-# Configuration Example
+The plugin is quite complex and can require a detailed configuration of the flows.
+
+# Basic Configuration
 
 You can configure it adding this plugin with this configuration:
 
 ```
-    { 
-        "ptype": "mxp_help",
-        "text":"Help", 
-        "title":"Help Window",
-        "fileDocURL": "my_startup_page.html",
-        "actionTarget":{
-             "target": "north.tbar",
-             "index": 6
-            }
-
+    {
+         "ptype": "mxp_geobatch_flows",
+         "geoBatchRestURL":"http://localhost:9000/geobatch/rest/",
+         "geoStoreRestURL":"http://localhost:8082/geostore/rest/",
+         "skipFlowsNotInRunConfigs": true,
+         "showConsumersDetails": true,
+         "forceOrder": true,
+         "consumersPlugins": [
+            ...
+         ],
+         "autoOpen": true,
+         "runConfigs": {
+            ...
+         },
+         "actionTarget":{
+           "target": "north.tbar",
+           "index": 2
+         }
     }
 ```
 
