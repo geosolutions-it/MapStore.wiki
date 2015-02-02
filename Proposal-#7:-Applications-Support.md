@@ -75,6 +75,15 @@ Tobia Di Pisa:
 Mauro Bartolomeoli:
  I am going to investigate if both requests (that make sense) are quite simple to implement for a first release.
 
+Lorenzo Pini:  
+  The static files loading order can be changed from "MapStore first" to "Application first".  
+For example, the application may want to override some original files with others with the same name.  
+To enable this behaviour, the config.js of the application must be modified to check for static files into the application folder first:
+```no-highlight
+middleware.unshift(require("ringo/middleware/static").middleware({base: module.resolve("static")}));
+```
+Note the "unshift" instead of the "push"
+
 # Backwards Compatibility
 
 
