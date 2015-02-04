@@ -9,7 +9,7 @@ The complete plugin configuration is:
 			"ptype": "gxp_addlayer",
 			"showCapabilitiesGrid": true,
 			"useEvents": false,
-			"showReport": false,
+			"showReport": "never",
 			"directAddLayer": false,
 			"id": "addlayer",
             "directAddLayerProps":{
