@@ -20,6 +20,7 @@ The configuration is the same of WMSGetFeatureInfo:
  * **actionTarget**: _Object_ - info about where to place the tool
   * **target** _String_ - the id of the component (default: `paneltbar`)
   * **index** _int_  - the position inside the target component.
+  * **regex** _String_  - A regular expression to evaluate the server response, if matched, the content is displayed
 
 
 Example (information displayed in a **Popup**):
@@ -36,7 +37,8 @@ Example (information displayed in a **Popup**):
         "actionTarget":{
             "target":"paneltbar",
             "index":20
-        }
+        },
+        "regex":"<table[^>]*>([\\s\\S]*)<\\/table>"
     }
 ```
 
