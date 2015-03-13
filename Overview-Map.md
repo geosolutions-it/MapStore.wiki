@@ -7,6 +7,7 @@ The most complete configuration of this tool is:
 
     {
 	    "ptype": "gxp_overviewmap",
+            "maximized": true,
 	    "layers": [{
 		"wmsserver":"http://localhost:8080/geoserver/wms",
 		"title":"States",
