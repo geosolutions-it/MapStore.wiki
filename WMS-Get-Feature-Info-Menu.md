@@ -21,6 +21,8 @@ The configuration is the same of WMSGetFeatureInfo:
   * **target** _String_ - the id of the component (default: `paneltbar`)
   * **index** _int_  - the position inside the target component.
   * **regex** _String_  - A regular expression to evaluate the server response, if matched, the content is displayed
+ * **infoAction** _String_ - `click` ,  `hover`, `all` (default to `all`), select wich tools will be available in the menu  
+ * **paginate** _Boolean_ - `true` or  `false` (default to `false`) Enable the pagination inside the WMSGetFeatureInfo window  
 
 
 Example (information displayed in a **Popup**):
