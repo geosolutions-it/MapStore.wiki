@@ -144,7 +144,9 @@ In a typical MapStore installation, the common configuration options can be:
 
 This configuration will change the extent of the default plugin (first config) and will add another one,using the `forceMultiple` attribute, with the default values instead.
 
-* `portalConfig`: Optional configuration to override gxp Viewer configuration. See [here ](https://github.com/geosolutions-it/mapstore/wiki/Developers-Page) for more details.
+* `portalConfig`: Optional configuration to override gxp Viewer configuration.  
+The configuration can be any configuration for [Ext.Panel](http://docs.sencha.com/extjs/3.4.0/#!/api/Ext.Panel) or [Ext.Viewport](http://docs.sencha.com/extjs/3.4.0/#!/api/Ext.Viewport).  
+See [here ](https://github.com/geosolutions-it/mapstore/wiki/Developers-Page) for more details.
 
 * `customPanels`: Optional Array of `Ext.Panel` configurations. If present allows to introduce additional panels to the viewport.
 
