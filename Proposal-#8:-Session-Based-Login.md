@@ -43,6 +43,9 @@ Common functionality of GeoStoreLogin and SessionLogin will be refactored to a b
 ## General cleanup
 Authentication headers and tokens handling will be cleaned up in related modules / plugins to make it consistent with different use cases.
 
+# Future work
+Currently MapManager will not be improved. A separate proposal / pull request will be needed.
+
 # Feedback
 
 This section should contain feedback provided by members who may have a problem with the proposal.
