@@ -27,61 +27,36 @@ The session token could also be used for GeoServer authkey authentication.
 # Proposal
 
 ## SessionLogin plugin
-A new plugin will be implemented.
-This plugin will implement login / logout operations through the OpenSDI session service.
-Upon login the session token will be stored into the application userDetails object.
-The token will be used to authenticate following OpenSDI / GeoStore requests.
-The token will be recognized by WMSSource as an authkey for GeoServer authentication.
+A new plugin will be implemented. This plugin will implement login / logout operations through the OpenSDI session service. These are the main behaviours of the plugin:
+ * Upon login the session token will be stored into the application userDetails object.
+ * The token will be used to authenticate following OpenSDI / GeoStore requests.
+ * The token will be recognized by WMSSource as an authkey for GeoServer authentication.
+ * Sessions expiration can be configured
+ * A checkSession method can be called to refresh the current session or validate it's not expired
 
+## Session template
+A new template, similar to loginpage, will be implemented. This template will use the SessionLogin plugin to login and implement periodic session refresh.
 
-### Launching a MapStore application in debug mode
-To launch a specific application in debug mode, simply launch the command (from the root MapStore folder):
+## GeoStoreLogin refactoring
+Common functionality of GeoStoreLogin and SessionLogin will be refactored to a base (abstract) class.
 
-```no-highlight
-ant debug -Dapplication=application_name
-```
-
-The application_name is the name of the folder containing the application files.
-
-### Building a MapStore application
-To build a specific application war, simply launch the command (from the root MapStore folder):
-
-```no-highlight
-ant war -Dapplication=application_name
-```
-
-The application_name is the name of the folder containing the application files.
+## General cleanup
+Authentication headers and tokens handling will be cleaned up in related modules / plugins to make it consistent with different use cases.
 
 # Feedback
 
 This section should contain feedback provided by members who may have a problem with the proposal.
 
-Tobia Di Pisa:
-- Why we need the config.js file? We can't manage this internally in MapStore (i.e. defining an external templates configuration that can be used inside the core config.js)?
-- I think that the buildjs.cfg should overrides single dependency blocks.
-
-Mauro Bartolomeoli:
- I am going to investigate if both requests (that make sense) are quite simple to implement for a first release.
-
-Lorenzo Pini:  
-  The static files loading order can be changed from "MapStore first" to "Application first".  
-For example, the application may want to override some original files with others with the same name.  
-To enable this behaviour, the config.js of the application must be modified to check for static files into the application folder first:
-```no-highlight
-middleware.unshift(require("ringo/middleware/static").middleware({base: module.resolve("static")}));
-```
-Note the "unshift" instead of the "push"
-
 # Backwards Compatibility
 
-
+Latest GeoStore / OpenSDI are needed for session login / logout. Some custom applications could need some fixes due to the refactoring / cleanup.
 
 # Voting
 
 Mauro Bartolomeoli:+1:  
 
-Lorenzo Natali :+1: 
+Lorenzo Natali :
 
-Lorenzo Pini: :+1:
+Lorenzo Pini: :
 
-Tobia Di Pisa:+1:
+Tobia Di Pisa:
