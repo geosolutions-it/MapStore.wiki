@@ -22,7 +22,9 @@ The configuration is the same of WMSGetFeatureInfo:
   * **index** _int_  - the position inside the target component.
   * **regex** _String_  - A regular expression to evaluate the server response, if matched, the content is displayed
  * **infoAction** _String_ - `click` ,  `hover`, `all` (default to `all`), select wich tools will be available in the menu  
- * **paginate** _Boolean_ - `true` or  `false` (default to `false`) Enable the pagination inside the WMSGetFeatureInfo window  
+ * **paginate** _Boolean_ - `true` or  `false` (default to `false`) Enable the pagination inside the WMSGetFeatureInfo window 
+ * **outputGridConfig** _Object_ - Allow the customization of the grid format, adding custom rows with a template, changing display name of the properties, hide some other properties. 
+
 
 
 Example (information displayed in a **Popup**):
@@ -78,6 +80,20 @@ Example (information displayed in a **Panel**):
         }
     ]
 
+### Customize grid format to display custom fields, hide and display them
+ 
+It's possible to configure WMSGetFeatureInfoMenu with outputGridConfig param.
+Example:
+```
+"outputGridConfig":{
+"workspace:layer":{ //layer name
+"ignoreFields":["track_dir","orbit"], 
+"propertyNames":{"location_":"location"}, //header
+"extraFields":{"link":"<a href='http://www.geo-solutions.it/'>{location_}</a>"} 
+}
+}
+```
+extraFields has a name and a template, template will recive feature.attributes as data.
 
 
      
