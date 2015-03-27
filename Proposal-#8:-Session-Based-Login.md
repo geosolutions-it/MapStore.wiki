@@ -50,6 +50,11 @@ Currently MapManager will not be improved. A separate proposal / pull request wi
 
 This section should contain feedback provided by members who may have a problem with the proposal.
 
+Tobia Di Pisa: Consider that the code which assigns the authparam string name to the WMSSource
+I think should not be removed. This is used in order to manage at the same time multiple
+authParams from different providers and is currently set by the GeoStoreLogin (or other custom Login tool)
+into the userDetails information. 
+
 # Backwards Compatibility
 
 Latest GeoStore / OpenSDI are needed for session login / logout. Some custom applications could need some fixes due to the refactoring / cleanup.
