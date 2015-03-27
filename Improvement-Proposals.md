@@ -12,8 +12,7 @@ The goal is force developers to communicate over the intent to develop new featu
 Here below you can find the list of proposals categorized by status. [Here](https://github.com/geosolutions-it/mapstore/wiki/Proposal-Template) you can find the proposal template page.
 
 ## Proposals Under Discussion
-
-* [Proposal #7: Applications support](https://github.com/geosolutions-it/MapStore/wiki/Proposal-%237:-Applications-Support)
+* [Proposal #8: Session based logins](https://github.com/geosolutions-it/MapStore/wiki/Proposal-%238:-Session-Based-Login)
 
 ## Active Proposals
 
@@ -26,5 +25,6 @@ Here below you can find the list of proposals categorized by status. [Here](http
 * [Proposal #4: Basic MapStore Templating System](https://github.com/geosolutions-it/MapStore/wiki/Proposal-%234:-Basic-MapStore-Templating-System)
 * [Proposal #5: Geocoder based on WFS spatial selectors](https://github.com/geosolutions-it/MapStore/wiki/Proposal-%235:-Geocoder-based-on-WFS-spatial-selectors)
 * [Proposal #6: WFS based Reverse Geocoder and Location Panel](https://github.com/geosolutions-it/MapStore/wiki/Proposal-%236:-WFS-based-Reverse-Geocoder-and-Location-Panel)
+* [Proposal #7: Applications support](https://github.com/geosolutions-it/MapStore/wiki/Proposal-%237:-Applications-Support)
 
 ## Deferred and/or Rejected Proposals
