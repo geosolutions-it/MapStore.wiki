@@ -86,11 +86,11 @@ It's possible to configure WMSGetFeatureInfoMenu with outputGridConfig param.
 Example:
 ```
 "outputGridConfig":{
-"workspace:layer":{ //layer name
-"ignoreFields":["track_dir","orbit"], 
-"propertyNames":{"location_":"location"}, //header
-"extraFields":{"link":"<a href='http://www.geo-solutions.it/'>{location_}</a>"} 
-}
+    "workspace:layer":{ //layer name
+      "ignoreFields":["track_dir","orbit"], 
+      "propertyNames":{"location_":"location"}, //header
+      "extraFields":{"link":"<a href='http://www.geo-solutions.it/'>{location_}</a>"} 
+    }
 }
 ```
 extraFields has a name and a template, template will recive feature.attributes as data.
