@@ -2,16 +2,16 @@ This plugin allows the interaction with the 'gs:Download' WPS process in GeoServ
 
 1. Configure the layer (you can load the layer inside the directly from the layer tree's contextual menu).
 2. Configure the output data format (you can specify from the MapStore's configuration the list of the available format in GeoServer that can be used for involved data to download).
-3. Provide a spatial selection (as spatial filter for data) with the possibility to choise: the output SRS, geometry filter, geometry buffer, cut mode.
+3. Provide a spatial selection (as spatial filter for data) with the possibility to chose: the output SRS, geometry filter, geometry buffer, cut mode.
 4. For vector data you can also specify an alphanumeric filter through attributes (the autocomplete functionality is available if you want as usual in MapStore).
 
-Download executions are summarized inside a grid panel where you can monitor the status or the progress update of the process, check the process idendifier and obioviusly see exception alerts or retrieve the result.
+The Download executions are summarized inside a grid panel where you can monitor the status or the progress update of the process, check the process idendifier and obioviusly see exception alerts or retrieve the result.
 
-An useful tool inside the form allow the user to load previous downloads simply specifiyng the process execution identifier.
+An useful tool inside the form allows the user to load previous downloads simply specifying the process execution identifier.
 
 ## **Configuration**
 
-The complete plugin configuration is:
+This tool requires as dependency the Feature Manager plugin (this is used for vector alphanumeric filters). The complete plugin configuration is:
 
                 {
 			"ptype": "gxp_download",
@@ -21,7 +21,6 @@ The complete plugin configuration is:
 			"id": "download",
 			"layersFromAllCapabilities": false,
 			"outputTarget": "west",
-                        "wpsUrl": "http://localhost/geoserver/ows?service=WPS",
 			"sridLinkTpl": "http://spatialreference.org/ref/#AUTH#/#SRID#/",
 			"autoComplete": {
 				"sources": ["##existing source name in mapstore##"],
@@ -54,6 +53,14 @@ The complete plugin configuration is:
 			]
 		}
 
+* `readOnlyLayerSelection`: Default to false that means the layers selection combo is read-only. If true allows to enter the layer name in order to filter the list of the available layer names using the provided string.
+* `removePreviousLayerOnSelection`: Remove the previous selected layer from this tool if exists.
+* `layersFromAllCapabilities`: Allows the layers selection from all the loaded sources of type 'gxp_wmssource' (this refers the layer selection combo box). By default allows only the overlays (in layetree) can be selected
+* `sridLinkTpl`: The base url to use to getting information about a selected CRS.
+* `autoComplete`: The MapStore standard autocomplete configuration.
+* `formats`: The list of available formats to use for the download (bot for vector and raster).
+* `targetCSR`: The list of available SRS to use for the download.
+
 In order to enable the action link from the layer tree, use the configuration below:
 
                 {
@@ -62,4 +69,4 @@ In order to enable the action link from the layer tree, use the configuration be
 			"actionTarget": ["layertree.contextMenu"]
 		}
 
-  
+* `downloadTool`: The ID of the download tool to refere.
