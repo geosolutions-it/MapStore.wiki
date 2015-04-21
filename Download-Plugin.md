@@ -44,7 +44,7 @@ This tool requires as dependency the Feature Manager plugin (this is used for ve
 				["EPSG:26713", "EPSG:26713", "epsg", "26713"],
 				["EPSG:25832", "EPSG:25832", "epsg", "25832"],
 				["EPSG:32632", "EPSG:32632", "epsg", "32632"],
-                                ["EPSG:3034",  "EPSG:3034", "epsg", "3034"],
+                ["EPSG:3034",  "EPSG:3034", "epsg", "3034"],
 				["EPSG:3035",  "EPSG:3035", "epsg", "3035"],
 				["EPSG:3416",  "EPSG:3416", "epsg", "3416"],
 				["EPSG:4258",  "EPSG:4258", "epsg", "4258"],
