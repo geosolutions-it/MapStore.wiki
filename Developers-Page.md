@@ -25,6 +25,7 @@ If this property is present and set to true it enables the possibility to save t
 * [AddLayer Plugin](https://github.com/geosolutions-it/MapStore/wiki/AddLayer-plugin)
 * [Advanced Snapping Agent](https://github.com/geosolutions-it/MapStore/wiki/AdvancedSnappingAgent)
 * [Custom Geocoder based on WFS](https://github.com/geosolutions-it/MapStore/wiki/Custom-Geocoder-based-on-WFS)
+* [Download Plugin](https://github.com/geosolutions-it/MapStore/wiki/Download-Plugin)
 * [Feature Grid](https://github.com/geosolutions-it/mapstore/wiki/Feature-Grid-Plugin)
 * [Geolocate](https://github.com/geosolutions-it/mapstore/wiki/Geolocate-Plugin)
 * [Geo Location Menu](https://github.com/geosolutions-it/mapstore/wiki/GeoLocationMenu)
@@ -50,7 +51,7 @@ If this property is present and set to true it enables the possibility to save t
 * [WMS GetFeature Info] (https://github.com/geosolutions-it/mapstore/wiki/WMS-Get-Feature-Info)
 * [WMS GetFeature Info Menu] (https://github.com/geosolutions-it/mapstore/wiki/WMS-Get-Feature-Info-Menu)
 * [WPS Manager](https://github.com/geosolutions-it/mapstore/wiki/WPS-Manager)
-* [ZoomBox Plugin](https://github.com/geosolutions-it/MapStore/wiki/ZoomBox-Plugin)  
+* [ZoomBox Plugin](https://github.com/geosolutions-it/MapStore/wiki/ZoomBox-Plugin)
 
 ## Widgets
 * [Context Switcher](https://github.com/geosolutions-it/mapstore/wiki/Context-Switcher)
