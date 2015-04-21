@@ -10,7 +10,7 @@ In order to use this plugin you need to include this files in the build.cfg:
 
 This plugin allow to list the GWC layers on a GeoServer instance and to truncate them. 
 
-# Configuration Example
+## Configuration Example
 
 You can configure it adding this plugin with this configuration:
 
@@ -22,7 +22,6 @@ You can configure it adding this plugin with this configuration:
              "target": "north.tbar",
              "index": 4
             }
-
     }
 ```
 
