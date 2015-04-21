@@ -15,7 +15,7 @@ This tool requires as dependency the Feature Manager plugin (this is used for ve
 
          {
 			"ptype": "gxp_download",
-                        "featureManager": "featuremanager",
+            "featureManager": "featuremanager",
 			"readOnlyLayerSelection": false,
 			"removePreviousLayerOnSelection": false,
 			"id": "download",
