@@ -10,6 +10,7 @@
 * [mxp.plugins.ResourceEditor](mxp.plugins.ResourceEditor) 
 * [mxp.plugins.HelpButton](mxp.plugins.HelpButton) 
 * [mxp.plugins.GeoBatchFlows](mxp.plugins.GeoBatchFlows) 
+* [mxp.plugins.GWCTileCacheManage](mxp.plugins.GWCTileCacheManage)
 
 ## Map Manager Widgets
 * [mxp.widgets.GeoStoreCategoryManager](mxp.widgets.GeoStoreCategoryManager)
