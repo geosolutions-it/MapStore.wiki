@@ -13,7 +13,7 @@ An useful tool inside the form allows the user to load previous downloads simply
 
 This tool requires as dependency the Feature Manager plugin (this is used for vector alphanumeric filters). The complete plugin configuration is:
 
-                {
+         {
 			"ptype": "gxp_download",
                         "featureManager": "featuremanager",
 			"readOnlyLayerSelection": false,
@@ -63,7 +63,7 @@ This tool requires as dependency the Feature Manager plugin (this is used for ve
 
 In order to enable the action link from the layer tree, use the configuration below:
 
-                {
+        {
 			"ptype":"gxp_downloadtoolaction",
 			"downloadTool": "download",
 			"actionTarget": ["layertree.contextMenu"]
