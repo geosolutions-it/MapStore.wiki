@@ -36,7 +36,7 @@ The complete plugin configuration is:
 * `id`: the plugin instance Id. More AddLayer plugins can be enabled at the same time.
 * `directAddLayerProps`: Used for the 'directAddLayer' bheavior and allow the possibility to customize the OpenLayers's options and parameters to use for the WMS layer to add.
 
-The method to use in order to add a new layer dynamically into the map is 'addLayer'. This method accept some options (in a JavaScript Object) that can be used in order to add a new layer also in a GeoNetwork integrated context.
+The method to use in order to add a new layer dynamically into the map is 'addLayer'. This method accepts some resources (in a JavaScript Array) that can be used in order to add a new layers (one or more) also in a GeoNetwork integrated context.
 Below a list of supported options:
 
 * `msLayerTitle`: The title of the WMS layer to add.
