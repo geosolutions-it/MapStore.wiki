@@ -67,6 +67,20 @@ If this property is present and set to true it enables the possibility to save t
 MapStore automatically recognize if some parameters are present in the configuration to determine to render the viewer in a tab or not. For example if you use the MetadataExplorer tool you need this kind of visualization. If the `cswconfig` paramenter is present, the viewer will be automatically rendered in a tab.
 To force the tab rendering add  `"tab":true` to the MapStore configuration. 
 
+The Tab handle can be configure to display a custom title and a custom icon.  
+The following example sets the title to "My Title" and a custom icon via css rule:  
+
+    "portalConfig":{
+        "title": "My Title",
+        "iconCls": "flame-icon"
+    }
+
+The CSS style for the icon should define a background-image: 
+
+    .flame-icon {
+        background-image: url(../images/flame_icon.png);
+    }
+
 
 ### Remove View Header
 Many times the "View" header is not needed. To change the configuration of that panel, you can write that configuration inside the `portalConfig` parameter in configuration.
