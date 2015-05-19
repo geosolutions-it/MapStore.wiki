@@ -32,8 +32,13 @@ The plugin is a panel, so it have to be placed in a custom Panel
     "customTools":[{
         "ptype": "gxp_marker_editor",
         "outputTarget":"east",
-        "toggleGroup":"toolGroup"
+        "zoomToMarkersExtent": true,
+        "toggleGroup":"toolGroup",
+        "saveState": false
     }]
+
+* `zoomToMarkersExtent`: Set this to true if you want to zoom to the markers extent 
+* `saveState`:  Set to true if you want to maintain the markers state in the map configuration during the save procedure.
 
 ## Marker configuration
 The configuration object that contains markers is `mapcomposer/app/static/data/markerconfigurations.js`.
