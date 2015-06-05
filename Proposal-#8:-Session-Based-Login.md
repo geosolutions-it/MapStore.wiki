@@ -65,6 +65,6 @@ Mauro Bartolomeoli:+1:
 
 Lorenzo Natali :
 
-Lorenzo Pini: :
+Lorenzo Pini: :+1: 
 
 Tobia Di Pisa:+1:
