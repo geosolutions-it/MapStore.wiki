@@ -26,6 +26,7 @@ See also:
 # Documentation
  * [Users](https://github.com/geosolutions-it/mapstore/wiki/Users-Page)
  * [Developers](https://github.com/geosolutions-it/mapstore/wiki/Developers-Page)
+ * [Security](https://github.com/geosolutions-it/mapstore/wiki/Security-Page)
  * [MapStore Configuration](https://github.com/geosolutions-it/mapstore/wiki/mapStoreConfig-File)
  * [Manager Configuration](https://github.com/geosolutions-it/MapStore/wiki/Map-Manager-Plugins)
  * [Roadmap] (https://github.com/geosolutions-it/mapstore/wiki/Roadmap)
