@@ -31,3 +31,36 @@ var localConfig = {
 
 _Only for Manager:_ (Composer uses different plugins for different login types)
  * **sessionLogin:** (true / false) if true OpenSDI-Manager session login will be used, if false GeoStore user details service 
+
+## Common Scenarios
+In this section We will see how some basic scenario can be configured, both in Composer and Manager.
+
+### GeoStore Login with Basic Authentication
+This is the default configuration, but the less secure: username and password are sent with any request on the net, almost unencrypted.
+
+GeoStore and OpenSDI-Manager can be used in their default configuration.
+
+To enable this scenario in MapStore, edit localConfig.js:
+
+```
+var localConfig = {
+   geoStoreBase: "http://myserver.com/geostore/rest/",
+   adminUrl: "http://myserver.com/admin/",
+   authenticationMethod: "basic",
+   sessionLogin: false,
+   ...
+};
+```
+
+To enable this kind of login in Composer you can either:
+ * use the automatic login template: http://myserver.com/composer/loginpage
+ * configure a geostore login plugin:
+
+```
+{
+    "ptype" : "gxp_geostore_login",
+    "actionTarget": "paneltbar",
+    "loginText": "MapStore Login",
+    "reloadOnLogin": true
+}
+```
