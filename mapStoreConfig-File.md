@@ -5,6 +5,7 @@ Such configuration options are common for every MapStore or MapStoreManager conf
 ```
 var localConfig = {
    geoStoreBase: "http://myserver.com/geostore/rest/",
+   adminUrl: "http://myserver.com/admin/",
    proxy:"/http_proxy/proxy/?url=",
    loginDataStorage : sessionStorage,
    defaultLanguage: "en"
