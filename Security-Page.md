@@ -43,6 +43,8 @@ The integration can be enabled by adding the authParam configuration to any WMS 
 
 In addition, GeoStore and GeoServer integration using GeoStore database format in a GeoServer JDBC UserGroup Service. See [here](https://github.com/geosolutions-it/geostore/tree/master/geoserver) for further details.
 
+If OpenSDI-Manager dynamic tokens are used, the authkey module needs to be configured to use an external web service.  See [here](http://docs.geoserver.org/latest/en/user/community/authkey/index.html#key-provider-using-an-external-web-service) for further details, configuring the OpenSDI-Manager session service url.
+
 ## Common Scenarios
 In this section We will see how some basic scenario can be configured, both in Composer and Manager.
 
@@ -106,6 +108,13 @@ To enable this kind of login in Composer you can either:
 }
 ```
 
+To enable GeoServer authkey integration:
+ * Configure a geostore JDBC User / Group Service, see [here](https://github.com/geosolutions-it/geostore/tree/master/geoserver)
+ * configure the related WMS source with the property "authParam": "authkey"
+ * configure authkey to use the session service:
+  * _Authentication key to user mapper_: User Property
+  * _User / Group service_: geostore
+
 ### OpenSDI-Manager Session Service Login with Dynamic Token Authentication
 This is a more secure configuration: a by session token is sent with any request on the net. The token is automatically created at login time and destroyed at logout or after an expiration time.
 
@@ -142,3 +151,11 @@ To enable this kind of login in Composer you can either:
     "reloadOnLogin": true
 }
 ```
+
+To enable GeoServer authkey integration:
+ * Configure a geostore JDBC User / Group Service, see [here](https://github.com/geosolutions-it/geostore/tree/master/geoserver)
+ * configure the related WMS source with the property "authParam": "authkey"
+ * configure authkey to use the session service:
+  * _Authentication key to user mapper_: Web Service
+  * _Web Service URL, with key placeholder_: http://myserver.com/admin/mvc/session/username/{token}
+  * _User / Group service_: geostore
