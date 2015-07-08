@@ -37,7 +37,7 @@ Below a possible configuration of the Time plugin to use in MapStore:
 		}
 
  * `ptype`: ptype of the plugin
- * `playbackMode`: String One of: ‘track’, ‘cumulative’, or ‘ranged’ 
+ * `playbackMode`: String ‘ranged’ 
  * `labelButtons`: Boolean, if true force the plugin to provide labels for toolbar buttons 
  * `timeFormat`: String, the format to use for the Date representation.
  * `outputTarget`: Object or String Where to place the tool’s output (widgets.PlaybackPanel) Use ‘map’ as the default to display a transparent floating panel over the map.
