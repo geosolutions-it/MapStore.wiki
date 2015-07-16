@@ -116,3 +116,4 @@ If `"exportFormats"` is omitted, the export button will not be displayed.
 * `"defaultComboFormatValue"`: Default output format selection for export (for exportAction == `window`). Default is 'CSV'.
 * `"exportFormatsConfig"`: (optional) Specific configuration by export format. The default one include a valid configuration for shp-zip export (this format requires the geometry property)
 * `"showNumberOfRecords"`: (optional) Default to false. When tha value of this property is true, shows the total number of records availables (this requires that the featureManager.pagingType is setted to 1 that means standard WFS paging). 
+* `"featureMaxZoomLevel"`: (optional) When the value of this property is set, this determines the maximum zoom level when we zoom to feature 
