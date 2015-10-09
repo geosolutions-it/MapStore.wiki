@@ -97,6 +97,7 @@ Then you have to specify a valid plugin configuration, such as:
 		  "showSelectionSummary": true,
 		  "actions": null,
 		  "id": "bboxquery",
+                  "filterLayer": true,
 		  "outputConfig":{
 			  "outputSRS": "EPSG:900913"
 		  },
@@ -129,6 +130,7 @@ Then you have to specify a valid plugin configuration, such as:
  * `outputTarget`: plugin identifier
  * `actions`: By default, this tool creates a "Query" action to trigger the output of this tool's form. Set to null if you want to include the form permanently in your layout.
  * `id`: plugin identifier
+ * `filterLayer`: boolean, show the "Filter Map" button to filter the selected layer on the map
 
 You can see complete configuration examples: 
 
