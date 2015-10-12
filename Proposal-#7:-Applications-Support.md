@@ -12,7 +12,7 @@ TBD, tentatively 1.7
 
 ## State
 
-Choose one of: **Under Discussion**, In Progress, Completed, Rejected, Deferred
+Choose one of: Under Discussion, In Progress, **Completed**, Rejected, Deferred
 
 # Motivation
 
