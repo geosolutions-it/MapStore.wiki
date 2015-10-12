@@ -8,7 +8,10 @@ var localConfig = {
    adminUrl: "http://myserver.com/admin/",
    proxy:"/http_proxy/proxy/?url=",
    loginDataStorage : sessionStorage,
-   defaultLanguage: "en"
+   defaultLanguage: "en",
+   apikeys: {
+      "Bing" : "insert-Bing-Maps-key-here"
+   }
 };
 ```
 This file will be loaded from MapStore and MapManager and the option can be used as default or overridden by the specific configuration. (e.g. geoStoreBase in localConfig will be overridden by the geoStoreBase in mapStoreConfig.js, if present).
@@ -20,7 +23,7 @@ In a typical MapStore installation, the common configuration options can be:
 * `header` : the default header for maps and manager
 * `footer` : the default footer for maps and manager
 * `adminUrl` : the url of OpenSDI Manager
-* ...
+* `apikeys` : the API keys to access different services ("Bing Maps" or others)
     
 
 ## MapStore Configuration Options
@@ -58,7 +61,7 @@ In a typical MapStore installation, the common configuration options can be:
 			"authParam": "authkey",
 			"version":"1.1.1",
 			"useScaleHints":"denominator",
-		    "layersCachedExtent": [
+	        "layersCachedExtent": [
 				-20037508.34,-20037508.34,
 				20037508.34,20037508.34
 			],
@@ -86,6 +89,7 @@ In a typical MapStore installation, the common configuration options can be:
          *    `null` (default): Doesn't use scaleHints or scaleDenominator
      * `loadingProgress`: if true, a loading spinner icon is shown on the layer tree node when the layer is loading and an error icon when one or more tiles cannot be loaded (available from version 1.7)
      * `useCapabilities`: if false, the source doesn't use WMS capabilities to load layers data, speeding up MapStore start; to be used for layers that can be completely configured statically. Depending on the properties configured on each layer some functionalities will not be available (for example if a bbox is not given, zoom to layer will not work) (available from version 1.7)
+     * `apiKey`: Supported only on Bing Source, the API key to be used to access the Bing Maps service
 
 *   `proj4jsDefs`: additional proj4js Definitions example: 
 
@@ -175,7 +179,8 @@ See [here ](https://github.com/geosolutions-it/mapstore/wiki/Developers-Page) fo
 					"ptype": "gxp_googlesource" 
 				},
 				"bing": {
-					"ptype": "gxp_bingsource" 
+					"ptype": "gxp_bingsource",
+					"apiKey": "insert-API-key-here"
 				}, 
 				"ol": { 
 					"ptype": "gxp_olsource" 
