@@ -381,11 +381,12 @@ This is an extract from customPanelSample.js
         //...
 
 ### Enable 45 degrees view with Google Aerial/Hybrid backgrounds
-In MapStore google 45 degrees view is disabled by default. To enable it, you can set the `enableTilt` flag to true in the google source:
+In MapStore, Google Maps 45 degrees view is disabled by default.  
+To enable it, you can set the `useTiltImages` flag to true in the google source:
 
     "google": {
        "ptype": "gxp_googlesource",
-       "enableTilt":false 
+       "useTiltImages": true
     },
 
 ### Enable display of localized Google Map layers and related onmap messages (from 1.5)
