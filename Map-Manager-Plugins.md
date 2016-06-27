@@ -187,6 +187,30 @@ You must create each custom tools for the users (or groups) on GeoStore. There a
 
 You can change it as you need to customize the map mananager by user/user groups
 
+#GeoStore Resource Editor
+
+MapStore Manager has a plugin to edit GeoStore resources as plain text.  
+To enable the edit of a specific category (eg. "MAP"), use the [following configuration](https://gist.github.com/Gnafu/c0b32b2373489323761746a842a382d6):  
+```
+{ 
+    "ptype": "mxp_geostore_resource_editor",
+    "category": "MAP",
+    "loginManager": "loginTool",
+    "buttonText": "Map JSON",
+    "actionTarget":{
+        "target": "north.tbar",
+        "index": 7
+    },
+    "attributeFields":[{
+        "xtype":"textfield",
+        "id":"attribute.owner",
+        "anchor":"95%",
+        "fieldLabel": "Owner",
+        "name":"attribute.owner"
+    }]
+}
+```
+
 # Other Configurations
 Following a list of root elements of managerConfig.js elements to use: 
 
