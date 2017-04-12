@@ -52,7 +52,7 @@ MapStore current release ( **v1.6** ) uses the following main JavaScript Open So
 * OpenLayers 2.13.1 [Click here for more details](http://openlayers.org/)
 
 # Build and Deploy Instructions
-You can read the **MapStore** build and deploy instructions [here](wiki/MapStore Build and Deployment).
+You can read the **MapStore** build and deploy instructions [[here|MapStore-Build-and-Deployment]].
 
 # License
 MapStore is based on the [GeoExplorer](http://suite.opengeo.org/opengeo-docs/geoexplorer/) Open Source framework and it is licensed under a [GPL license V3.0](https://github.com/geosolutions-it/MapStore/blob/master/license.txt).
